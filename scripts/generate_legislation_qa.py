@@ -1195,7 +1195,8 @@ def main():
         print("错误: 没有适合生成QA的法例文档")
         return 1
 
-    max_pages = min(10, len(deduped_pages))
+    # max_pages = min(10, len(deduped_pages))
+    max_pages = len(deduped_pages)
     selected_pages = random.sample(deduped_pages, max_pages)
 
     print(f"原始文档数: {len(pages)}")
