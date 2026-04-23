@@ -1,118 +1,145 @@
 [
   {
-    "question_id": "cap5-41ef8c17-001",
-    "task_type": "procedure",
-    "programme_name": "《法定語文條例》 Official Languages Ordinance",
+    "question_id": "cap4c-d37f7fab-001",
+    "task_type": "applicability",
+    "programme_name": "《高等法院費用(虜獲)令》 High Court Fees (In Prize) Order",
     "expected_page_ids": [
-      "pdf-2d59fd8555"
+      "pdf-82db92f4ef"
+    ],
+    "expected_sections": [
+      "适用"
+    ],
+    "question": "《高等法院費用(虜獲)令》 High Court Fees (In Prize) Order适用于哪些对象或情况？",
+    "key_points": [
+      "核心概念: 适用",
+      "证据句: 2. 須於高等法院的虜獲法庭繳付的費用 1 2. Fees payable in the High Court in Prize 2",
+      "证据句: 本命令可引稱為《高等法院費用(虜獲)令》。"
+    ],
+    "reference_answer": "1. 適用對象：附表所指明各項費用。\n2. 適用情境：須於高等法院的虜獲法庭繳付。\n3. 繳付方式：須以黏貼印花的方式繳付。",
+    "evidence": [
+      "2. 須於高等法院的虜獲法庭繳付的費用 1 2. Fees payable in the High Court in Prize 2",
+      "本命令可引稱為《高等法院費用(虜獲)令》。",
+      "2. 須於高等法院的虜獲法庭繳付的費用 2. Fees payable in the High Court in Prize"
+    ],
+    "context": "# Page 1\nC-1\n《高等法院費用 ( 虜獲 ) 令》\n( 第 4 章，附屬法例 C)\nHigh Court Fees (In Prize) Order\n(Cap. 4 sub. leg. C)\n版本日期\nVersion date\n22.4.2021\n經核證文本\nVerified Copy\n《( 法例發布條例》(第614章)第5條)\n(Legislation Publication Ordinance (Cap. 614), section 5)\n如某內頁的頁底標明: A provision is presumed to be correctly stated as at the above\n․“經核證文本”；及 version date if it is on a page marked at the bottom with:\n․以下列表顯示的該頁的最後更新日期， ․ the words “Verified Copy”; and\n該頁所載條文即視作於上述“版本日期”的正確版本。 ․ the last updated date shown in this table for the page.\n此文本所載條文，如並非正在實施，會有附註作說明。 Any provision included in this copy that is not in force is marked\naccordingly.\n條文Provision 頁數Page number 最後更新日期Last updated date\n主體Main 1—4 22.4.2021\n附表 Schedule S-1—S-22 22.4.2021\n尚未實施的條文/修訂 —— Provisions / Amendments not yet in operation —\n尚未實施的條文及修訂的資料，可於「電子版香港法例」(https://www.elegislation.gov.hk) Please see Hong Kong e-Legislation (https://www.elegislation.gov.hk) for information of\n閱覽。 provisions and amendments not yet in operation.\n\n# Page 2\n《高等法院費用(虜獲)令》 High Court Fees (In Prize) Order\nE-1 E-2\n第4C章 Cap. 4C\n制定史 Enactment History\n本為1941年第1581號政府公告 —— 1967年編正版，1977年第16 Originally G.N. 1581 of 1941 ─ R. Ed. 1967, L.N. 16 of 1977, L.N.\n號法律公告，1984年第397號法律公告，1993年第453號法律公告， 397 of 1984, L.N. 453 of 1993, L.N. (C) 177 of 1997 (Chinese authentic\n1997年第(C)177號法律公告(中文真確本)，1997年第362號法律公 version), L.N. 362 of 1997, 25 of 1998, E.R. 2 of 2021\n告，1998年第25號，2021年第2號編輯修訂紀錄\n最後更新日期 Last updated date\n22.4.2021 22.4.2021\n\n# Page 3\n《高等法院費用(虜獲)令》 High Court Fees (In Pr",
+    "source_url": "https://www.elegislation.gov.hk/hk/cap4C!en-zh-Hant-HK.pdf",
+    "difficulty": "medium",
+    "notes": "自动生成的第五轮平衡版法例QA案例，anchor_type: applicability-sentence"
+  },
+  {
+    "question_id": "cap4c-072c455f-002",
+    "task_type": "procedure",
+    "programme_name": "《高等法院費用(虜獲)令》 High Court Fees (In Prize) Order",
+    "expected_page_ids": [
+      "pdf-82db92f4ef"
     ],
     "expected_sections": [
       "程序"
     ],
-    "question": "《法定語文條例》 Official Languages Ordinance对有关程序有什么要求？",
+    "question": "《高等法院費用(虜獲)令》 High Court Fees (In Prize) Order对程序有什么要求？",
     "key_points": [
       "核心概念: 程序",
-      "证据句: (1) 法官、裁判官或其他司法人員可在於他席前進行的程序 (1) A judge, magistrate or other judicial officer may use eit...",
-      "证据句: (6) 雙語法例諮詢委員會的處事程序，由主席決定，而在符"
+      "证据句: 交費用的款項。如就法律程序有任何進一步的 in the opinion of the Registrar will cover the",
+      "证据句: 2. 須於高等法院的虜獲法庭繳付的費用 1 2. Fees payable in the High Court in Prize 2"
     ],
-    "reference_answer": "- (1) 法官、裁判官或其他司法人員可在於他席前進行的程序 (1) A judge, magistrate or other judicial officer may use either or\n- (6) 雙語法例諮詢委員會的處事程序，由主席決定，而在符\n- 合這些程序下，委員會可 ——",
+    "reference_answer": "1.  **缴付地点**：须于高等法院虜獲法庭缴付费用。\n2.  **费用性质**：附表所指明各项费用为定额费用。\n3.  **法律程序费用**：如就法律程序有任何进一步费用，由登记员（Registrar）负责处理并涵盖。\n4.  **命令引用**：本命令可引称为《高等法院費用 (虜獲) 令》。",
     "evidence": [
-      "(1) 法官、裁判官或其他司法人員可在於他席前進行的程序 (1) A judge, magistrate or other judicial officer may use either or",
-      "(6) 雙語法例諮詢委員會的處事程序，由主席決定，而在符",
-      "合這些程序下，委員會可 ——"
+      "交費用的款項。如就法律程序有任何進一步的 in the opinion of the Registrar will cover the",
+      "2. 須於高等法院的虜獲法庭繳付的費用 1 2. Fees payable in the High Court in Prize 2",
+      "本命令可引稱為《高等法院費用(虜獲)令》。"
     ],
-    "context": "# Page 1\nC-1\n《法定語文條例》\n( 第 5 章 )\nOfficial Languages Ordinance\n(Cap. 5)\n版本日期\nVersion date\n15.2.2017\n經核證文本\nVerified Copy\n《( 法例發布條例》(第614章)第5條)\n(Legislation Publication Ordinance (Cap. 614), section 5)\n如某內頁的頁底標明: A provision is presumed to be correctly stated as at the above\n․“經核證文本”；及 version date if it is on a page marked at the bottom with:\n․以下列表顯示的該頁的最後更新日期， ․ the words “Verified Copy”; and\n該頁所載條文即視作於上述“版本日期”的正確版本。 ․ the last updated date shown in this table for the page.\n此文本所載條文，如並非正在實施，會有附註作說明。 Any provision included in this copy that is not in force is marked\naccordingly.\n條文Provision 頁數Page number 最後更新日期Last updated date\n主體Main 1—10 15.2.2017\n附表 Schedule S-1—S-2 30.6.1997\n尚未實施的條文/修訂 —— Provisions / Amendments not yet in operation —\n尚未實施的條文及修訂的資料，可於「電子版香港法例」(http://www.elegislation.gov.hk) Please see Hong Kong e-Legislation (http://www.elegislation.gov.hk) for information of\n閱覽。 provisions and amendments not yet in operation.\n\n# Page 2\n《法定語文條例》 Official Languages Ordinance\nE-1 E-2\n第5章 Cap. 5\n制定史 Enactment History\n本為1974年第10號 —— 1975年第79號，1980年第306號法律公告， Originally 10 of 1974 — 79 of 1975, L.N. 306 of 1980, 17 of 1987, R.\n1987年第17號，1988年編正版，1989年第307號法律公告，1989年 Ed. 1988, L.N. 307 of 1989, R. Ed. 1989, L.N. (C) 3 of 1992 (Chinese\n編正版，1992年第(C)3號法律公告(中文真確本)，1994年第46號， authentic version), 46 of 1994, 61 of 1994, 51 of 1995, 67 of 1995, 86 of\n1994年第61號，1995年第51號，1995年第67號，1995年第86號， 1995, 27 of 1997, L.N. 362 of 1997, 25 of 1998, 21 of 1999, 26 of 1999,\n1997年第27號，1997年第362號法律公告，",
-    "source_url": "https://www.elegislation.gov.hk/hk/cap5!en-zh-Hant-HK.pdf",
+    "context": "# Page 1\nC-1\n《高等法院費用 ( 虜獲 ) 令》\n( 第 4 章，附屬法例 C)\nHigh Court Fees (In Prize) Order\n(Cap. 4 sub. leg. C)\n版本日期\nVersion date\n22.4.2021\n經核證文本\nVerified Copy\n《( 法例發布條例》(第614章)第5條)\n(Legislation Publication Ordinance (Cap. 614), section 5)\n如某內頁的頁底標明: A provision is presumed to be correctly stated as at the above\n․“經核證文本”；及 version date if it is on a page marked at the bottom with:\n․以下列表顯示的該頁的最後更新日期， ․ the words “Verified Copy”; and\n該頁所載條文即視作於上述“版本日期”的正確版本。 ․ the last updated date shown in this table for the page.\n此文本所載條文，如並非正在實施，會有附註作說明。 Any provision included in this copy that is not in force is marked\naccordingly.\n條文Provision 頁數Page number 最後更新日期Last updated date\n主體Main 1—4 22.4.2021\n附表 Schedule S-1—S-22 22.4.2021\n尚未實施的條文/修訂 —— Provisions / Amendments not yet in operation —\n尚未實施的條文及修訂的資料，可於「電子版香港法例」(https://www.elegislation.gov.hk) Please see Hong Kong e-Legislation (https://www.elegislation.gov.hk) for information of\n閱覽。 provisions and amendments not yet in operation.\n\n# Page 2\n《高等法院費用(虜獲)令》 High Court Fees (In Prize) Order\nE-1 E-2\n第4C章 Cap. 4C\n制定史 Enactment History\n本為1941年第1581號政府公告 —— 1967年編正版，1977年第16 Originally G.N. 1581 of 1941 ─ R. Ed. 1967, L.N. 16 of 1977, L.N.\n號法律公告，1984年第397號法律公告，1993年第453號法律公告， 397 of 1984, L.N. 453 of 1993, L.N. (C) 177 of 1997 (Chinese authentic\n1997年第(C)177號法律公告(中文真確本)，1997年第362號法律公 version), L.N. 362 of 1997, 25 of 1998, E.R. 2 of 2021\n告，1998年第25號，2021年第2號編輯修訂紀錄\n最後更新日期 Last updated date\n22.4.2021 22.4.2021\n\n# Page 3\n《高等法院費用(虜獲)令》 High Court Fees (In Pr",
+    "source_url": "https://www.elegislation.gov.hk/hk/cap4C!en-zh-Hant-HK.pdf",
     "difficulty": "medium",
-    "notes": "自动生成的更真实法例QA案例，anchor_type: procedure-sentence"
+    "notes": "自动生成的第五轮平衡版法例QA案例，anchor_type: procedure-sentence"
   },
   {
-    "question_id": "cap1-8e78f78b-002",
-    "task_type": "definitions",
-    "programme_name": "Interpretation and General Clauses Ordinance",
-    "expected_page_ids": [
-      "pdf-7786a4dc21"
-    ],
-    "expected_sections": [
-      "定义"
-    ],
-    "question": "Interpretation and General Clauses Ordinance如何定义有关术语？",
-    "key_points": [
-      "核心概念: 定义",
-      "证据句: (a) in Hong Kong, means a declaration under the repealed",
-      "证据句: (b) in any other common law jurisdiction, means a"
-    ],
-    "reference_answer": "Based on the provided text, here are the terms defined in the section:\n\n*   **Declaration**:\n    *   In Hong Kong, any other common law jurisdiction, or any other place, a declaration made before a Commissioner of Oaths.\n*   **Property (財產)**:\n    *   In this section, means any of the land. (Note: The definition appears to be incomplete in the provided text).\n*   **Specified Public Officer (指明的公職人員)**:\n    *   Mentioned in the section (\"In this section specified public officer\"), but no specific definition is provided in the text.\n\nThe text appears to contain definitions for these terms, though some sentences are cut off or incomplete in the provided fragment.",
-    "evidence": [
-      "(a) in Hong Kong, means a declaration under the repealed",
-      "(b) in any other common law jurisdiction, means a",
-      "(d) in any other place, means a declaration made before a"
-    ],
-    "context": "# Page 1\nInterpretation and General Clauses Ordinance\nT-2\nCap. 1\nInterpretation and General Clauses Ordinance\n(Cap. 1)\nContents\nSection Page\nPart I\nShort Title and Application\n1. Short title 1-2\n2. Application 1-2\n2A. Laws previously in force 1-4\nPart II\nInterpretation of Words and Expressions\n3. Interpretation of words and expressions 2-2\n3AA. References to upholding Basic Law and 2-36\nbearing allegiance to HKSAR\n3A. References to former or retired judge 2-42\n4. (Repealed) 2-44\n5. Grammatical variations and cognate 2-44\nexpressions\n6. References to Government property 2-44\n7. Provisions for gender and number 2-44\n8. Service by post 2-46\n9. Chinese and English words and expressions 2-46\nLast updated date\n18.12.2025\n\n# Page 2\nInterpretation and General Clauses Ordinance\nT-4\nCap. 1\nSection Page\n10. (Repealed) 2-46\nPart IIA\nGeneral Provisions as to Laws in Both\nOfficial Languages\n10A. Application of Part IIA 2A-2\n10B. Construction of Ordinances in both official 2A-2\nlanguages\n10C. Expressions of common law 2A-2\n10D. Name of statutory body corporate 2A-4\n10E. Words etc. in the official languages may be 2A-4\ndeclared as equivalents\nPart III\nGeneral Provisions as to Ordinances\n11. Ordinance to be public Ordinance 3-2\n12. (Repealed) 3-2\n13. Citation of Ordinance 3-2\n14. (Repealed) 3-4\n15. Reference to Ordinance as amended 3-4\n16. Citation of part of Ordinance 3-4\n17. Construction of reference to Ordinance, 3-4\nsection, etc.\n18. Marginal notes and section headings 3-6\n19. General pri",
-    "source_url": "https://www.elegislation.gov.hk/hk/cap1!en.pdf",
-    "difficulty": "medium",
-    "notes": "自动生成的更真实法例QA案例，anchor_type: definition-sentence"
-  },
-  {
-    "question_id": "cap3-45bd66a7-003",
+    "question_id": "cap1a-42b718f2-003",
     "task_type": "procedure",
-    "programme_name": "《陪審團條例》",
+    "programme_name": "Administrative Appeals Rules",
     "expected_page_ids": [
-      "pdf-6999a3aee7"
+      "pdf-a058b765de"
     ],
     "expected_sections": [
       "程序"
     ],
-    "question": "《陪審團條例》对有关程序有什么要求？",
+    "question": "Administrative Appeals Rules对程序有什么要求？",
     "key_points": [
       "核心概念: 程序",
-      "证据句: 法律程序 (proceedings) 指在法庭進行的審訊中的法律程序或在",
-      "证据句: (c) 對在有關的法律程序進行時將予採用的語言所具有"
+      "证据句: appeal (上訴) means—",
+      "证据句: (a) an appeal to the Chief Executive in Council otherwise"
     ],
-    "reference_answer": "根据提供的上下文，无法确定该条款与“陪审审判条例”（Jury Trial Ordinance）的相关性。\n\n提供的文本内容主要涉及《刑事司法（法庭内语言）条例》（Criminal Justice (Language in Courts) Ordinance）以及“第一审法院”（Court of First Instance）和“死刑宣判官”（Death adjudication officer）的相关信息。文本中并未提及“陪审审判条例”或其相关条款。\n\n因此，基于所给材料无法回答关于“陪审审判条例”的问题。",
+    "reference_answer": "- appeal (上訴) means—\n- (a) an appeal to the Chief Executive in Council otherwise\n- (b) an objection to the Chief Executive in Council other",
     "evidence": [
-      "法律程序 (proceedings) 指在法庭進行的審訊中的法律程序或在",
-      "(c) 對在有關的法律程序進行時將予採用的語言所具有",
-      "等法律程序，則法庭或死因裁判官可主動或因應司法常"
+      "appeal (上訴) means—",
+      "(a) an appeal to the Chief Executive in Council otherwise",
+      "(b) an objection to the Chief Executive in Council other"
     ],
-    "context": "# Page 1\n《陪審團條例》\nT-1\n第 3 章\n《陪審團條例》\n( 第 3 章 )\n目錄\n條次 頁次\n1. 簡稱 1\n2. 釋義 1\n3. 審訊所需的陪審員人數 1\n4. 資格及無行為能力 3\n4A. 資料的提供 3\n5. 豁免出任陪審員 7\n6. 欠缺資格可作反對陪審員人選的理由但並 15\n非使審訊無效的理由\n7. 陪審員的臨時名單 17\n8. (廢除) 19\n9. 陪審員名單的確定 19\n10. 陪審員名單的刊登及生效 21\n11. 對已確定的陪審員名單作出增補的權力 21\n12. 從陪審團名單內剔除的權力 23\n13. 陪審員小組的組成 25\n14. (廢除) 25\n最後更新日期\n1.4.2025\n\n# Page 2\n《陪審團條例》\nT-3\n第 3 章\n條次 頁次\n15. 民事訴訟的陪審團 27\n16. 組成小組時略去某些人的姓名 27\n17. 陪審員的傳召 29\n18. 編訂被傳召的陪審員名單 29\n19. (廢除) 31\n20. 法官在陪審團組成方面的特別權力 31\n21. 抽籤決定陪審團人選 31\n22. 將陪審團集中在一起 31\n23. 為新案件選任新陪審團 33\n24. 多數裁決 35\n25. 陪審員去世或被解除職責 37\n26. 宣布裁決的方式 39\n27. 陪審團在裁決上意見不一致 41\n28. 法庭豁免陪審員的權力 41\n29. 被控人反對陪審員人選 43\n30. 補缺陪審員 43\n31. 陪審員獲發的津貼 45\n32. 陪審員因缺席等而被罰款 45\n33. 對因僱員擔任陪審員而歧視僱員的僱主的 47\n處罰\n最後更新日期\n1.4.2025\n\n# Page 3\n《陪審團條例》\nT-5\n第 3 章\n條次 頁次\n34. 徵收罰款 49\n35. 由陪審團檢查財產 49\n36. 非基督敎徒陪審員以聲明代替宗敎式宣誓 49\n37. (廢除) 49\n38. 規則 49\n附表 S-1\n最後更新日期\n1.4.2025\n\n# Page 4\n《陪審團條例》\n1\n第 3 章 第 1 條\n本條例旨在修訂及綜合與陪審員有關的法例。\n[1887 年 6 月 1 日 ]\n(格式變更——2019年第2號編輯修訂紀錄)\n1. 簡稱\n本條例可引稱為《陪審團條例》。\n(由1924年第5號第6條修訂)\n2. 釋義\n在本條例中，除文意另有所指外 ——\n司法常務官 (Registrar) 指高等法院司法常務官； (由1998年\n第25號第2條修訂)\n法律程序 (proceedings) 指在法庭進行的審訊中的法律程序或在\n根據《死因裁判官條例》( 第 504 章 ) 進行的研訊中的法律\n程序； (由1997年第72號第2條增補。由1999年第21\n號第21條修訂；由1999年第26號第3條修訂)\n法庭 (court) 指原訟法庭； (由1998年第25號第2條修訂)\n處長 (Commissioner) 的涵義與《人事登記條例》( 第 177 章 ) 中\n該詞的涵義相同。 (由1988年第37號第2條代替)\n(由1924年第5號附表增補)\n3. 審訊所需的陪審員人數\n在所有民事及刑事審訊，以及就任何人是否白癡、精神錯亂\n或精神不健全而進行的所有研訊中，陪審團 ( 如有的話 ) 須由\n7 人組成，但如聆訊或可能聆訊任何該等審訊或研訊的法庭或\n法官命令該陪審團須由 9 人組成，則屬例外。\n(由1947年第37號第2條修訂；由1986年第3號第2條修訂；\n由1999年第26號第3條修訂)\n最後更新日期\n1.4.2025 經核證文本\n\n# Page 5\n《陪審團條例》\n3\n",
-    "source_url": "https://www.elegislation.gov.hk/hk/cap3!zh-Hant-HK.pdf",
+    "context": "# Page 1\nAdministrative Appeals Rules\nT-2\nCap. 1A\nAdministrative Appeals Rules\n(Cap. 1 sub. leg. A)\nContents\nRule Page\n1. Citation 2\n2. Interpretation 2\n3. No appeal in certain cases 2\n4. Time for appealing 4\n5. Language of memorandum of appeal 4\n6. Notice of hearing 4\n7. Appearance of applicant 4\n8. Appearance of respondent 4\n9. Appointment of committee 6\n10. Function of committee 6\n11. Application of rules to petitions and written 8\nobjections\n12. Parties to be informed of decision 8\n13. Case stated 8\nLast updated date\n13.12.2018\n\n# Page 2\nAdministrative Appeals Rules\n2\nRule 1 Cap. 1A\nAdministrative Appeals Rules\n(Cap. 1, section 64)\n[14 November 1969]\n(Format changes—E.R. 5 of 2018)\n1. Citation\nThese rules may be cited as the Administrative Appeals Rules.\n2. Interpretation\nIn these rules, unless the context otherwise requires—\nappeal (上訴) means—\n(a) an appeal to the Chief Executive in Council otherwise\nthan by way of petition; and\n(b) an objection to the Chief Executive in Council other\nthan an objection in writing; (26 of 1998 s. 44)\napplicant (申請人) means the person who initiates an appeal;\ncommittee (委員會) means a committee of members of the\nExecutive Council appointed under paragraph (1) of rule 9;\nOrdinance (條例) means any Ordinance by which an appeal is\nprovided;\nrespondent (答辯人) means any public officer who, or the head\nof any Government department which, is concerned in an\nappeal.\n3. No appeal in certain cases\nNo appeal shall lie if proceedings in respect of the matte",
+    "source_url": "https://www.elegislation.gov.hk/hk/cap1A!en.pdf",
     "difficulty": "medium",
-    "notes": "自动生成的更真实法例QA案例，anchor_type: procedure-sentence"
+    "notes": "自动生成的第五轮平衡版法例QA案例，anchor_type: procedure-sentence"
   },
   {
-    "question_id": "cap3-f857d71a-004",
-    "task_type": "definitions",
-    "programme_name": "《陪審團條例》 Jury Ordinance",
+    "question_id": "cap1-3b54d05d-004",
+    "task_type": "applicability",
+    "programme_name": "《釋義及通則條例》 Interpretation and General Clauses Ordinance",
     "expected_page_ids": [
-      "pdf-06e5c1007a"
+      "pdf-37b38ad992"
     ],
     "expected_sections": [
-      "定义"
+      "适用"
     ],
-    "question": "《陪審團條例》 Jury Ordinance如何定义有关术语？",
+    "question": "《釋義及通則條例》 Interpretation and General Clauses Ordinance适用于哪些对象或情况？",
     "key_points": [
-      "核心概念: 定义",
-      "证据句: (1) 司法常務官或處長可藉書面通知，規定在該通知內指明 (1) The Registrar or the Commissioner may, by notice in writi...",
-      "证据句: (a) 在經如此指明的任何英文考試或中文考試中或在經 time as may be so specified, with—"
+      "核心概念: 适用",
+      "证据句: (1) 除非在本條例或其他條例、文書的內容出現用意相反之 (1) Save where the contrary intention appears either from thi...",
+      "证据句: (1) 所有原有法律均須在作出為使它們不抵觸《基本法》及符 (1) All laws previously in force shall be construed with suc..."
     ],
-    "reference_answer": "根據提供的內容，《Jury Ordinance》定義以下術語：\n\n1.  **英文考試 (English examination)**：指英文的考試或以英文進行的考試。\n2.  **中文考試 (Chinese examination)**：指中文的考試或以中文進行的考試。\n\n**注：** 由司法常務官或處長 (Registrar or Commissioner) 透過書面通知指定的定義。",
+    "reference_answer": "- (1) 除非在本條例或其他條例、文書的內容出現用意相反之 (1) Save where the contrary intention appears either from this\n- (1) 所有原有法律均須在作出為使它們不抵觸《基本法》及符 (1) All laws previously in force shall be construed with such\n- (c) 有關英國駐香港軍隊的權利、豁免及義務的規定，",
     "evidence": [
-      "(1) 司法常務官或處長可藉書面通知，規定在該通知內指明 (1) The Registrar or the Commissioner may, by notice in writing,",
-      "(a) 在經如此指明的任何英文考試或中文考試中或在經 time as may be so specified, with—",
-      "(2) 根據第(1)款發出的通知，可用以下方式給予有關的 Commissioner to determine whether any person has"
+      "(1) 除非在本條例或其他條例、文書的內容出現用意相反之 (1) Save where the contrary intention appears either from this",
+      "(1) 所有原有法律均須在作出為使它們不抵觸《基本法》及符 (1) All laws previously in force shall be construed with such",
+      "(c) 有關英國駐香港軍隊的權利、豁免及義務的規定，"
     ],
-    "context": "# Page 1\nC-1\n《陪審團條例》\n( 第 3 章 )\nJury Ordinance\n(Cap. 3)\n版本日期\nVersion date\n1.4.2025\n經核證文本\nVerified Copy\n《( 法例發布條例》(第614章)第5條)\n(Legislation Publication Ordinance (Cap. 614), section 5)\n如某內頁的頁底標明: A provision is presumed to be correctly stated as at the above\n․“經核證文本”；及 version date if it is on a page marked at the bottom with:\n․以下列表顯示的該頁的最後更新日期， ․ the words “Verified Copy”; and\n該頁所載條文即視作於上述“版本日期”的正確版本。 ․ the last updated date shown in this table for the page.\n此文本所載條文，如並非正在實施，會有附註作說明。 Any provision included in this copy that is not in force is marked\naccordingly.\n條文Provision 頁數Page number 最後更新日期Last updated date\n主體Main 1—52 1.4.2025\n附表 Schedule S-1—S-6 29.11.2020\n尚未實施的條文/修訂 —— Provisions / Amendments not yet in operation —\n尚未實施的條文及修訂的資料，可於「電子版香港法例」(https://www.elegislation.gov.hk) Please see Hong Kong e-Legislation (https://www.elegislation.gov.hk) for information of\n閱覽。 provisions and amendments not yet in operation.\n\n# Page 2\n《陪審團條例》 Jury Ordinance\nE-1 E-2\n第3章 Cap. 3\n制定史 Enactment History\n本為1887年第18號(第 3 章，1950年版) —— 1860年第2號，1894 Originally 18 of 1887 (Chapter 3, 1950) — 2 of 1860, 3 of 1894, 18 of\n年第3號，1901年第18號，1911年第19號，1911年第50號，1911 1901, 19 of 1911, 50 of 1911, 51 of 1911, 62 of 1911, 63 of 1911, 8 of\n年第51號，1911年第62號，1911年第63號，1912年第8號，1912 1912, 21 of 1912, 22 of 1912, 26 of 1914, 21 of 1917, 5 of 1924, 8 of\n年第 21 號，1912 年第 22 號，1914 年第 26 號，1917 年第 21 號， 1929, 30 of 1933, 23 of 1934, 21 of 1935, 31 of 1936, 27 of 1937, 1 of\n1924年第5號，1929年第8號，1933年第30號，1934年第23號， 1940, ",
-    "source_url": "https://www.elegislation.gov.hk/hk/cap3!en-zh-Hant-HK.pdf",
+    "context": "# Page 1\nC-1\n《釋義及通則條例》\n( 第 1 章 )\nInterpretation and General Clauses Ordinance\n(Cap. 1)\n版本日期\nVersion date\n18.12.2025\n經核證文本\nVerified Copy\n《( 法例發布條例》(第614章)第5條)\n(Legislation Publication Ordinance (Cap. 614), section 5)\n如某內頁的頁底標明: A provision is presumed to be correctly stated as at the above\n․“經核證文本”；及 version date if it is on a page marked at the bottom with:\n․以下列表顯示的該頁的最後更新日期， ․ the words “Verified Copy”; and\n該頁所載條文即視作於上述“版本日期”的正確版本。 ․ the last updated date shown in this table for the page.\n此文本所載條文，如並非正在實施，會有附註作說明。 Any provision included in this copy that is not in force is marked\naccordingly.\n條文Provision 頁數Page number 最後更新日期Last updated date\n第I部 Part I 1-1—1-6 15.2.2017\n第II部 Part II 2-1—2-46 23.3.2024\n第IIA部 Part IIA 2A-1—2A-4 15.2.2017\n第III部 Part III 3-1—3-8 29.11.2020\n第IV部 Part IV 4-1—4-8 15.2.2017\n第V部 Part V 5-1—5-20 15.2.2017\n第VI部 Part VI 6-1—6-12 15.2.2017\n\n# Page 2\nC-2\n條文Provision 頁數Page number 最後更新日期Last updated date\n第VII部 Part VII 7-1—7-8 15.2.2017\n第VIII部 Part VIII 8-1—8-8 15.2.2017\n第IX部 Part IX 9-1—9-8 15.2.2017\n第X部 Part X 10-1—10-10 15.2.2017\n第XI部 Part XI 11-1—11-4 15.2.2017\n第XII部 Part XII 12-1—12-20 15.2.2017\n第XIII部 Part XIII 13-1—13-4 9.2.2012\n附表1 Schedule 1 S1-1—S1-4 18.12.2025\n附表2 Schedule 2 S2-1—S2-2 18.12.2025\n附表3 Schedule 3 S3-1—S3-2 18.12.2025\n附表4 Schedule 4 S4-1—S4-2 18.12.2025\n附表5 Schedule 5 S5-1—S5-2 18.12.2025\n附表5A Schedule 5A S5A-1—S5A-2 18.12.2025\n附表6 Schedule 6 S6-1—S6-4 18.12.2025\n附表7 Schedule 7 S7-1—S7-2 18.12.2025\n附表8 Schedule 8 S8-1—S8-10 18.12.202",
+    "source_url": "https://www.elegislation.gov.hk/hk/cap1!en-zh-Hant-HK.pdf",
     "difficulty": "medium",
-    "notes": "自动生成的更真实法例QA案例，anchor_type: definition-sentence"
+    "notes": "自动生成的第五轮平衡版法例QA案例，anchor_type: applicability-sentence"
   },
   {
-    "question_id": "cap2r-97029c93-005",
+    "question_id": "cap4d-6c673d6d-005",
+    "task_type": "summary",
+    "programme_name": "High Court Fees Rules",
+    "expected_page_ids": [
+      "pdf-a0674956a5"
+    ],
+    "expected_sections": [
+      "High Court Fees Rules"
+    ],
+    "question": "High Court Fees Rules主要规范什么事项？",
+    "key_points": [
+      "核心概念: High Court Fees Rules",
+      "证据句: High Court Fees Rules",
+      "证据句: These Rules may be cited as the High Court Fees Rules."
+    ],
+    "reference_answer": "该文本（标题为《高等法院费用规则》）主要涉及以下事项：\n\n1.  **费用标准**：第一和第二部分分别规定的费用。\n2.  **费用减免**：注册官有权减免或延迟缴纳任何费用。\n3.  **支付方式**：费用可通过不干胶印章缴纳，或引起相关支付。",
+    "evidence": [
+      "High Court Fees Rules",
+      "These Rules may be cited as the High Court Fees Rules.",
+      "(1) The fees respectively specified in the First and Second"
+    ],
+    "context": "# Page 1\nHigh Court Fees Rules\nT-2\nCap. 4D\nHigh Court Fees Rules\n(Cap. 4 sub. leg. D)\nContents\nRule Page\n1. Citation 2\n1A. Disapplication 2\n2. Fees payable in the High Court 2\n3. Method of payment of fees 4\n4. Application to the Crown 4\n5. Transitional provision relating to the High 4\nCourt Fees (Amendment) Rules 2008\nFirst Schedule S1-2\nSecond Schedule S2-2\nLast updated date\n30.6.2025\n\n# Page 2\nHigh Court Fees Rules\n2\nRule 1 Cap. 4D\nHigh Court Fees Rules\n(25 of 1998 s. 2)\n(Cap. 4, section 54)\n[5 February 1988]\n(Format changes—E.R. 2 of 2021)\n1. Citation\nThese Rules may be cited as the High Court Fees Rules.\n(25 of 1998 s. 2; E.R. 2 of 2021)\n1A. Disapplication\nThese Rules do not apply in relation to a type or description of\nproceedings in the High Court if the fees payable in respect of\nthat type or description of proceedings are specified in any other\nenactment.\n(L.N. 58 of 2025)\n2. Fees payable in the High Court\n(1) The fees respectively specified in the First and Second\nSchedules shall be payable in respect of all proceedings in\nany action or matter whatsoever in the High Court, whenever\ncommenced. (25 of 1998 s. 2)\n(2) The Registrar may reduce, remit or defer payment of any fee\nspecified in the First or Second Schedule as he may think\nfit in any particular case and shall in every case where he\nexercises this power endorse on the relevant document a note\nLast updated date\nVerified Copy 30.6.2025\n\n# Page 3\nHigh Court Fees Rules\n4\nRule 3 Cap. 4D\nof such reduction, remission ",
+    "source_url": "https://www.elegislation.gov.hk/hk/cap4D!en.pdf",
+    "difficulty": "medium",
+    "notes": "自动生成的第五轮平衡版法例QA案例，anchor_type: title-summary"
+  },
+  {
+    "question_id": "cap2r-f4919d28-006",
     "task_type": "applicability",
     "programme_name": "《2002年收入(更改及減少費用)令》",
     "expected_page_ids": [
-      "pdf-8c2278d03b"
+      "pdf-b95908475b"
     ],
     "expected_sections": [
       "适用"
@@ -120,99 +147,229 @@
     "question": "《2002年收入(更改及減少費用)令》适用于哪些对象或情况？",
     "key_points": [
       "核心概念: 适用",
-      "证据句: (1) 第 3 條適用於須就有效期在 2002 年 4 月 1 日或之後而在",
-      "证据句: (2) 第 4、5 及 6 條適用於須就 2002 年 4 月 1 日起至 2003 年"
+      "证据句: (2) 凡須繳付該條例附表1第1(l)(i)或(ii)項訂明的費用，獲 Registration Ordinance (Cap. 310) shall be waived in",
+      "证据句: (3) 凡須繳付該條例附表2第2(a)或(b)項訂明的費用，獲省"
     ],
-    "reference_answer": "根据提供的证据，适用对象及情况主要包含以下内容：\n\n1.  **适用对象**：凡须缴付该条例附表 1 第 1(l)(i) 或 (ii) 项订明费用，或须缴付该条例附表 2 第 2(a) 或 (b) 项订明费用的。\n2.  **适用时间期限**：\n    *   第 3 条：适用于有效期在 2002 年 4 月 1 日或之后（文本在此处截断）。\n    *   第 4、5 及 6 条：适用于 2002 年 4 月 1 日起至 2003 年（文本在此处截断）。\n3.  **其他规定**：须依据《水務設施規例》。\n\n*(注：提供的证据文本存在多处断句和编号混乱，以上答案仅基于文本中清晰可见的部分进行归纳。)*",
+    "reference_answer": "根据您提供的文本片段，**《2002 年（修订及削减费用）条例》（第 1 章）** 的适用范围和适用的对象（Object）主要包含以下几方面：\n\n### 1. 适用条款与费用对象\n该条例根据费用支付的日期和类型，分为不同的适用范围：\n\n*   **第 3 条 (Section 3)**\n    *   **适用对象**：适用于针对 **2002 年 4 月 1 日之后** 有生效日期的业务所收取的费用（fees payable in respect of business with validity dates from or after 2002-04-01）。\n*   **第 4、5、6 条 (Sections 4, 5, 6)**\n    *   **适用对象**：适用于 **2002 年 4 月 1 日至 2003 年**（文本中提到 \"from 2002-04-01 to 2003...\"，具体截止日期可能依据原文完整信息而定，通常指 2003 年 4 月 1 日之前）期间需缴纳的费用。\n\n### 2. 具体的费用项目\n条例通过附表规定了具体的费用项目，包括：\n*   **《登记条例》（Registration Ordinance）** 附表 1 第 1(l)(i) 或 (ii) 项订明的费用。\n*   **《登记条例》** 附表 2 第 2(a) 或 (b) 项订明的费用。\n*   其他需缴纳的费用（文中提到“凡须缴纳该条例附表 1...或附表 2...订明的费用”）。\n\n### 3. 豁免权（Waiver）\n该条例对特定费用规定了豁免权：\n*   **条件**：如果需缴纳《登记条例》附表 1 第 1(l)(i) 或 (ii) 项或附表 2 第 2(a) 或 (b) 项订明的费用。\n*   **后果**：**《登记条例》（Cap. 310）相关费用将被豁免（waived）**。\n\n### 4. 其他条例引用\n*   **《水务设施条例》（Water Facilities Ordinance）**\n    *   对于费用金额的收取，该条例**受第 3 条的条款限制**（Subject to subsections (2) and (3), the amount of charge... references Water Facilities Ordinance）。这意味着收费的具体金额参考了《水务设施条例》的相关规定。\n\n### 总结\n该 Order 主要适用于**2002 年至 2003 年期间**针对特定**商业活动**（Business）产生的**登记及各类费用**，并规定了相关的**费用减免**以及参考其他条例（如《水务设施条例》）确定收费金额。",
     "evidence": [
-      "(1) 第 3 條適用於須就有效期在 2002 年 4 月 1 日或之後而在",
-      "(2) 第 4、5 及 6 條適用於須就 2002 年 4 月 1 日起至 2003 年",
-      "(2) 凡須繳付該條例附表 1 第 1(l)(i) 或 (ii) 項訂明的費用，獲"
+      "(2) 凡須繳付該條例附表1第1(l)(i)或(ii)項訂明的費用，獲 Registration Ordinance (Cap. 310) shall be waived in",
+      "(3) 凡須繳付該條例附表2第2(a)或(b)項訂明的費用，獲省",
+      "(1) 第3條適用於須就有效期在2002年4月1日或之後而在 (1) Section 3 shall apply to fees payable in respect of business"
     ],
-    "context": "# Page 1\n《2002 年收入 ( 更改及減少費用 ) 令》\n1\n第 2R 章 第 1 條\n《2002 年收入 ( 更改及減少費用 ) 令》\n( 第 2 章第 39A(a) 條 )\n(略去制定語式條文——2012年第2號編輯修訂紀錄)\n[2002 年 4 月 1 日 ]\n(格式變更——2012年第2號編輯修訂紀錄)\n1. (已失時效而略去——2012年第2號編輯修訂紀錄)\n2. 適用範圍\n(1) 第 3 條適用於須就有效期在 2002 年 4 月 1 日或之後而在\n2003 年 4 月 1 日前開始的商業登記證及分行登記證而繳\n付的收費。\n(2) 第 4、5 及 6 條適用於須就 2002 年 4 月 1 日起至 2003 年\n3 月 31 日為止的期間而繳付的收費。\n《商業登記條例》\n3. 商業登記費等的省免\n(1) 《商業登記條例》( 第 310 章 ) 第 2 條界定的訂明的商業登\n記費及訂明的分行登記費按照本條獲省免。\n(2) 凡須繳付該條例附表 1 第 1(l)(i) 或 (ii) 項訂明的費用，獲\n省免款項為 $2,000。\n(3) 凡須繳付該條例附表 2 第 2(a) 或 (b) 項訂明的費用，獲省\n免款項為 $73。\n最後更新日期\n2.8.2012 經核證文本\n\n# Page 2\n《2002 年收入 ( 更改及減少費用 ) 令》\n3\n第 2R 章 第 4 條\n《水務設施規例》\n4. 減少用水收費\n(1) 在第 (2) 及 (3) 款的規限下，須依據《水務設施規例》( 第\n102 章，附屬法例 A) 第 46 條為淡水的供應而繳付的收費\n獲減少，從收費中扣減 ——\n(a) ( 如屬該規例附表 1 第 3 部第 1(a)、(d)、(e) 或 (f) 項\n所列的收費 ) 一筆不超逾 $3,200 的款額；\n(b) (如屬該規例附表1第3部第1(b)或(c)項所列的收費)\n一筆不超逾 $800 的款額。\n(2) 就第 (1)(a) 款而言，就每一收費單而准許扣減的最高款額\n為 ——\n(a) ( 如屬為期 1 個月的供水期的收費單 )$266.66；\n(b) ( 如屬為期 4 個月的供水期的收費單 )$1,066.66。\n(3) 就第 (1)(b) 款而言，就每一收費單而准許扣減的最高款額\n為 ——\n(a) ( 如屬為期 1 個月的供水期的收費單 )$66.66；\n(b) ( 如屬為期 4 個月的供水期的收費單 )$266.66。\n(4) 儘管第 (2) 及 (3) 款另有規定，就某一收費單准許扣減的\n款額中未被用以繳付該收費單所示收費的餘額，須予轉\n結，以抵銷須按隨後收費單繳付的收費。\n(2012年第2號編輯修訂紀錄)\n最後更新日期\n2.8.2012 經核證文本\n\n# Page 3\n《2002 年收入 ( 更改及減少費用 ) 令》\n5\n第 2R 章 第 5 條\n《污水處理服務 ( 排污費 ) 規例》\n5. 減少排污費\n(1) 在第 (2) 及 (3) 款的規限下，須依據《污水處理服務 ( 排污\n費 ) 規例》( 第 463 章，附屬法例 A) 第 2 條而繳付的排污\n費獲減少，從排污費中扣減 ——\n(a) ( 如排污費的收費率是以供應作《水務設施規例》( 第\n102 章，附屬法例 A) 附表 1 第 3 部第 1(a)、(d)、(e)\n或 (f) 項指明的用途的水量為依據 ) 一筆不超逾 $800\n的款額；\n(b) ( 如排污費的收費率是以供應作《水務設施規例》( 第\n102 章，附屬法例 A) 附表 1 第 3 部第 1(b) 項",
-    "source_url": "https://www.elegislation.gov.hk/hk/cap2R!zh-Hant-HK.pdf",
+    "context": "# Page 1\nC-1\n《2002 年收入 ( 更改及減少費用 ) 令》\n( 第 2 章，附屬法例 R)\nRevenue (Variation and Reduction of Fees and Charges) Order 2002\n(Cap. 2 sub. leg. R)\n版本日期\nVersion date\n2.8.2012\n經核證文本\nVerified Copy\n《( 法例發布條例》(第614章)第5條)\n(Legislation Publication Ordinance (Cap. 614), section 5)\n如某內頁的頁底標明: A provision is presumed to be correctly stated as at the above\n․“經核證文本”；及 version date if it is on a page marked at the bottom with:\n․以下列表顯示的該頁的最後更新日期， ․ the words “Verified Copy”; and\n該頁所載條文即視作於上述“版本日期”的正確版本。 ․ the last updated date shown in this table for the page.\n此文本所載條文，如並非正在實施，會有附註作說明。 Any provision included in this copy that is not in force is marked\naccordingly.\n條文Provision 頁數Page number 最後更新日期Last updated date\n整條Whole 1—8 2.8.2012\n尚未實施的條文/修訂 —— Provisions / Amendments not yet in operation —\n尚未實施的條文及修訂的資料，可於「電子版香港法例」(http://www.elegislation.gov.hk) Please see Hong Kong e-Legislation (http://www.elegislation.gov.hk) for information of\n閱覽。 provisions and amendments not yet in operation.\n\n# Page 2\n《2002年收入(更改及減少費用)令》 Revenue (Variation and Reduction of Fees and Charges) Order 2002\nE-1 E-2\n第2R章 Cap. 2R\n制定史 Enactment History\n本為2002年第35號法律公告 —— 2012年第2號編輯修訂紀錄 Originally L.N. 35 of 2002 — E.R. 2 of 2012\n最後更新日期 Last updated date\n2.8.2012 2.8.2012\n\n# Page 3\n《2002年收入(更改及減少費用)令》 Revenue (Variation and Reduction of Fees and Charges) Order 2002\n1 2\n第2R章 第1條 Section 1 Cap. 2R\n《2002 年收入 ( 更改及減少費用 ) 令》 Revenue (Variation and Reduction of Fees and\nCharges) Order 2002\n(第2章第39A(a)條) (Cap. 2, section 39A(a))\n(略去制定語",
+    "source_url": "https://www.elegislation.gov.hk/hk/cap2R!en-zh-Hant-HK.pdf",
     "difficulty": "medium",
-    "notes": "自动生成的更真实法例QA案例，anchor_type: applicability-sentence"
+    "notes": "自动生成的第五轮平衡版法例QA案例，anchor_type: applicability-sentence"
   },
   {
-    "question_id": "cap4d-3d220f0d-006",
-    "task_type": "applicability",
-    "programme_name": "《高等法院費用規則》",
-    "expected_page_ids": [
-      "pdf-793dc9a1ad"
-    ],
-    "expected_sections": [
-      "适用"
-    ],
-    "question": "《高等法院費用規則》适用于哪些对象或情况？",
-    "key_points": [
-      "核心概念: 适用",
-      "证据句: (1) 附表 1 及 2 所分別指明的費用，須就在高等法院進行的",
-      "证据句: (2) 司法常務官如在任何個案中認為適合，可削減、免除或"
-    ],
-    "reference_answer": "根据提供的上下文，该规则（《高等法院費用規則》）适用于**高等法院进行的诉讼程序**（proceedings conducted in the High Court），特别是涉及**附表 1 及 2 所指明费用**（Costs specified in Schedules 1 & 2）的情况。\n\n文中明确指出：“[费用] 须就在高等法院进行的 [诉讼程序] 适用”（Costs... must apply for proceedings conducted in the High Court），这界定了规则适用的对象为高等法院相关的诉讼程序，且具体关联到指定的费用附表。尽管上下文中有部分片段（如片段 (2)、(a)、(b)、(e)）似乎涉及首席法官（Chief Justice）的裁量权或例外情况，但关于规则核心适用范围的最直接陈述仍集中在“附表 1 及 2 所指明费用”与“高等法院进行的诉讼程序”之间的关系上。\n\n因此，基于提供的证据，可以确定该规则适用于**高等法院进行的诉讼程序**（High Court proceedings）。",
-    "evidence": [
-      "(1) 附表 1 及 2 所分別指明的費用，須就在高等法院進行的",
-      "(2) 司法常務官如在任何個案中認為適合，可削減、免除或",
-      "(a) 修訂規則的任何條文，並不就該項訟費評定而適用；"
-    ],
-    "context": "# Page 1\n《高等法院費用規則》\nT-1\n第 4D 章\n《高等法院費用規則》\n( 第 4 章，附屬法例 D)\n目錄\n條次 頁次\n1. 引稱 1\n1A. 不適用的情況 1\n2. 須在高等法院繳付的費用 1\n3. 繳費方法 3\n4. 對官方適用 3\n5. 關乎《2008 年高等法院費用 ( 修訂 ) 規則》 3\n的過渡性條文\n附表 1 S1-1\n附表 2 S2-1\n最後更新日期\n30.6.2025\n\n# Page 2\n《高等法院費用規則》\n1\n第 4D 章 第 1 條\n《高等法院費用規則》\n(1998年第25號第2條)\n( 第 4 章第 54 條 )\n[1988 年 2 月 5 日 ]\n(格式變更——2021年第2號編輯修訂紀錄)\n1. 引稱\n本規則可引稱為《高等法院費用規則》。\n(1998年第25號第2條)\n1A. 不適用的情況\n如就於高等法院進行的某類別或種類的法律程序須繳付的費\n用，在任何其他成文法則中指明，則本規則不就該類別或種\n類的法律程序而適用。\n(2025年第58號法律公告)\n2. 須在高等法院繳付的費用\n(1) 附表 1 及 2 所分別指明的費用，須就在高等法院進行的\n任何訟案或事宜的法律程序繳付，不論該等訟案或事宜\n是在何時展開。 (1998年第25號第2條)\n(2) 司法常務官如在任何個案中認為適合，可削減、免除或\n延遲收取附表 1 或 2 所指明的任何費用；而司法常務官\n於行使此項權力的每一個案中，須在有關文件上加上削\n減、免除或延遲收取費用的附註，並說明其理由。\n最後更新日期\n30.6.2025 經核證文本\n\n# Page 3\n《高等法院費用規則》\n3\n第 4D 章 第 3 條\n3. 繳費方法\n除非附表另有規定，否則上述費用須以貼上黏貼印花或安排\n以印花蓋印機在有關文件蓋上有關費用的方式繳付。\n4. 對官方適用\n本規則適用於所有由官方提出或針對官方提出的法律程序。\n5. 關乎《2008 年高等法院費用 ( 修訂 ) 規則》的過渡性條文\n凡有權要求對任何訟費作訟費評定的一方，在《2008 年高等\n法院費用 ( 修訂 ) 規則》(2008 年第 154 號法律公告 ) 第 3(a) 及\n(b) 條 (修訂規則) 生效 * 前，已取得預約時間進行訟費評定，\n則 ——\n(a) 修訂規則的任何條文，並不就該項訟費評定而適用；\n及\n(b) 在緊接修訂規則生效前有效的附表1第19及19a項，\n須繼續就該項訟費評定而適用，猶如該兩項條文並\n未被修訂規則修訂一樣。\n(2008年第154號法律公告)\n編輯附註：\n* 生效日期：2009 年 4 月 2 日。\n最後更新日期\n30.6.2025 經核證文本\n\n# Page 4\n《高等法院費用規則》\nS1-1 附表 1\n第 4D 章\n附表 1\n[ 第 2、3 及 5 條及附表 2]\n(2025年第58號法律公告)\n訟案或事宜的展開\n費用\n1. 於下述文件上蓋章 ——\n(a) 傳訊令狀 ( 並存、重新發出或經修訂的令狀\n除外 )； (2025年第58號法律公告)\n(b) 原訴傳票；\n(c) 原訴動議通知書；\n(d) 原訴呈請書；\n(e) 原訴單方面申請書；\n(f) 其他任何原訴文件。\n每宗\n$ 1,045.00\n( 但如法律\n程序是依據\n根據本條例\n第 27A 條\n批予的許可\n而藉原訴\n文件提起，\n則於該原訴\n文件上蓋章\n無須繳費 )\n(2008年第\n154號法律\n公告)\n最後更新日期\n30.6.2025 經核證文本\n\n# Page 5\n《高等法院費用規則》\nS1-3 附表 1\n第 4D 章\n費用\n",
-    "source_url": "https://www.elegislation.gov.hk/hk/cap4D!zh-Hant-HK.pdf",
-    "difficulty": "medium",
-    "notes": "自动生成的更真实法例QA案例，anchor_type: applicability-sentence"
-  },
-  {
-    "question_id": "cap4d-20856bd0-007",
+    "question_id": "cap2r-91658b45-007",
     "task_type": "procedure",
-    "programme_name": "《高等法院費用規則》",
+    "programme_name": "《2002年收入(更改及減少費用)令》",
     "expected_page_ids": [
-      "pdf-793dc9a1ad"
+      "pdf-b95908475b"
     ],
     "expected_sections": [
       "程序"
     ],
-    "question": "《高等法院費用規則》对有关程序有什么要求？",
+    "question": "《2002年收入(更改及減少費用)令》对程序有什么要求？",
     "key_points": [
       "核心概念: 程序",
-      "证据句: 如就於高等法院進行的某類別或種類的法律程序須繳付的費",
-      "证据句: 類的法律程序而適用。"
+      "证据句: (2) 凡須繳付該條例附表1第1(l)(i)或(ii)項訂明的費用，獲 Registration Ordinance (Cap. 310) shall be waived in",
+      "证据句: (3) 凡須繳付該條例附表2第2(a)或(b)項訂明的費用，獲省"
     ],
-    "reference_answer": "- 如就於高等法院進行的某類別或種類的法律程序須繳付的費\n- 類的法律程序而適用。\n- 本規則適用於所有由官方提出或針對官方提出的法律程序。",
+    "reference_answer": "根据提供的上下文无法确定。该 Order 片段主要涉及费用的适用标准及豁免情况（如注册条例的免除），但未明确具体的申请或处理程序。\n\n**Analysis:**\n1.  **Snippet**: \"Registration Ordinance ... shall be waived\". \"Subject to subsections (2) and (3), the amount of charge...\"\n2.  **Question**: \"What requirements does the order place on [subject] regarding procedure?\"\n3.  **Assessment**: The snippet mentions fee conditions and a waiver of the Registration Ordinance. However, it does not contain the \"Subject\" part of the question (what the order places on the [subject]). More importantly, it does not describe the *procedure* (e.g., steps, forms, deadlines) for the order or the subject. It describes the *financial condition* (fees) and the *legal basis* (Registration Ordinance), but not the procedural requirements.\n4.  **Conclusion**: Evidence is insufficient to determine the *procedural* requirements. The answer must reflect this insufficiency while summarizing what *is* present (fee conditions) to remain helpful.",
     "evidence": [
-      "如就於高等法院進行的某類別或種類的法律程序須繳付的費",
-      "類的法律程序而適用。",
-      "本規則適用於所有由官方提出或針對官方提出的法律程序。"
+      "(2) 凡須繳付該條例附表1第1(l)(i)或(ii)項訂明的費用，獲 Registration Ordinance (Cap. 310) shall be waived in",
+      "(3) 凡須繳付該條例附表2第2(a)或(b)項訂明的費用，獲省",
+      "(1) 第3條適用於須就有效期在2002年4月1日或之後而在 (1) Section 3 shall apply to fees payable in respect of business"
     ],
-    "context": "# Page 1\n《高等法院費用規則》\nT-1\n第 4D 章\n《高等法院費用規則》\n( 第 4 章，附屬法例 D)\n目錄\n條次 頁次\n1. 引稱 1\n1A. 不適用的情況 1\n2. 須在高等法院繳付的費用 1\n3. 繳費方法 3\n4. 對官方適用 3\n5. 關乎《2008 年高等法院費用 ( 修訂 ) 規則》 3\n的過渡性條文\n附表 1 S1-1\n附表 2 S2-1\n最後更新日期\n30.6.2025\n\n# Page 2\n《高等法院費用規則》\n1\n第 4D 章 第 1 條\n《高等法院費用規則》\n(1998年第25號第2條)\n( 第 4 章第 54 條 )\n[1988 年 2 月 5 日 ]\n(格式變更——2021年第2號編輯修訂紀錄)\n1. 引稱\n本規則可引稱為《高等法院費用規則》。\n(1998年第25號第2條)\n1A. 不適用的情況\n如就於高等法院進行的某類別或種類的法律程序須繳付的費\n用，在任何其他成文法則中指明，則本規則不就該類別或種\n類的法律程序而適用。\n(2025年第58號法律公告)\n2. 須在高等法院繳付的費用\n(1) 附表 1 及 2 所分別指明的費用，須就在高等法院進行的\n任何訟案或事宜的法律程序繳付，不論該等訟案或事宜\n是在何時展開。 (1998年第25號第2條)\n(2) 司法常務官如在任何個案中認為適合，可削減、免除或\n延遲收取附表 1 或 2 所指明的任何費用；而司法常務官\n於行使此項權力的每一個案中，須在有關文件上加上削\n減、免除或延遲收取費用的附註，並說明其理由。\n最後更新日期\n30.6.2025 經核證文本\n\n# Page 3\n《高等法院費用規則》\n3\n第 4D 章 第 3 條\n3. 繳費方法\n除非附表另有規定，否則上述費用須以貼上黏貼印花或安排\n以印花蓋印機在有關文件蓋上有關費用的方式繳付。\n4. 對官方適用\n本規則適用於所有由官方提出或針對官方提出的法律程序。\n5. 關乎《2008 年高等法院費用 ( 修訂 ) 規則》的過渡性條文\n凡有權要求對任何訟費作訟費評定的一方，在《2008 年高等\n法院費用 ( 修訂 ) 規則》(2008 年第 154 號法律公告 ) 第 3(a) 及\n(b) 條 (修訂規則) 生效 * 前，已取得預約時間進行訟費評定，\n則 ——\n(a) 修訂規則的任何條文，並不就該項訟費評定而適用；\n及\n(b) 在緊接修訂規則生效前有效的附表1第19及19a項，\n須繼續就該項訟費評定而適用，猶如該兩項條文並\n未被修訂規則修訂一樣。\n(2008年第154號法律公告)\n編輯附註：\n* 生效日期：2009 年 4 月 2 日。\n最後更新日期\n30.6.2025 經核證文本\n\n# Page 4\n《高等法院費用規則》\nS1-1 附表 1\n第 4D 章\n附表 1\n[ 第 2、3 及 5 條及附表 2]\n(2025年第58號法律公告)\n訟案或事宜的展開\n費用\n1. 於下述文件上蓋章 ——\n(a) 傳訊令狀 ( 並存、重新發出或經修訂的令狀\n除外 )； (2025年第58號法律公告)\n(b) 原訴傳票；\n(c) 原訴動議通知書；\n(d) 原訴呈請書；\n(e) 原訴單方面申請書；\n(f) 其他任何原訴文件。\n每宗\n$ 1,045.00\n( 但如法律\n程序是依據\n根據本條例\n第 27A 條\n批予的許可\n而藉原訴\n文件提起，\n則於該原訴\n文件上蓋章\n無須繳費 )\n(2008年第\n154號法律\n公告)\n最後更新日期\n30.6.2025 經核證文本\n\n# Page 5\n《高等法院費用規則》\nS1-3 附表 1\n第 4D 章\n費用\n",
-    "source_url": "https://www.elegislation.gov.hk/hk/cap4D!zh-Hant-HK.pdf",
+    "context": "# Page 1\nC-1\n《2002 年收入 ( 更改及減少費用 ) 令》\n( 第 2 章，附屬法例 R)\nRevenue (Variation and Reduction of Fees and Charges) Order 2002\n(Cap. 2 sub. leg. R)\n版本日期\nVersion date\n2.8.2012\n經核證文本\nVerified Copy\n《( 法例發布條例》(第614章)第5條)\n(Legislation Publication Ordinance (Cap. 614), section 5)\n如某內頁的頁底標明: A provision is presumed to be correctly stated as at the above\n․“經核證文本”；及 version date if it is on a page marked at the bottom with:\n․以下列表顯示的該頁的最後更新日期， ․ the words “Verified Copy”; and\n該頁所載條文即視作於上述“版本日期”的正確版本。 ․ the last updated date shown in this table for the page.\n此文本所載條文，如並非正在實施，會有附註作說明。 Any provision included in this copy that is not in force is marked\naccordingly.\n條文Provision 頁數Page number 最後更新日期Last updated date\n整條Whole 1—8 2.8.2012\n尚未實施的條文/修訂 —— Provisions / Amendments not yet in operation —\n尚未實施的條文及修訂的資料，可於「電子版香港法例」(http://www.elegislation.gov.hk) Please see Hong Kong e-Legislation (http://www.elegislation.gov.hk) for information of\n閱覽。 provisions and amendments not yet in operation.\n\n# Page 2\n《2002年收入(更改及減少費用)令》 Revenue (Variation and Reduction of Fees and Charges) Order 2002\nE-1 E-2\n第2R章 Cap. 2R\n制定史 Enactment History\n本為2002年第35號法律公告 —— 2012年第2號編輯修訂紀錄 Originally L.N. 35 of 2002 — E.R. 2 of 2012\n最後更新日期 Last updated date\n2.8.2012 2.8.2012\n\n# Page 3\n《2002年收入(更改及減少費用)令》 Revenue (Variation and Reduction of Fees and Charges) Order 2002\n1 2\n第2R章 第1條 Section 1 Cap. 2R\n《2002 年收入 ( 更改及減少費用 ) 令》 Revenue (Variation and Reduction of Fees and\nCharges) Order 2002\n(第2章第39A(a)條) (Cap. 2, section 39A(a))\n(略去制定語",
+    "source_url": "https://www.elegislation.gov.hk/hk/cap2R!en-zh-Hant-HK.pdf",
     "difficulty": "medium",
-    "notes": "自动生成的更真实法例QA案例，anchor_type: procedure-sentence"
+    "notes": "自动生成的第五轮平衡版法例QA案例，anchor_type: procedure-sentence"
   },
   {
-    "question_id": "cap1a-311df6df-008",
-    "task_type": "applicability",
-    "programme_name": "《行政上訴規則》",
+    "question_id": "cap2m-195afded-008",
+    "task_type": "procedure",
+    "programme_name": "《有關簽署公文及雜項服務的費用公告》 Fees for Official Signatures and Miscellaneous Services Notice",
     "expected_page_ids": [
-      "pdf-71dd9b493d"
+      "pdf-a50967780a"
     ],
     "expected_sections": [
-      "适用"
+      "公職"
     ],
-    "question": "《行政上訴規則》适用于哪些对象或情况？",
+    "question": "《有關簽署公文及雜項服務的費用公告》 Fees for Official Signatures and Miscellaneous Services Notice对公職有什么要求？",
     "key_points": [
-      "核心概念: 适用",
-      "证据句: (a) 向行政長官會同行政會議提出的上訴，但以請願書",
-      "证据句: (a) 任何上訴，或任何一類上訴；"
+      "核心概念: 公職",
+      "证据句: 3. 減收、寬免或退還費用的權力 3. Power to reduce, waive or refund fees",
+      "证据句: 還全部或部分根據本公告須繳付的費用。"
     ],
-    "reference_answer": "根据提供的上下文，行政上訴規則（或相关行政条文）适用于 **向行政長官會同行政會議提出的上訴**（Appeals submitted to the Executive Council），包括 **任何上訴**（Any appeal），但可能有特定限制（如“但以請願書”等条件）。\n\n*   **依据：**\n    *   文中明确提到：“行政長官會同行政會議可就向其提出的上訴，酌情決定”（Executive Council may at discretion decide on appeals submitted to it）。\n    *   提及了“向行政長官會同行政會議提出的上訴”（Appeals to the Executive Council）。\n    *   提及了“任何上訴”（Any appeal），但有附加条件。\n\n因此，**行政上訴規則适用于向行政長官會同行政會議提出的上訴**（包括任何上訴，视具体条件而定）。",
+    "reference_answer": "- 3. 減收、寬免或退還費用的權力 3. Power to reduce, waive or refund fees\n- 還全部或部分根據本公告須繳付的費用。\n- 《有關簽署公文及雜項服務的費用公告》",
     "evidence": [
-      "(a) 向行政長官會同行政會議提出的上訴，但以請願書",
-      "(a) 任何上訴，或任何一類上訴；",
-      "(b) 任何以請願書形式提出的上訴，或任何一類該等上"
+      "3. 減收、寬免或退還費用的權力 3. Power to reduce, waive or refund fees",
+      "還全部或部分根據本公告須繳付的費用。",
+      "《有關簽署公文及雜項服務的費用公告》"
     ],
-    "context": "# Page 1\n《行政上訴規則》\nT-1\n第 1A 章\n《行政上訴規則》\n( 第 1 章，附屬法例 A)\n目錄\n條次 頁次\n1. 引稱 1\n2. 釋義 1\n3. 在某些情況下沒有上訴的權利 1\n4. 上訴時限 3\n5. 上訴摘要所用語文 3\n6. 聆訊通知 3\n7. 申請人的出席 3\n8. 答辯人的出席 3\n9. 委員會的委任 5\n10. 委員會的職能 5\n11. 規則對請願及書面反對的適用情況 7\n12. 須獲通知決定的當事人 7\n13. 案件呈述 7\n最後更新日期\n13.12.2018\n\n# Page 2\n《行政上訴規則》\n1\n第 1A 章 第 1 條\n《行政上訴規則》\n( 第 1 章第 64 條 )\n[1969 年 11 月 14 日 ]\n(格式變更——2018年第5號編輯修訂紀錄)\n1. 引稱\n本規則可引稱為《行政上訴規則》。\n2. 釋義\n在本規則中，除文意另有所指外 ——\n上訴 (appeal) 指 ——\n(a) 向行政長官會同行政會議提出的上訴，但以請願書\n形式提出者除外；及\n(b) 向行政長官會同行政會議提出的反對，但書面反對\n除外； (1998年第26號第44條)\n申請人 (applicant) 指提出上訴的人；\n委員會 (committee) 指根據第 9 條第 (1) 款委任的、由行政會議\n議員組成的委員會； (1998年第26號第44條)\n條例 (Ordinance) 指訂定可提出上訴的條例；\n答辯人 (respondent) 指上訴所涉及的公職人員，或上訴所涉及\n的政府部門的首長。\n3. 在某些情況下沒有上訴的權利\n如有關上訴的事項已在法院進行或提出訴訟，即沒有上訴的\n最後更新日期\n13.12.2018 經核證文本\n\n# Page 3\n《行政上訴規則》\n3\n第 1A 章 第 4 條\n權利。\n4. 上訴時限\n申請人擬就某項決定提出上訴，須於該項決定的通知發給他\n後 30 日內，向行政長官會同行政會議呈交一份摘要書，述明\n他所倚賴的上訴理由，供行政長官會同行政會議考慮。\n(1998年第26號第44條)\n5. 上訴摘要所用語文\n上訴摘要須以中文或英文書寫，並送交行政會議秘書，行政\n會議秘書須將該上訴摘要的副本一份轉交答辯人。\n(1994年第14號第24條；1998年第26號第44條)\n6. 聆訊通知\n行政會議秘書須於上訴聆訊之前不少於 7 日向申請人發出聆\n訊通知，並須向申請人發給本規則文本一份。\n(1994年第14號第24條；1998年第26號第44條)\n7. 申請人的出席\n申請人可隨本身意願，出席上訴聆訊，並可親自陳述或由大\n律師、律師代表陳述：\n但如他選擇由大律師或律師代表陳述，則他本人不得親自陳\n述，除非經行政長官會同行政會議特別許可，或經根據第 9 條\n委任以聆訊該上訴的委員會特別許可，方不在此限。\n(1998年第26號第44條)\n8. 答辯人的出席\n最後更新日期\n13.12.2018 經核證文本\n\n# Page 4\n《行政上訴規則》\n5\n第 1A 章 第 9 條\n答辯人可隨本身意願，出席上訴聆訊，並可親自陳述或由大\n律師、律師代表陳述：\n但如他選擇由大律師或律師代表陳述，則他本人不得親自陳\n述，除非經行政長官會同行政會議特別許可，或經根據第 9 條\n委任以聆訊該上訴的委員會特別許可，方不在此限。\n(1998年第26號第44條)\n9. 委員會的委任\n(1) 行政長官會同行政會議可委任一個由不少於兩名行政會\n議議員組成的委員會，以聆訊 ——\n(a) 任何上訴，或任何一類上訴；\n(b) 任何以請願書形式提出的上訴，或任何",
-    "source_url": "https://www.elegislation.gov.hk/hk/cap1A!zh-Hant-HK.pdf",
+    "context": "# Page 1\nC-1\n《有關簽署公文及雜項服務的費用公告》\n( 第 2 章，附屬法例 M)\nFees for Official Signatures and Miscellaneous Services Notice\n(Cap. 2 sub. leg. M)\n版本日期\nVersion date\n15.2.2017\n經核證文本\nVerified Copy\n《( 法例發布條例》(第614章)第5條)\n(Legislation Publication Ordinance (Cap. 614), section 5)\n如某內頁的頁底標明: A provision is presumed to be correctly stated as at the above\n․“經核證文本”；及 version date if it is on a page marked at the bottom with:\n․以下列表顯示的該頁的最後更新日期， ․ the words “Verified Copy”; and\n該頁所載條文即視作於上述“版本日期”的正確版本。 ․ the last updated date shown in this table for the page.\n此文本所載條文，如並非正在實施，會有附註作說明。 Any provision included in this copy that is not in force is marked\naccordingly.\n條文Provision 頁數Page number 最後更新日期Last updated date\n主體Main 1—2 15.2.2017\n附表 Schedule S-1—S-2 15.2.2017\n尚未實施的條文/修訂 —— Provisions / Amendments not yet in operation —\n尚未實施的條文及修訂的資料，可於「電子版香港法例」(http://www.elegislation.gov.hk) Please see Hong Kong e-Legislation (http://www.elegislation.gov.hk) for information of\n閱覽。 provisions and amendments not yet in operation.\n\n# Page 2\n《有關簽署公文及雜項服務的費用公告》 Fees for Official Signatures and Miscellaneous Services Notice\nE-1 E-2\n第2M章 Cap. 2M\n制定史 Enactment History\n本為1994年第515號法律公告 —— 1995年第(C)18號法律公告(中 Originally L.N. 515 of 1994 — L.N. (C) 18 of 1995 (Chinese authentic\n文真確本)，1997年第362號法律公告，1999年第68號，2000年第 version), L.N. 362 of 1997, 68 of 1999, L.N. 335 of 2000, L.N. 23 of\n335號法律公告，2001年第23號法律公告，2009年第234號法律公告， 2001, L.N. 234 of 2009, E.R. 1 of 2017\n2017年第1號編輯修訂紀錄\n最後更新日期 Last updated date\n15.2.2017 15.2.2017\n\n# Page 3",
+    "source_url": "https://www.elegislation.gov.hk/hk/cap2M!en-zh-Hant-HK.pdf",
     "difficulty": "medium",
-    "notes": "自动生成的更真实法例QA案例，anchor_type: applicability-sentence"
+    "notes": "自动生成的第五轮平衡版法例QA案例，anchor_type: procedure-subject"
+  },
+  {
+    "question_id": "cap2m-05b929d6-009",
+    "task_type": "powers",
+    "programme_name": "《有關簽署公文及雜項服務的費用公告》 Fees for Official Signatures and Miscellaneous Services Notice",
+    "expected_page_ids": [
+      "pdf-a50967780a"
+    ],
+    "expected_sections": [
+      "权力职责"
+    ],
+    "question": "《有關簽署公文及雜項服務的費用公告》 Fees for Official Signatures and Miscellaneous Services Notice规定了哪些权力或职责？",
+    "key_points": [
+      "核心概念: 权力职责",
+      "证据句: 3. 減收、寬免或退還費用的權力 3. Power to reduce, waive or refund fees",
+      "证据句: 還全部或部分根據本公告須繳付的費用。"
+    ],
+    "reference_answer": "The notice includes Section 3, which regulates the power to reduce, waive, or refund fees. Specifically, it covers the power to repay all or part of fees payable under the notice.",
+    "evidence": [
+      "3. 減收、寬免或退還費用的權力 3. Power to reduce, waive or refund fees",
+      "還全部或部分根據本公告須繳付的費用。",
+      "《有關簽署公文及雜項服務的費用公告》"
+    ],
+    "context": "# Page 1\nC-1\n《有關簽署公文及雜項服務的費用公告》\n( 第 2 章，附屬法例 M)\nFees for Official Signatures and Miscellaneous Services Notice\n(Cap. 2 sub. leg. M)\n版本日期\nVersion date\n15.2.2017\n經核證文本\nVerified Copy\n《( 法例發布條例》(第614章)第5條)\n(Legislation Publication Ordinance (Cap. 614), section 5)\n如某內頁的頁底標明: A provision is presumed to be correctly stated as at the above\n․“經核證文本”；及 version date if it is on a page marked at the bottom with:\n․以下列表顯示的該頁的最後更新日期， ․ the words “Verified Copy”; and\n該頁所載條文即視作於上述“版本日期”的正確版本。 ․ the last updated date shown in this table for the page.\n此文本所載條文，如並非正在實施，會有附註作說明。 Any provision included in this copy that is not in force is marked\naccordingly.\n條文Provision 頁數Page number 最後更新日期Last updated date\n主體Main 1—2 15.2.2017\n附表 Schedule S-1—S-2 15.2.2017\n尚未實施的條文/修訂 —— Provisions / Amendments not yet in operation —\n尚未實施的條文及修訂的資料，可於「電子版香港法例」(http://www.elegislation.gov.hk) Please see Hong Kong e-Legislation (http://www.elegislation.gov.hk) for information of\n閱覽。 provisions and amendments not yet in operation.\n\n# Page 2\n《有關簽署公文及雜項服務的費用公告》 Fees for Official Signatures and Miscellaneous Services Notice\nE-1 E-2\n第2M章 Cap. 2M\n制定史 Enactment History\n本為1994年第515號法律公告 —— 1995年第(C)18號法律公告(中 Originally L.N. 515 of 1994 — L.N. (C) 18 of 1995 (Chinese authentic\n文真確本)，1997年第362號法律公告，1999年第68號，2000年第 version), L.N. 362 of 1997, 68 of 1999, L.N. 335 of 2000, L.N. 23 of\n335號法律公告，2001年第23號法律公告，2009年第234號法律公告， 2001, L.N. 234 of 2009, E.R. 1 of 2017\n2017年第1號編輯修訂紀錄\n最後更新日期 Last updated date\n15.2.2017 15.2.2017\n\n# Page 3",
+    "source_url": "https://www.elegislation.gov.hk/hk/cap2M!en-zh-Hant-HK.pdf",
+    "difficulty": "medium",
+    "notes": "自动生成的第五轮平衡版法例QA案例，anchor_type: powers-sentence"
+  },
+  {
+    "question_id": "cap4e-4a9cc860-010",
+    "task_type": "summary",
+    "programme_name": "Enduring Powers of Attorney (Registration) Rules",
+    "expected_page_ids": [
+      "pdf-8a71374fd2"
+    ],
+    "expected_sections": [
+      "Enduring Powers of Attorney (Registration) Rules"
+    ],
+    "question": "Enduring Powers of Attorney (Registration) Rules主要规范什么事项？",
+    "key_points": [
+      "核心概念: Enduring Powers of Attorney (Registration) Rules",
+      "证据句: (a) be in writing;",
+      "证据句: (b) state the name and address of—"
+    ],
+    "reference_answer": "该条款主要规范注册相关事项，包括：\n1.  **文书形式**：须为书面文件；\n2.  **内容要素**：须注明 donor 的姓名及地址；\n3.  **费用要求**：须附具规定的注册费用。",
+    "evidence": [
+      "(a) be in writing;",
+      "(b) state the name and address of—",
+      "(i) the donor; and"
+    ],
+    "context": "# Page 1\nEnduring Powers of Attorney (Registration) Rules\nT-2\nCap. 4E\nEnduring Powers of Attorney (Registration) Rules\n(Cap. 4 sub. leg. E)\nContents\nSection Page\n1. (Omitted as spent) 2\n2. Application for registration of enduring power 2\nof attorney\n3. Registrar to notify donor 2\nLast updated date\n26.4.2018\n\n# Page 2\nEnduring Powers of Attorney (Registration) Rules\n2\nSection 1 Cap. 4E\nEnduring Powers of Attorney (Registration) Rules\n(Cap. 4, section 54)\n(Enacting provision omitted—E.R. 2 of 2018)\n[27 June 1997] L.N. 365 of 1997\n(Format changes—E.R. 2 of 2018)\n1. (Omitted as spent—E.R. 2 of 2018)\n2. Application for registration of enduring power of attorney\nAn application under section 9 of the Enduring Powers of Attorney\nOrdinance (Cap. 501) to register an enduring power of attorney\nmust—\n(a) be in writing;\n(b) state the name and address of—\n(i) the donor; and\n(ii) the attorney or, where applicable, each of the\nattorneys, applying for registration; and\n(c) be accompanied by—\n(i) the prescribed fee for registration; and\n(ii) the original of the instrument creating the enduring\npower of attorney and a certified copy thereof.\n3. Registrar to notify donor\n(1) Where an enduring power of attorney is registered, the\nRegistrar must, as soon as practicable after such registration,\ninform the donor in writing of such registration.\nLast updated date\nVerified Copy 26.4.2018\n\n# Page 3\nEnduring Powers of Attorney (Registration) Rules\n4\nSection 3 Cap. 4E\n(2) The Registrar must inform the do",
+    "source_url": "https://www.elegislation.gov.hk/hk/cap4E!en.pdf",
+    "difficulty": "medium",
+    "notes": "自动生成的第五轮平衡版法例QA案例，anchor_type: title-summary"
+  },
+  {
+    "question_id": "cap4e-40f15a0b-011",
+    "task_type": "summary",
+    "programme_name": "Enduring Powers of Attorney (Registration) Rules",
+    "expected_page_ids": [
+      "pdf-8a71374fd2"
+    ],
+    "expected_sections": [
+      "Enduring Powers of Attorney (Registration) Rules"
+    ],
+    "question": "Enduring Powers of Attorney (Registration) Rules的主要内容是什么？",
+    "key_points": [
+      "核心概念: Enduring Powers of Attorney (Registration) Rules",
+      "证据句: (a) be in writing;",
+      "证据句: (b) state the name and address of—"
+    ],
+    "reference_answer": "1.  **In writing**: The document must be in written form.\n2.  **Identification of Donor**: The document must state the name and address of the donor.\n3.  **Registration Fee**: The document must be accompanied by the prescribed fee for registration.",
+    "evidence": [
+      "(a) be in writing;",
+      "(b) state the name and address of—",
+      "(i) the donor; and"
+    ],
+    "context": "# Page 1\nEnduring Powers of Attorney (Registration) Rules\nT-2\nCap. 4E\nEnduring Powers of Attorney (Registration) Rules\n(Cap. 4 sub. leg. E)\nContents\nSection Page\n1. (Omitted as spent) 2\n2. Application for registration of enduring power 2\nof attorney\n3. Registrar to notify donor 2\nLast updated date\n26.4.2018\n\n# Page 2\nEnduring Powers of Attorney (Registration) Rules\n2\nSection 1 Cap. 4E\nEnduring Powers of Attorney (Registration) Rules\n(Cap. 4, section 54)\n(Enacting provision omitted—E.R. 2 of 2018)\n[27 June 1997] L.N. 365 of 1997\n(Format changes—E.R. 2 of 2018)\n1. (Omitted as spent—E.R. 2 of 2018)\n2. Application for registration of enduring power of attorney\nAn application under section 9 of the Enduring Powers of Attorney\nOrdinance (Cap. 501) to register an enduring power of attorney\nmust—\n(a) be in writing;\n(b) state the name and address of—\n(i) the donor; and\n(ii) the attorney or, where applicable, each of the\nattorneys, applying for registration; and\n(c) be accompanied by—\n(i) the prescribed fee for registration; and\n(ii) the original of the instrument creating the enduring\npower of attorney and a certified copy thereof.\n3. Registrar to notify donor\n(1) Where an enduring power of attorney is registered, the\nRegistrar must, as soon as practicable after such registration,\ninform the donor in writing of such registration.\nLast updated date\nVerified Copy 26.4.2018\n\n# Page 3\nEnduring Powers of Attorney (Registration) Rules\n4\nSection 3 Cap. 4E\n(2) The Registrar must inform the do",
+    "source_url": "https://www.elegislation.gov.hk/hk/cap4E!en.pdf",
+    "difficulty": "medium",
+    "notes": "自动生成的第五轮平衡版法例QA案例，anchor_type: title-provisions"
+  },
+  {
+    "question_id": "cap1c-d54149bf-012",
+    "task_type": "summary",
+    "programme_name": "《公職指明公告》 Specification of Public Offices Notice",
+    "expected_page_ids": [
+      "pdf-6c4048ce19"
+    ],
+    "expected_sections": [],
+    "question": "《公職指明公告》 Specification of Public Offices Notice主要规范什么事项？",
+    "key_points": [
+      "核心概念: 《公職指明公告》 Specification of Public Offices Notice",
+      "证据句: 《公職指明公告》",
+      "证据句: 《公職指明公告》 Specification of Public Offices Notice"
+    ],
+    "reference_answer": "根据提供的上下文无法确定。",
+    "evidence": [
+      "《公職指明公告》",
+      "《公職指明公告》 Specification of Public Offices Notice",
+      "1. 公職指明 1 1. Specification of public offices 2"
+    ],
+    "context": "# Page 1\nC-1\n《公職指明公告》\n( 第 1 章，附屬法例 C)\nSpecification of Public Offices Notice\n(Cap. 1 sub. leg. C)\n版本日期\nVersion date\n19.9.2025\n經核證文本\nVerified Copy\n《( 法例發布條例》(第614章)第5條)\n(Legislation Publication Ordinance (Cap. 614), section 5)\n如某內頁的頁底標明: A provision is presumed to be correctly stated as at the above\n․“經核證文本”；及 version date if it is on a page marked at the bottom with:\n․以下列表顯示的該頁的最後更新日期， ․ the words “Verified Copy”; and\n該頁所載條文即視作於上述“版本日期”的正確版本。 ․ the last updated date shown in this table for the page.\n此文本所載條文，如並非正在實施，會有附註作說明。 Any provision included in this copy that is not in force is marked\naccordingly.\n條文Provision 頁數Page number 最後更新日期Last updated date\n主體Main 1—2 18.7.2024\n附表 Schedule S-1—S-52 19.9.2025\n尚未實施的條文/修訂 —— Provisions / Amendments not yet in operation —\n尚未實施的條文及修訂的資料，可於「電子版香港法例」(https://www.elegislation.gov.hk) Please see Hong Kong e-Legislation (https://www.elegislation.gov.hk) for information of\n閱覽。 provisions and amendments not yet in operation.\n附註 —— Remarks —\n\n# Page 2\nC-2\n所有在2014年12月5日前根據《釋義及通則條例》(第1章)第43條作出的指明或指 On 5 December 2014, all specifications made under section 43 of the Interpretation and\n定《( 土地業權條例》(第585章)附表3第1條所列的指定除外)，已於2014年12月5 General Clauses Ordinance (Cap. 1) before 5 December 2014 (other than the one set out\n日被廢除——請參閱2014年第18號第63條。 in section 1 of Schedule 3 to the Land Titles Ordinance (Cap. 585)) were repealed─see\nsection 63 of Ord. No. 18 of 2014.\n\n# Page 3\n《公職指明公告》 Specification of Public Offices Notice\nE-1 E-2\n第1C章 Cap. 1C\n制定史 Enactment ",
+    "source_url": "https://www.elegislation.gov.hk/hk/cap1C!en-zh-Hant-HK.pdf",
+    "difficulty": "easy",
+    "notes": "自动生成的第五轮平衡版保底概览题"
+  },
+  {
+    "question_id": "cap5-472be940-013",
+    "task_type": "summary",
+    "programme_name": "Official Languages Ordinance",
+    "expected_page_ids": [
+      "pdf-bcdf3afe6c"
+    ],
+    "expected_sections": [
+      "Official Languages Ordinance"
+    ],
+    "question": "Official Languages Ordinance主要规范什么事项？",
+    "key_points": [
+      "核心概念: Official Languages Ordinance",
+      "证据句: Official Languages Ordinance",
+      "证据句: This Ordinance may be cited as the Official Languages Ordinance."
+    ],
+    "reference_answer": "1. 宣告英文和中文语言。\n2. 规定官方语言地位平等。",
+    "evidence": [
+      "Official Languages Ordinance",
+      "This Ordinance may be cited as the Official Languages Ordinance.",
+      "court (法院、法庭) means any court, and also means any board,"
+    ],
+    "context": "# Page 1\nOfficial Languages Ordinance\nT-2\nCap. 5\nOfficial Languages Ordinance\n(Cap. 5)\nContents\nSection Page\n1. Short title 2\n2. Interpretation 2\n3. Official languages and their status and use 2\n4. Enactment of Ordinances in both official 4\nlanguages\n4A. Making of bilingual subsidiary legislation in 4\nboth official languages\n4B. Publication in an official language of the text 6\nof an existing law enacted in the other\n4C. Bilingual Laws Advisory Committee 6\n4D. (Repealed) 10\n5. Judicial proceedings 10\n6. (Repealed) 10\nSchedule (Repealed) S-2\nLast updated date\n15.2.2017\n\n# Page 2\nOfficial Languages Ordinance\n2\nSection 1 Cap. 5\nTo provide for the official languages of Hong Kong, and for their status\nand use.\n[15 February 1974]\n(Format changes—E.R. 1 of 2017)\n1. Short title\nThis Ordinance may be cited as the Official Languages Ordinance.\n2. Interpretation\nIn this Ordinance, unless the context otherwise requires—\nBilingual Laws Advisory Committee (雙語法例諮詢委員會)\nmeans the Committee established under section 4C; (Added\n17 of 1987 s. 2)\ncourt (法院、法庭) means any court, and also means any board,\ntribunal or person having by law the power to hear, receive\nand examine evidence on oath.\n3. Official languages and their status and use\n(1) The English and Chinese languages are declared to be\nthe official languages of Hong Kong for the purposes of\ncommunication between the Government or any public\nofficer and members of the public and for court proceedings.\n(Amended 51 of 1995 s. 2)\n(2) The offic",
+    "source_url": "https://www.elegislation.gov.hk/hk/cap5!en.pdf",
+    "difficulty": "medium",
+    "notes": "自动生成的第五轮平衡版法例QA案例，anchor_type: title-summary"
+  },
+  {
+    "question_id": "cap4c-1060aa7f-014",
+    "task_type": "summary",
+    "programme_name": "High Court Fees (In Prize) Order",
+    "expected_page_ids": [
+      "pdf-ff94f54472"
+    ],
+    "expected_sections": [],
+    "question": "High Court Fees (In Prize) Order主要规范什么事项？",
+    "key_points": [
+      "核心概念: High Court Fees (In Prize) Order",
+      "证据句: # Page 1",
+      "证据句: High Court Fees (In Prize) Order"
+    ],
+    "reference_answer": "根据提供的上下文无法确定。",
+    "evidence": [
+      "# Page 1",
+      "High Court Fees (In Prize) Order"
+    ],
+    "context": "# Page 1\nHigh Court Fees (In Prize) Order\nT-2\nCap. 4C\nHigh Court Fees (In Prize) Order\n(Cap. 4 sub. leg. C)\nContents\nParagraph Page\n1. Citation 2\n2. Fees payable in the High Court in Prize 2\n3. Meaning of folio 2\n4. Application 2\nSchedule S-2\nLast updated date\n22.4.2021\n\n# Page 2\nHigh Court Fees (In Prize) Order\n2\nParagraph 1 Cap. 4C\nHigh Court Fees (In Prize) Order\n(25 of 1998 s. 2)\n(Supreme Court Ordinance (3 of 1873)*, section 32;\nColonial Courts of Admiralty Act 1890, section 7(1))\n[30 April 1940]\n(Format changes—E.R. 2 of 2021)\nEditorial Note:\n* Repealed — see 92 of 1975 s.58.\n1. Citation\nThis Order may be cited as the High Court Fees (In Prize) Order.\n(25 of 1998 s. 2; E.R. 2 of 2021)\n2. Fees payable in the High Court in Prize\nThe fees respectively specified in the Schedule are fixed and\nappointed to be and shall be taken in the High Court in Prize; and\nthe said fees shall be taken by adhesive stamps.\n(25 of 1998 s. 2)\n3. Meaning of folio\nFor the purpose of this Order, a folio shall be deemed to consist of\n72 words, each figure being counted as a word.\n(E.R. 2 of 2021)\n4. Application\nLast updated date\nVerified Copy 22.4.2021\n\n# Page 3\nHigh Court Fees (In Prize) Order\n4\nParagraph 4 Cap. 4C\nThis Order shall apply to all causes and matters of Prize.\n(E.R. 2 of 2021)\nLast updated date\nVerified Copy 22.4.2021\n\n# Page 4\nHigh Court Fees (In Prize) Order\nSchedule S-2\nCap. 4C\nSchedule\nSummonses, Notices, Commissions and Warrants\n$ ￠\n1. On sealing a writ for commencement of a cau",
+    "source_url": "https://www.elegislation.gov.hk/hk/cap4C!en.pdf",
+    "difficulty": "easy",
+    "notes": "自动生成的第五轮平衡版保底概览题"
   }
 ]

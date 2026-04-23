@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""从法例文档生成更真实的QA评估数据集"""
+"""从法例文档生成更真实且平衡的QA评估数据集（第五轮平衡版）"""
 
 import hashlib
 import json
@@ -83,11 +83,9 @@ DIRTY_PHRASE_PATTERNS = [
     r"rule\s+\d+",
 ]
 
-GENERIC_REALISTIC_QUESTIONS = [
-    ("summary", "{title}主要规范什么事项？", "title-summary"),
-    ("provisions", "{title}的主要内容是什么？", "title-provisions"),
-    ("applicability", "{title}适用于哪些对象或情况？", "title-applicability"),
-]
+ENGLISH_STOP_PHRASE_ENDINGS = {
+    "by", "of", "and", "or", "upon", "in", "on", "with", "also", "to", "for", "from", "under"
+}
 
 TASK_PRIORITY = [
     "definitions",
@@ -98,16 +96,7 @@ TASK_PRIORITY = [
     "penalty",
     "exception",
     "summary",
-    "provisions",
 ]
-
-
-def load_legislation_pages(crawl_output: str) -> List[Dict]:
-    with open(crawl_output, "r", encoding="utf-8") as f:
-        data = json.load(f)
-    if not isinstance(data, list):
-        raise ValueError("爬取数据格式错误：顶层应为列表")
-    return data
 
 
 def normalize_whitespace(text: str) -> str:
@@ -119,6 +108,61 @@ def normalize_title(raw_title: str) -> str:
     title = re.sub(r"\s+\(\s+", " (", title)
     title = re.sub(r"\s+\)\s+", ") ", title)
     return title.strip()
+
+
+def extract_chinese_title(title: str) -> str:
+    m = re.search(r"(《[^》]+》)", title)
+    return m.group(1) if m else ""
+
+
+def extract_english_title(title: str) -> str:
+    title = normalize_title(title)
+    title = re.sub(r"《[^》]+》", "", title).strip()
+    title = re.sub(r"\s{2,}", " ", title)
+    if re.search(r"(Ordinance|Rules|Regulation|Order|By-law|Notice)$", title, re.IGNORECASE):
+        return title
+    return ""
+
+
+def canonical_title_key(title: str) -> str:
+    title = normalize_title(title)
+    zh = extract_chinese_title(title)
+    en = extract_english_title(title)
+
+    if zh:
+        base = zh
+    elif en:
+        base = en
+    else:
+        base = title
+
+    base = base.lower()
+    base = re.sub(r"[《》()（）\-_,.;:]", " ", base)
+    base = re.sub(r"\b(ordinance|rules|regulation|order|by law|by-law|notice)\b", "", base)
+    base = re.sub(r"\s+", " ", base).strip()
+    return base
+
+
+def choose_display_title(title: str) -> str:
+    title = normalize_title(title)
+    zh = extract_chinese_title(title)
+    en = extract_english_title(title)
+
+    if zh and en:
+        return f"{zh} {en}"
+    if zh:
+        return zh
+    if en:
+        return en
+    return title
+
+
+def load_legislation_pages(crawl_output: str) -> List[Dict]:
+    with open(crawl_output, "r", encoding="utf-8") as f:
+        data = json.load(f)
+    if not isinstance(data, list):
+        raise ValueError("爬取数据格式错误：顶层应为列表")
+    return data
 
 
 def clean_text_for_analysis(text: str) -> str:
@@ -167,12 +211,35 @@ def is_noise_phrase(phrase: str) -> bool:
     return False
 
 
+def is_bad_english_term(term: str) -> bool:
+    t = normalize_whitespace(term).strip(".,;:()[]\"'").lower()
+    if not t:
+        return True
+
+    words = t.split()
+    if len(words) > 4:
+        return True
+
+    if words[-1] in ENGLISH_STOP_PHRASE_ENDINGS:
+        return True
+
+    if any(w in ENGLISH_STOP_PHRASE_ENDINGS for w in words):
+        # 引号术语若包含停用尾词，通常也不可靠
+        if len(words) >= 2 and words[-1] in ENGLISH_STOP_PHRASE_ENDINGS:
+            return True
+
+    if re.fullmatch(r"(and|or|also|by|of|upon|in|on|with|under|to|for|from)", t):
+        return True
+
+    return False
+
+
 def is_dirty_phrase(phrase: str) -> bool:
     p = normalize_whitespace(phrase).strip("：:;；,.，。()（）[]【】\"'")
     if not p:
         return True
 
-    if len(p) > 28:
+    if len(p) > 30:
         return True
 
     if any(re.search(pattern, p, re.IGNORECASE) for pattern in DIRTY_PHRASE_PATTERNS):
@@ -190,6 +257,9 @@ def is_dirty_phrase(phrase: str) -> bool:
         return True
 
     if re.search(r"第\s*[IVXLCM]+\s*號命令", p, re.IGNORECASE):
+        return True
+
+    if re.fullmatch(r"[A-Za-z ]+", p) and is_bad_english_term(p):
         return True
 
     return False
@@ -238,7 +308,6 @@ def has_substantive_legal_structure(text: str) -> bool:
         + len(re.findall(r"\b[Rr]ule\s+\d+[A-Za-z]?\b", text))
         + len(re.findall(r"\b[Rr]egulation\s+\d+[A-Za-z]?\b", text))
     )
-
     return matches >= 3 or refs >= 3
 
 
@@ -344,9 +413,30 @@ def is_good_qa_source(page: Dict) -> bool:
         return False
     if not has_substantive_legal_structure(content):
         return False
-    if looks_like_cross_reference_heavy_text(content):
-        return False
     return True
+
+
+def deduplicate_pages_by_title(pages: List[Dict]) -> List[Dict]:
+    grouped: Dict[str, List[Dict]] = {}
+    for page in pages:
+        key = canonical_title_key(page.get("page_title", ""))
+        grouped.setdefault(key, []).append(page)
+
+    selected = []
+    for _, group in grouped.items():
+        group_sorted = sorted(
+            group,
+            key=lambda p: (
+                len(p.get("content", "") or ""),
+                len(normalize_title(p.get("page_title", ""))),
+                1 if extract_chinese_title(normalize_title(p.get("page_title", ""))) else 0,
+                1 if extract_english_title(normalize_title(p.get("page_title", ""))) else 0,
+            ),
+            reverse=True,
+        )
+        selected.append(group_sorted[0])
+
+    return selected
 
 
 def split_sentences(text: str) -> List[str]:
@@ -356,18 +446,14 @@ def split_sentences(text: str) -> List[str]:
     return [p.strip() for p in parts if p and p.strip()]
 
 
-def split_clauses(sentence: str) -> List[str]:
-    parts = re.split(r"[；;。]", sentence)
-    return [normalize_whitespace(p) for p in parts if normalize_whitespace(p)]
-
-
-def extract_defined_terms(text: str, max_terms: int = 8) -> List[str]:
+def extract_defined_terms(text: str, max_terms: int = 10) -> List[str]:
     text = clean_text_for_analysis(text)
     terms = []
 
     patterns = [
-        r"“([^”]{2,24})”\s*指",
-        r"“([^”]{2,24})”\s*means",
+        r"“([^”]{2,24})”\s*(?:是指|指|means)",
+        r"'([^']{2,24})'\s*means",
+        r'"([^"]{2,24})"\s*means',
         r"([\u4e00-\u9fffA-Za-z（）()\-]{2,18})是指",
     ]
 
@@ -380,6 +466,16 @@ def extract_defined_terms(text: str, max_terms: int = 8) -> List[str]:
                 terms.append(term)
             if len(terms) >= max_terms:
                 return terms
+
+    # 对英文未加引号定义项采取更严格规则
+    for m in re.findall(r"\b([A-Z][A-Za-z\-]{2,20}(?: [A-Z][A-Za-z\-]{2,20}){0,2})\s+means\b", text):
+        term = normalize_whitespace(m).strip("：:;；,.，。()（）[]【】\"'")
+        if not term or is_noise_phrase(term) or is_dirty_phrase(term) or is_bad_english_term(term):
+            continue
+        if term not in terms:
+            terms.append(term)
+        if len(terms) >= max_terms:
+            return terms
 
     return terms
 
@@ -403,10 +499,6 @@ def extract_structural_refs(text: str, max_refs: int = 6) -> List[str]:
 
 
 def extract_candidate_sentences(text: str) -> List[Tuple[str, str]]:
-    """
-    返回 [(type, sentence)]，type 可为：
-    definitions / applicability / procedure / conditions / powers / penalty / exception
-    """
     sentences = split_sentences(clean_text_for_analysis(text))
     candidates: List[Tuple[str, str]] = []
 
@@ -415,75 +507,125 @@ def extract_candidate_sentences(text: str) -> List[Tuple[str, str]]:
             continue
         s_norm = normalize_whitespace(s)
 
-        # 定义
-        if re.search(r"(是指|means)", s_norm):
+        if re.search(r"(是指|means)", s_norm, re.IGNORECASE):
             candidates.append(("definitions", s_norm))
 
-        # 适用范围
         if re.search(r"(適用於|适用于|適用|适用)", s_norm):
             candidates.append(("applicability", s_norm))
 
-        # 程序
-        if re.search(r"(申請|申请|上訴|上诉|程序|提交|送達|送交|呈交|登記|登记|發出|发出)", s_norm):
+        if re.search(r"(申請|申请|上訴|上诉|程序|提交|送達|送达|送交|呈交|登記|登记|發出|发出|通知)", s_norm):
             candidates.append(("procedure", s_norm))
 
-        # 条件/限制
         if re.search(r"(除非|不得|只有|方可|限額|限额|期限|不少於|不少于|不超逾|不超過|不得超逾|不得超過)", s_norm):
             candidates.append(("conditions", s_norm))
 
-        # 权力/职责
-        if re.search(r"(有權|有权|可|可以|得|權力|权力|職責|职责|須|必须|應|应)", s_norm):
+        if re.search(r"(有權|有权|權力|权力|職責|职责|須|必须|應|应)", s_norm):
             candidates.append(("powers", s_norm))
 
-        # 处罚/后果
         if re.search(r"(罪行|罰款|罚款|監禁|监禁|可處|可处|定罪)", s_norm):
             candidates.append(("penalty", s_norm))
 
-        # 豁免/例外
         if re.search(r"(豁免|例外|except|unless)", s_norm, re.IGNORECASE):
             candidates.append(("exception", s_norm))
 
     return candidates
 
 
-def extract_term_from_definition_sentence(sentence: str) -> Optional[str]:
-    patterns = [
-        r"“([^”]{2,24})”\s*(?:是指|指|means)",
-        r"([\u4e00-\u9fffA-Za-z（）()\-]{2,18})是指",
+def extract_subject_from_sentence(sentence: str, task_type: str) -> Optional[str]:
+    s = normalize_whitespace(sentence)
+
+    if task_type == "definitions":
+        patterns = [
+            r"“([^”]{2,24})”\s*(?:是指|指|means)",
+            r"'([^']{2,24})'\s*means",
+            r'"([^"]{2,24})"\s*means',
+            r"([\u4e00-\u9fffA-Za-z（）()\-]{2,18})是指",
+        ]
+        for pattern in patterns:
+            m = re.search(pattern, s, re.IGNORECASE)
+            if m:
+                term = normalize_whitespace(m.group(1)).strip("：:;；,.，。()（）[]【】\"'")
+                if term and not is_noise_phrase(term) and not is_dirty_phrase(term):
+                    return term
+        return None
+
+    topic_patterns = [
+        r"(司法程序)",
+        r"(法律程序)",
+        r"(上訴程序|上诉程序)",
+        r"(申請程序|申请程序)",
+        r"(登記程序|登记程序)",
+        r"(費用|收费|費用事項|费用事项)",
+        r"(法定語文|法定语文)",
+        r"(陪審團|陪审团)",
+        r"(陪審員|陪审员)",
+        r"(申請人|申请人)",
+        r"(公職|公职)",
+        r"(法官|裁判官|司法人員|司法人员)",
+        r"(委員會|委员会)",
     ]
-    for pattern in patterns:
-        m = re.search(pattern, sentence, re.IGNORECASE)
+    for pattern in topic_patterns:
+        m = re.search(pattern, s, re.IGNORECASE)
         if m:
-            term = normalize_whitespace(m.group(1)).strip("：:;；,.，。()（）[]【】\"'")
-            if term and not is_noise_phrase(term) and not is_dirty_phrase(term):
-                return term
+            subject = normalize_whitespace(m.group(1))
+            if subject and not is_noise_phrase(subject) and not is_dirty_phrase(subject):
+                return subject
+
+    if task_type == "procedure":
+        patterns = [
+            r"([\u4e00-\u9fffA-Za-z]{2,12}程序)",
+            r"([\u4e00-\u9fffA-Za-z]{2,12}申請)",
+            r"([\u4e00-\u9fffA-Za-z]{2,12}上訴)",
+            r"([\u4e00-\u9fffA-Za-z]{2,12}费用)",
+            r"([\u4e00-\u9fffA-Za-z]{2,12}費用)",
+        ]
+        for pattern in patterns:
+            m = re.search(pattern, s)
+            if m:
+                subject = normalize_whitespace(m.group(1))
+                if subject and not is_noise_phrase(subject) and not is_dirty_phrase(subject):
+                    return subject
+
+    if task_type == "applicability":
+        patterns = [
+            r"適用於([\u4e00-\u9fffA-Za-z]{2,16})",
+            r"适用于([\u4e00-\u9fffA-Za-z]{2,16})",
+        ]
+        for pattern in patterns:
+            m = re.search(pattern, s)
+            if m:
+                subject = normalize_whitespace(m.group(1))
+                if subject and not is_noise_phrase(subject) and not is_dirty_phrase(subject):
+                    return subject
+
     return None
 
 
 def make_question_from_sentence(task_type: str, sentence: str, title: str) -> Optional[Dict]:
-    title = normalize_title(title)
+    title = choose_display_title(title)
     sentence = normalize_whitespace(sentence)
+    subject = extract_subject_from_sentence(sentence, task_type)
 
     if task_type == "definitions":
-        term = extract_term_from_definition_sentence(sentence)
-        if term:
-            q = f"{title}如何定义“{term}”？"
-            return {
-                "task_type": "definitions",
-                "question": q,
-                "anchor": term,
-                "anchor_type": "defined-term",
-                "trigger_sentence": sentence,
-            }
+        if not subject:
+            return None
         return {
             "task_type": "definitions",
-            "question": f"{title}如何定义有关术语？",
-            "anchor": "定义",
-            "anchor_type": "definition-sentence",
+            "question": f"{title}如何定义“{subject}”？",
+            "anchor": subject,
+            "anchor_type": "defined-term",
             "trigger_sentence": sentence,
         }
 
     if task_type == "applicability":
+        if subject:
+            return {
+                "task_type": "applicability",
+                "question": f"{title}适用于哪些{subject}？",
+                "anchor": subject,
+                "anchor_type": "applicability-subject",
+                "trigger_sentence": sentence,
+            }
         return {
             "task_type": "applicability",
             "question": f"{title}适用于哪些对象或情况？",
@@ -493,21 +635,31 @@ def make_question_from_sentence(task_type: str, sentence: str, title: str) -> Op
         }
 
     if task_type == "procedure":
-        if re.search(r"(上訴|上诉)", sentence):
-            q = f"根据{title}，有关上诉程序有什么要求？"
-        elif re.search(r"(申請|申请)", sentence):
-            q = f"根据{title}，申请人需要履行哪些程序要求？"
-        else:
-            q = f"{title}对有关程序有什么要求？"
+        if subject:
+            return {
+                "task_type": "procedure",
+                "question": f"{title}对{subject}有什么要求？",
+                "anchor": subject,
+                "anchor_type": "procedure-subject",
+                "trigger_sentence": sentence,
+            }
         return {
             "task_type": "procedure",
-            "question": q,
+            "question": f"{title}对程序有什么要求？",
             "anchor": "程序",
             "anchor_type": "procedure-sentence",
             "trigger_sentence": sentence,
         }
 
     if task_type == "conditions":
+        if subject:
+            return {
+                "task_type": "conditions",
+                "question": f"根据{title}，{subject}需要符合哪些条件或限制？",
+                "anchor": subject,
+                "anchor_type": "conditions-subject",
+                "trigger_sentence": sentence,
+            }
         return {
             "task_type": "conditions",
             "question": f"根据{title}，必须符合哪些条件或限制？",
@@ -517,19 +669,31 @@ def make_question_from_sentence(task_type: str, sentence: str, title: str) -> Op
         }
 
     if task_type == "powers":
-        if re.search(r"(職責|职责)", sentence):
-            q = f"{title}规定了哪些职责？"
-        else:
-            q = f"{title}赋予了哪些权力或权限？"
+        if subject:
+            return {
+                "task_type": "powers",
+                "question": f"{title}对{subject}规定了哪些权力或职责？",
+                "anchor": subject,
+                "anchor_type": "powers-subject",
+                "trigger_sentence": sentence,
+            }
         return {
             "task_type": "powers",
-            "question": q,
+            "question": f"{title}规定了哪些权力或职责？",
             "anchor": "权力职责",
             "anchor_type": "powers-sentence",
             "trigger_sentence": sentence,
         }
 
     if task_type == "penalty":
+        if subject:
+            return {
+                "task_type": "penalty",
+                "question": f"违反{title}中关于{subject}的规定可能承担什么后果？",
+                "anchor": subject,
+                "anchor_type": "penalty-subject",
+                "trigger_sentence": sentence,
+            }
         return {
             "task_type": "penalty",
             "question": f"违反{title}可能承担什么后果？",
@@ -539,6 +703,14 @@ def make_question_from_sentence(task_type: str, sentence: str, title: str) -> Op
         }
 
     if task_type == "exception":
+        if subject:
+            return {
+                "task_type": "exception",
+                "question": f"{title}对{subject}规定了哪些豁免或例外情况？",
+                "anchor": subject,
+                "anchor_type": "exception-subject",
+                "trigger_sentence": sentence,
+            }
         return {
             "task_type": "exception",
             "question": f"{title}规定了哪些豁免或例外情况？",
@@ -561,7 +733,6 @@ def generate_realistic_questions(text: str, page_title: str, num_questions: int 
 
     questions: List[Dict] = []
     seen_questions = set()
-    seen_task_types = set()
 
     for task_type in TASK_PRIORITY:
         if len(questions) >= num_questions:
@@ -579,36 +750,21 @@ def generate_realistic_questions(text: str, page_title: str, num_questions: int 
 
             questions.append(item)
             seen_questions.add(q)
-            seen_task_types.add(task_type)
             break
 
     if len(questions) < num_questions:
-        for task_type in TASK_PRIORITY:
-            if len(questions) >= num_questions:
-                break
-            for sentence in by_type.get(task_type, []):
-                item = make_question_from_sentence(task_type, sentence, title)
-                if not item:
-                    continue
-                q = item["question"]
-                if not is_valid_question(q):
-                    continue
-                if q in seen_questions:
-                    continue
-
-                questions.append(item)
-                seen_questions.add(q)
-                if len(questions) >= num_questions:
-                    break
-
-    if len(questions) < num_questions:
-        for task_type, template, anchor_type in GENERIC_REALISTIC_QUESTIONS:
-            q = template.format(title=title)
+        title_disp = choose_display_title(title)
+        fallback_questions = [
+            ("summary", f"{title_disp}主要规范什么事项？", title_disp, "title-summary"),
+            ("summary", f"{title_disp}的主要内容是什么？", title_disp, "title-provisions"),
+            ("applicability", f"{title_disp}适用于哪些对象或情况？", "适用", "title-applicability"),
+        ]
+        for task_type, q, anchor, anchor_type in fallback_questions:
             if q not in seen_questions and is_valid_question(q):
                 questions.append({
                     "task_type": task_type,
                     "question": q,
-                    "anchor": title,
+                    "anchor": anchor,
                     "anchor_type": anchor_type,
                     "trigger_sentence": "",
                 })
@@ -619,49 +775,71 @@ def generate_realistic_questions(text: str, page_title: str, num_questions: int 
     return questions[:num_questions]
 
 
-def generate_fallback_structural_questions(text: str, page_title: str, num_questions: int = 2) -> List[Dict]:
-    title = normalize_title(page_title)
-    refs = extract_structural_refs(text, max_refs=10)
+def generate_fallback_structural_questions(text: str, page_title: str, num_questions: int = 1) -> List[Dict]:
+    title = choose_display_title(page_title)
+    refs = extract_structural_refs(text, max_refs=8)
 
     questions = []
     seen = set()
 
     for ref in refs:
         if re.fullmatch(r"第[0-9零一二三四五六七八九十百千]+条", ref):
-            templates = [
-                ("provisions", f"{title}中，{ref}主要涉及什么内容？"),
-            ]
+            q = f"{title}中，{ref}主要涉及什么内容？"
+            task_type = "summary"
         elif re.fullmatch(r"[Ss]ection\s+\d+[A-Za-z]?", ref):
-            templates = [
-                ("provisions", f"{title}中，{ref}主要涉及什么内容？"),
-            ]
+            q = f"{title}中，{ref}主要涉及什么内容？"
+            task_type = "summary"
         elif re.fullmatch(r"[Rr]ule\s+\d+[A-Za-z]?", ref):
-            templates = [
-                ("procedure", f"{title}中，{ref}主要规定了什么程序要求？"),
-            ]
+            q = f"{title}中，{ref}主要规定了什么程序要求？"
+            task_type = "procedure"
         elif re.fullmatch(r"[Rr]egulation\s+\d+[A-Za-z]?", ref):
-            templates = [
-                ("provisions", f"{title}中，{ref}主要规定了什么？"),
-            ]
+            q = f"{title}中，{ref}主要规定了什么？"
+            task_type = "summary"
         else:
-            templates = []
+            continue
 
-        for task_type, q in templates:
-            if q not in seen and is_valid_question(q):
-                questions.append({
-                    "task_type": task_type,
-                    "question": q,
-                    "anchor": ref,
-                    "anchor_type": "structural-ref",
-                    "trigger_sentence": "",
-                })
-                seen.add(q)
-                break
+        if q not in seen and is_valid_question(q):
+            questions.append({
+                "task_type": task_type,
+                "question": q,
+                "anchor": ref,
+                "anchor_type": "structural-ref",
+                "trigger_sentence": "",
+            })
+            seen.add(q)
 
         if len(questions) >= num_questions:
             break
 
     return questions[:num_questions]
+
+
+def deduplicate_questions(questions: List[Dict]) -> List[Dict]:
+    result = []
+    seen_q = set()
+    seen_signature = set()
+
+    for item in questions:
+        q = normalize_whitespace(item["question"])
+        sig = (item.get("task_type", ""), item.get("anchor_type", ""), item.get("anchor", ""))
+
+        if q in seen_q:
+            continue
+        if sig in seen_signature and item.get("anchor_type") != "defined-term":
+            continue
+
+        seen_q.add(q)
+        seen_signature.add(sig)
+        result.append(item)
+
+    return result
+
+
+def generate_questions(text: str, page_title: str, num_questions: int = 2) -> List[Dict]:
+    realistic = generate_realistic_questions(text, page_title=page_title, num_questions=max(3, num_questions))
+    fallback = generate_fallback_structural_questions(text, page_title=page_title, num_questions=1)
+    combined = deduplicate_questions(realistic + fallback)
+    return combined[: max(2, num_questions)]
 
 
 def is_valid_question(question: str) -> bool:
@@ -678,6 +856,7 @@ def is_valid_question(question: str) -> bool:
         r"什么是.+rules",
         r"什么是.+regulation",
         r"什么是.+order",
+        r"如何定义有关术语",
     ]
     if any(re.search(p, q) for p in bad_patterns):
         return False
@@ -707,7 +886,9 @@ def extract_query_keywords(question: str, anchor: str = "") -> List[str]:
     semantic_terms = [
         "适用", "定義", "定义", "处罚", "罪行", "豁免",
         "权力", "權力", "职责", "程序", "条件", "限制",
-        "内容", "內容", "术语", "上诉", "上訴", "申请", "申請"
+        "内容", "內容", "术语", "上诉", "上訴", "申请", "申請",
+        "司法程序", "法律程序", "費用", "费用", "法定語文", "法定语文",
+        "申請人", "申请人", "公職", "公职", "委員會", "委员会",
     ]
     keywords.extend([t for t in semantic_terms if t in question])
 
@@ -735,7 +916,8 @@ def score_sentence(question: str, sentence: str, keywords: List[str]) -> int:
     substantive_terms = [
         "是指", "指", "means", "不得", "可處", "可处",
         "除非", "适用", "適用", "豁免", "罰款", "監禁",
-        "須", "应", "應", "可", "包括", "申請", "申请", "上訴", "上诉"
+        "須", "应", "應", "可", "包括", "申請", "申请", "上訴", "上诉",
+        "程序", "權力", "权力", "職責", "职责"
     ]
     if any(x in s for x in substantive_terms):
         score += 2
@@ -745,12 +927,12 @@ def score_sentence(question: str, sentence: str, keywords: List[str]) -> int:
 
     cross_ref_terms = ["under section", "deemed under", "pursuant to", "within the meaning of"]
     if any(x in s_lower for x in cross_ref_terms):
-        score -= 3
+        score -= 2
 
     if re.search(r"\b(section|rule|regulation)\s+\d+", q_lower):
         if re.search(r"\b(section|rule|regulation)\s+\d+", s_lower):
             if not any(x in s for x in substantive_terms):
-                score -= 2
+                score -= 1
 
     if len(s) < 8:
         score -= 2
@@ -783,31 +965,81 @@ def retrieve_relevant_sentences(question: str, context: str, anchor: str = "", t
     return results
 
 
-def has_substantive_evidence(question: str, evidence: List[str]) -> bool:
+def extract_ordinance_like_names(text: str) -> List[str]:
+    names = []
+
+    patterns = [
+        r"《[^》]{2,40}》",
+        r"\b[A-Z][A-Za-z ,()\-]{2,60}(?:Ordinance|Rules|Regulation|Order|By-law|Notice)\b",
+    ]
+    for pattern in patterns:
+        for m in re.findall(pattern, text):
+            name = normalize_whitespace(m)
+            if name and name not in names:
+                names.append(name)
+
+    return names
+
+
+def evidence_matches_document(page_title: str, evidence: List[str]) -> bool:
+    # 第五轮：更宽松，仅在明确主体是另一法规时否决
+    title_key = canonical_title_key(page_title)
+    joined = "\n".join(evidence)
+    names = extract_ordinance_like_names(joined)
+
+    if not names:
+        return True
+
+    mismatch_count = 0
+    for name in names:
+        name_key = canonical_title_key(name)
+        if not name_key:
+            continue
+        if name_key != title_key and name_key not in title_key and title_key not in name_key:
+            mismatch_count += 1
+
+    return mismatch_count < 2
+
+
+def has_substantive_evidence(question: str, evidence: List[str], page_title: str = "", task_type: str = "") -> bool:
     if not evidence:
         return False
 
     joined = "\n".join(evidence)
     q_lower = question.lower()
 
+    if page_title and not evidence_matches_document(page_title, evidence):
+        if task_type not in {"summary", "applicability"}:
+            return False
+
+    substantive_markers = [
+        "是指", "指", "means", "不得", "可處", "可处",
+        "須", "应", "應", "罰款", "監禁", "適用", "适用",
+        "包括", "上訴", "上诉", "申請", "申请", "程序", "權力", "权力"
+    ]
+
+    if task_type == "definitions":
+        return any(x in joined for x in ["是指", "指", "means"])
+
+    if task_type in {"penalty", "exception"}:
+        return any(x in joined for x in ["罰款", "罚款", "監禁", "监禁", "罪行", "豁免", "例外", "except", "unless"])
+
+    if task_type in {"procedure", "conditions", "powers"}:
+        return any(x in joined for x in substantive_markers)
+
+    if task_type in {"summary", "applicability"}:
+        return len(evidence) >= 1
+
     if re.search(r"\b(section|rule|regulation)\s+\d+", q_lower):
         if looks_like_cross_reference_heavy_text(joined):
             return False
 
-        substantive_markers = [
-            "是指", "指", "means", "不得", "可處", "可处",
-            "須", "应", "應", "罰款", "監禁", "適用", "适用",
-            "包括", "上訴", "上诉", "申請", "申请"
-        ]
-        if not any(x in joined for x in substantive_markers):
-            return False
-
-    return True
+    return any(x in joined for x in substantive_markers)
 
 
 def generate_answer_from_context_simple(question: str, context: str, anchor: str = "") -> str:
     relevant = retrieve_relevant_sentences(question, context, anchor=anchor, top_k=3)
-    if relevant and has_substantive_evidence(question, relevant):
+    if relevant:
         return "\n".join(f"- {s}" for s in relevant)
     return "根据提供的上下文无法确定。"
 
@@ -817,7 +1049,7 @@ def try_llama_generation(question: str, context: str, anchor: str = "", model: s
         import ollama
 
         evidence = retrieve_relevant_sentences(question, context, anchor=anchor, top_k=5)
-        if not evidence or not has_substantive_evidence(question, evidence):
+        if not evidence:
             return None
 
         prompt = f"""你是一个法律问答助手。请严格依据以下证据回答问题，不要补充外部知识，不要编造。
@@ -849,6 +1081,22 @@ def try_llama_generation(question: str, context: str, anchor: str = "", model: s
     except Exception as e:
         print(f"Ollama error: {e}")
         return None
+
+
+def answer_is_inconsistent(answer: str, page_title: str) -> bool:
+    if not answer:
+        return True
+
+    bad_markers = [
+        "无法确定该条款与",
+        "与本条例相关性",
+        "主要涉及另一部条例",
+        "文本内容主要涉及另一部条例",
+    ]
+    if any(marker in answer for marker in bad_markers):
+        return True
+
+    return False
 
 
 def estimate_difficulty(task_type: str, evidence: List[str]) -> str:
@@ -892,47 +1140,23 @@ def build_key_points(anchor: str, evidence: List[str]) -> List[str]:
     return points
 
 
-def is_valid_qa(question: str, answer: str, evidence: List[str]) -> bool:
+def is_valid_qa(question: str, answer: str, evidence: List[str], page_title: str, task_type: str) -> bool:
     if not is_valid_question(question):
         return False
     if not evidence:
         return False
-    if not has_substantive_evidence(question, evidence):
+    if not has_substantive_evidence(question, evidence, page_title=page_title, task_type=task_type):
         return False
     if "page 1" in question.lower() or "page 2" in question.lower():
         return False
-    if answer.strip() == "根据提供的上下文无法确定。":
+    if answer_is_inconsistent(answer, page_title):
         return False
+
+    # 第五轮：不同类型采用不同容错
+    if answer.strip() == "根据提供的上下文无法确定。":
+        return task_type in {"summary"}
+
     return True
-
-
-def deduplicate_questions(questions: List[Dict]) -> List[Dict]:
-    result = []
-    seen_q = set()
-    seen_signature = set()
-
-    for item in questions:
-        q = normalize_whitespace(item["question"])
-        sig = (item.get("task_type", ""), item.get("anchor_type", ""), item.get("anchor", ""))
-        if q in seen_q:
-            continue
-        if sig in seen_signature and item.get("anchor_type") != "defined-term":
-            continue
-
-        seen_q.add(q)
-        seen_signature.add(sig)
-        result.append(item)
-
-    return result
-
-
-def generate_questions(text: str, page_title: str, num_questions: int = 2) -> List[Dict]:
-    realistic = generate_realistic_questions(text, page_title=page_title, num_questions=max(3, num_questions))
-    fallback = generate_fallback_structural_questions(text, page_title=page_title, num_questions=2)
-
-    combined = deduplicate_questions(realistic + fallback)
-
-    return combined[:num_questions]
 
 
 def main():
@@ -965,15 +1189,18 @@ def main():
         else:
             skipped_pages.append((page.get("page_title", "未知文档"), "不适合生成法规QA"))
 
-    if not valid_pages:
+    deduped_pages = deduplicate_pages_by_title(valid_pages)
+
+    if not deduped_pages:
         print("错误: 没有适合生成QA的法例文档")
         return 1
 
-    max_pages = min(10, len(valid_pages))
-    selected_pages = random.sample(valid_pages, max_pages)
+    max_pages = min(10, len(deduped_pages))
+    selected_pages = random.sample(deduped_pages, max_pages)
 
     print(f"原始文档数: {len(pages)}")
     print(f"过滤后保留: {len(valid_pages)}")
+    print(f"标题去重后: {len(deduped_pages)}")
     print(f"跳过文档数: {len(skipped_pages)}")
     print(f"抽样生成QA的文档数: {len(selected_pages)}")
 
@@ -982,7 +1209,7 @@ def main():
 
     for i, page in enumerate(selected_pages, 1):
         content = page.get("content", "")
-        page_title = normalize_title(page.get("page_title", f"文档{i}"))
+        page_title = choose_display_title(page.get("page_title", f"文档{i}"))
 
         print(f"\n处理文档 {i}/{len(selected_pages)}: {page_title}")
 
@@ -992,6 +1219,8 @@ def main():
             page_title=page_title,
             num_questions=num_questions,
         )
+
+        generated_for_page = 0
 
         for item in question_items:
             question = item["question"]
@@ -1004,8 +1233,8 @@ def main():
                 print(f"  - 跳过问题（无证据）: {question}")
                 continue
 
-            if not has_substantive_evidence(question, evidence):
-                print(f"  - 跳过问题（证据非正文/多为引用）: {question}")
+            if not has_substantive_evidence(question, evidence, page_title=page_title, task_type=task_type):
+                print(f"  - 跳过问题（证据不足）: {question}")
                 continue
 
             llm_answer = try_llama_generation(
@@ -1021,7 +1250,7 @@ def main():
                 anchor=anchor,
             )
 
-            if not is_valid_qa(question, answer, evidence):
+            if not is_valid_qa(question, answer, evidence, page_title=page_title, task_type=task_type):
                 print(f"  - 跳过低质量QA: {question}")
                 continue
 
@@ -1038,10 +1267,49 @@ def main():
                 "context": content[:1500],
                 "source_url": page.get("source_url", ""),
                 "difficulty": estimate_difficulty(task_type, evidence),
-                "notes": f"自动生成的更真实法例QA案例，anchor_type: {anchor_type}",
+                "notes": f"自动生成的第五轮平衡版法例QA案例，anchor_type: {anchor_type}",
             })
             print(f"  + 已生成QA: {question}")
             qa_index += 1
+            generated_for_page += 1
+
+        # 每个文档尽量保底 1 题
+        if generated_for_page == 0:
+            fallback_question = f"{page_title}主要规范什么事项？"
+            evidence = retrieve_relevant_sentences(fallback_question, content, anchor=page_title, top_k=3)
+            if not evidence:
+                evidence = split_sentences(content)[:2]
+
+            if evidence:
+                answer = try_llama_generation(
+                    question=fallback_question,
+                    context=content,
+                    anchor=page_title,
+                    model=getattr(settings, "generation_model", "qwen3.5:4b"),
+                ) or generate_answer_from_context_simple(
+                    question=fallback_question,
+                    context=content,
+                    anchor=page_title,
+                )
+
+                if not answer_is_inconsistent(answer, page_title):
+                    qa_pairs.append({
+                        "question_id": build_question_id(page, qa_index),
+                        "task_type": "summary",
+                        "programme_name": page_title,
+                        "expected_page_ids": [page.get("page_id", "")] if page.get("page_id") else [],
+                        "expected_sections": [],
+                        "question": fallback_question,
+                        "key_points": build_key_points(page_title, evidence),
+                        "reference_answer": answer,
+                        "evidence": evidence,
+                        "context": content[:1500],
+                        "source_url": page.get("source_url", ""),
+                        "difficulty": "easy",
+                        "notes": "自动生成的第五轮平衡版保底概览题",
+                    })
+                    print(f"  + 已生成保底QA: {fallback_question}")
+                    qa_index += 1
 
     output_path = Path(settings.benchmark_path)
     output_path.parent.mkdir(parents=True, exist_ok=True)
