@@ -22,9 +22,10 @@ def build_legislation_eval_settings() -> LegislationSettings:
         crawl_output="artifacts/legislation/pages.json",
         index_root="artifacts/indexes/legislation",
         result_root="artifacts/results/legislation_eval",
-        benchmark_path="benchmarks/legislation_eval_qa.json",
+        # benchmark_path="benchmarks/legislation_eval_qa.json",
+        benchmark_path="benchmarks/legislation_qa.json",
         manifest_path="docs/Legislation URL.md",
-        generation_model="qwen3.5:4b",
+        generation_model="qwen3.5:9b",
         generation_request_timeout=600.0,
     )
 
