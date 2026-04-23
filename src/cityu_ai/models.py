@@ -9,15 +9,6 @@ class ChunkingStrategy:
 
 
 @dataclass(frozen=True)
-class ProgrammeRecord:
-    college: str
-    department: str
-    code: str
-    title: str
-    detail_url: str
-
-
-@dataclass(frozen=True)
 class CrawlMode:
     kind: str
     college: str | None = None
@@ -84,7 +75,7 @@ class Settings:
 
 @dataclass(frozen=True, kw_only=True)
 class LegislationSettings:
-    """法例PDF处理的专用配置"""
+
     sitemap_path: str
     raw_pdf_root: str
     text_root: str
@@ -92,11 +83,11 @@ class LegislationSettings:
     index_root: str
     result_root: str
     benchmark_path: str
-    # 兼容字段（为了复用现有代码）
+    # just for furture set up var
     manifest_path: str = ""
     discovery_url: str = ""
-    raw_html_root: str = ""  # 将自动设置为raw_pdf_root
-    markdown_root: str = ""  # 将自动设置为text_root
+    raw_html_root: str = ""  
+    markdown_root: str = "" 
     
     embedding_model: str = "qwen3-embedding:0.6b"
     embedding_model_candidates: tuple[str, ...] = (
@@ -123,7 +114,6 @@ class LegislationSettings:
     )
     
     def __post_init__(self):
-        # 自动设置兼容字段
         if not self.raw_html_root:
             object.__setattr__(self, 'raw_html_root', self.raw_pdf_root)
         if not self.markdown_root:

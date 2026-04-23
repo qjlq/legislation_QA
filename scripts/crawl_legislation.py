@@ -1,5 +1,4 @@
 #!/usr/bin/env python3
-"""爬取香港政府法例PDF文档"""
 import asyncio
 import argparse
 from dataclasses import replace
@@ -17,7 +16,7 @@ def main():
     
     settings = build_legislation_settings()
     
-    # 如果有自定义sitemap路径，更新设置
+
     if args.sitemap:
         settings = replace(settings, sitemap_path=args.sitemap)
     
@@ -26,17 +25,15 @@ def main():
     print(f"PDF存储: {settings.raw_pdf_root}")
     print(f"文本存储: {settings.text_root}")
     
-    # 创建输出目录
+
     Path(settings.raw_pdf_root).mkdir(parents=True, exist_ok=True)
     Path(settings.text_root).mkdir(parents=True, exist_ok=True)
     
-    # 运行爬虫
     pages = asyncio.run(crawl_legislation_pdfs(settings, limit=args.limit))
     
     print(f"完成爬取 {len(pages)} 个PDF文档")
     print(f"结果保存到: {settings.crawl_output}")
     
-    # 统计成功和失败的数量
     success = sum(1 for p in pages if p["extraction_tier"] not in ["error", "pdf-error"])
     errors = len(pages) - success
     if errors > 0:

@@ -15,7 +15,6 @@ def build_default_settings() -> Settings:
 
 
 def build_legislation_eval_settings() -> LegislationSettings:
-    """构建法例评估专用配置"""
     return LegislationSettings(
         sitemap_path="https://www.elegislation.gov.hk/verifiedlistpdf.xml",
         raw_pdf_root="artifacts/legislation/raw",
@@ -31,9 +30,8 @@ def build_legislation_eval_settings() -> LegislationSettings:
 
 
 def build_legislation_settings() -> LegislationSettings:
-    """构建法例PDF处理的配置"""
     return LegislationSettings(
-        sitemap_path="https://www.elegislation.gov.hk/verifiedlistpdf.xml",  # 包含7683个PDF的已验证列表
+        sitemap_path="https://www.elegislation.gov.hk/verifiedlistpdf.xml",  # 7683 PDF
         raw_pdf_root="artifacts/legislation/raw",
         text_root="artifacts/legislation/text",
         crawl_output="artifacts/legislation/pages.json",

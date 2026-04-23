@@ -5,7 +5,6 @@ from collections.abc import Callable
 from datetime import UTC, datetime
 from pathlib import Path
 
-from cityu_ai.crawler.manifest import load_programme_manifest
 from cityu_ai.qa.pipeline import answer_question
 
 
@@ -207,97 +206,4 @@ def write_summary_files(
         writer.writerow({field: _csv_value(summary[field]) for field in SUMMARY_FIELDS})
 
 
-def run_evaluation(app_settings, progress: Callable[[str], None] | None = None) -> Path:
-    emit = progress or (lambda _message: None)
-    emit("Evaluation pipeline")
-    emit("[1/4] Load benchmark")
-    benchmark = json.loads(Path(app_settings.benchmark_path).read_text())
-    emit("[2/4] Validate manifest and expected page ids")
-    manifest = load_programme_manifest(app_settings.manifest_path)
-    embedding_backend = getattr(app_settings, "embedding_backend", "ollama")
-    chunking_mode = getattr(app_settings, "chunking_mode", "structural-char-threshold")
-    known_page_ids = {page_id for page_id, _url in manifest}
-    for case in benchmark["cases"]:
-        missing = set(case["expected_page_ids"]) - known_page_ids
-        if missing:
-            raise ValueError(f"Unknown page_id in benchmark case {case['question_id']}: {sorted(missing)}")
 
-    run_id = datetime.now(UTC).strftime("%Y%m%dT%H%M%S%fZ")
-    run_dir = Path(app_settings.result_root) / run_id
-    run_dir.mkdir(parents=True, exist_ok=False)
-
-    retrieval_path = run_dir / "retrievals.jsonl"
-    answer_path = run_dir / "answers.jsonl"
-    total_cases = len(benchmark["cases"])
-    label_rows = []
-    emit("[3/4] Run benchmark cases through QA pipeline")
-    with retrieval_path.open("x") as retrieval_handle, answer_path.open("x") as answer_handle:
-        for index, case in enumerate(benchmark["cases"], start=1):
-            result = answer_question(app_settings, case["question"])
-            retrieval_label = _retrieval_label(case["expected_page_ids"], result["retrievals"])
-            scores = _score_case(case, result, retrieval_label)
-            label_rows.append(
-                {
-                    "question_id": case["question_id"],
-                    "retrieval_label": retrieval_label,
-                    "response_relevance_score": scores["response_relevance_score"],
-                    "task_completion_score": scores["task_completion_score"],
-                }
-            )
-            emit(
-                f"  [{index}/{total_cases}] {case['question_id']} "
-                f"retrieval={retrieval_label} relevance={scores['response_relevance_score']} "
-                f"completion={scores['task_completion_score']:.2f}"
-            )
-            retrieval_handle.write(
-                json.dumps(
-                    {
-                        "question_id": case["question_id"],
-                        "question": case["question"],
-                        "expected_page_ids": case["expected_page_ids"],
-                        "retrieval_label": retrieval_label,
-                        "retrievals": result["retrievals"],
-                    }
-                )
-                + "\n"
-            )
-            answer_handle.write(
-                json.dumps(
-                    {
-                        "question_id": case["question_id"],
-                        "question": case["question"],
-                        "answer": result["answer"],
-                        "formatted_answer": result["formatted_answer"],
-                        "response_relevance_score": scores["response_relevance_score"],
-                        "task_completion_score": scores["task_completion_score"],
-                    }
-                )
-                + "\n"
-            )
-
-    emit("[4/4] Write run metadata")
-    summary = summarize_labels(label_rows)
-    by_task_type = summarize_by_task_type(benchmark["cases"], label_rows)
-    write_summary_files(run_dir, summary, by_task_type)
-    (run_dir / "run-metadata.json").write_text(
-        json.dumps(
-            {
-                "timestamp": run_id,
-                "manifest_path": app_settings.manifest_path,
-                "benchmark_path": app_settings.benchmark_path,
-                "canonical_urls": [url for _page_id, url in manifest],
-                "page_ids": [page_id for page_id, _url in manifest],
-                "embedding_backend": embedding_backend,
-                "embedding_model": app_settings.embedding_model,
-                "generation_model": app_settings.generation_model,
-                "chunking_mode": chunking_mode,
-                "max_chars_per_chunk": app_settings.max_chars_per_chunk,
-                "chunk_char_overlap": app_settings.chunk_char_overlap,
-                "retrieval_top_k": app_settings.retrieval_top_k,
-                "benchmark_version": benchmark["version"],
-            },
-            indent=2,
-        )
-    )
-    emit(f"[4/4] Output written: {run_dir}")
-    return run_dir

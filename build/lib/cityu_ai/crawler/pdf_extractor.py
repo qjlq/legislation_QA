@@ -6,7 +6,6 @@ from io import BytesIO
 
 @dataclass(frozen=True)
 class PDFExtractionResult:
-    """PDF提取结果，模拟MarkdownExtraction结构"""
     content: str
     extraction_tier: str = "pdf"
     page_count: int = 0
@@ -19,15 +18,6 @@ class PDFExtractionResult:
 
 
 def extract_pdf_content(pdf_bytes: bytes) -> PDFExtractionResult:
-    """
-    从PDF字节数据中提取文本内容
-    
-    Args:
-        pdf_bytes: PDF文件的字节数据
-        
-    Returns:
-        PDFExtractionResult包含提取的文本和元数据
-    """
     diagnostic_notes = []
     content_parts = []
     metadata = {}
@@ -37,30 +27,21 @@ def extract_pdf_content(pdf_bytes: bytes) -> PDFExtractionResult:
         with pdfplumber.open(BytesIO(pdf_bytes)) as pdf:
             page_count = len(pdf.pages)
             
-            # 提取元数据
             if pdf.metadata:
                 metadata = dict(pdf.metadata)
-            
-            # 逐页提取文本
+
             for i, page in enumerate(pdf.pages, 1):
                 try:
                     text = page.extract_text()
                     if text and text.strip():
-                        # 将页眉和内容合并为一个字符串
                         page_content = f"# Page {i}\n{text.strip()}"
                         content_parts.append(page_content)
                 except Exception as e:
                     diagnostic_notes.append(f"Page {i} extraction error: {e}")
                     continue
             
-            # 尝试提取表格（如果需要）
-            # for i, page in enumerate(pdf.pages, 1):
-            #     tables = page.extract_tables()
-            #     if tables:
-            #         diagnostic_notes.append(f"Page {i} has {len(tables)} tables")
     
     except Exception as e:
-        # 检查是否为PDF语法错误
         if e.__class__.__name__ == 'PDFSyntaxError' or 'syntax' in str(e).lower():
             diagnostic_notes.append(f"PDF syntax error: {e}")
         else:
@@ -94,7 +75,6 @@ def extract_pdf_content(pdf_bytes: bytes) -> PDFExtractionResult:
 
 
 def extract_pdf_from_file(filepath: str) -> PDFExtractionResult:
-    """从文件路径提取PDF内容"""
     with open(filepath, 'rb') as f:
         pdf_bytes = f.read()
     return extract_pdf_content(pdf_bytes)
