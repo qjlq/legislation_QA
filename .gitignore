@@ -8,3 +8,4 @@ AGENTS.md
 __pycache__/
 *.egg-info/
 docs/superpowers/
+build/
