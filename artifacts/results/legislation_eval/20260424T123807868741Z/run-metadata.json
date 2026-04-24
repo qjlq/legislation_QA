@@ -1,0 +1,28 @@
+{
+  "timestamp": "20260424T123807868741Z",
+  "manifest_path": "docs/Legislation URL.md",
+  "benchmark_path": "benchmarks/legislation_qa.json",
+  "canonical_urls": [
+    "https://www.elegislation.gov.hk/hk/cap1!en-zh-Hant-HK.pdf",
+    "https://www.elegislation.gov.hk/hk/cap1!en.pdf",
+    "https://www.elegislation.gov.hk/hk/cap1!zh-Hant-HK.pdf",
+    "https://www.elegislation.gov.hk/hk/cap1A!en-zh-Hant-HK.pdf",
+    "https://www.elegislation.gov.hk/hk/cap1A!en.pdf"
+  ],
+  "page_ids": [
+    "pdf-37b38ad992",
+    "pdf-7786a4dc21",
+    "pdf-b6254a9e1f",
+    "pdf-aaa7419f61",
+    "pdf-a058b765de"
+  ],
+  "embedding_backend": "ollama",
+  "embedding_model": "qwen3-embedding:0.6b",
+  "generation_model": "qwen3.5:9b",
+  "chunking_mode": "structural-char-threshold",
+  "max_chars_per_chunk": 2000,
+  "chunk_char_overlap": 200,
+  "retrieval_top_k": 4,
+  "benchmark_version": "generated-legislation-qa",
+  "num_cases": 5
+}

@@ -1,0 +1,2 @@
+num_cases,retrieval_hit_count,retrieval_miss_count,retrieval_hit_rate,response_relevance_sum,response_relevance_rate,task_completion_sum,task_completion_rate
+5,5,0,1.0000,8.0000,0.8000,2.3333,0.4667

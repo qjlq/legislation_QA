@@ -15,7 +15,7 @@
       "证据句: (1) 除非在本條例或其他條例、文書的內容出現用意相反之 (1) Save where the contrary intention appears either from thi...",
       "证据句: (1) 所有原有法律均須在作出為使它們不抵觸《基本法》及符 (1) All laws previously in force shall be construed with suc..."
     ],
-    "reference_answer": "根據提供的文本，該條例（The Ordinance）主要適用於以下情況和對象：\n\n1.  **對過往法律的詮釋**（All laws previously in force shall be construed...）：文本規定，所有在條例生效前已實施的法律，其詮釋應符合特定原則（即不得與《基本法》相抵觸）。\n2.  **英國駐港軍隊的權利、豁免及義務**（Provisions regarding the rights, immunities and obligations of the British Army in Hong Kong）。\n3.  **英文與中文的法律效果**（Provisions in respect of the legal effect of English as superior to that of Chinese）。\n4.  **附表 8 中的詞和詞句**（Words and phrases appearing in Schedule 8）。\n5.  **附表 2 中列載的行政區域**（Administrative regions listed in Schedule 2）。\n\n此外，文本還提及了一個例外情況：除非出現用意相反的情況（Unless the contrary intention appears），上述的一般原則才適用。\n\n因此，根據文本，該條例（或相關條文）的適用對象主要包括：**過往法律、英國駐港軍隊相關規定、英中法律效果規定、附表 8 詞語以及附表 2 行政區域**。文本本身並沒有限定其是否適用於「所有法律」或「所有行政區域」等更廣泛的客觀範圍，僅針對上述具體情況進行規定。",
+    "reference_answer": "1.  **適用對象與情況**\n    *   除本條例或任何其他條例、文書或文件出現相反意圖之外，適用於其內容的解釋。\n    *   適用於所有原有法律。\n\n2.  **詮釋原則**\n    *   所有原有法律須在作出為使它們不抵触《基本法》及符合。\n    *   在所有原有法律中出現的列於附表 8 的字和詞句，須按公布附表 2 的行政區劃解釋。\n\n3.  **例外情況**\n    *   有關英國駐香港軍隊的權利、豁免及義務的規定。\n    *   有關英文的法律效力高於中文的規定。",
     "evidence": [
       "(1) 除非在本條例或其他條例、文書的內容出現用意相反之 (1) Save where the contrary intention appears either from this",
       "(1) 所有原有法律均須在作出為使它們不抵觸《基本法》及符 (1) All laws previously in force shall be construed with such",
@@ -28,53 +28,57 @@
   },
   {
     "question_id": "cap1a-2994fb31-002",
-    "task_type": "summary",
+    "task_type": "procedure",
     "programme_name": "Administrative Appeals Rules",
     "expected_page_ids": [
       "pdf-a058b765de"
     ],
-    "expected_sections": [],
-    "question": "Administrative Appeals Rules主要规范什么事项？",
-    "key_points": [
-      "核心概念: Administrative Appeals Rules",
-      "证据句: Administrative Appeals Rules",
-      "证据句: These rules may be cited as the Administrative Appeals Rules."
+    "expected_sections": [
+      "程序"
     ],
-    "reference_answer": "1. 主要定义“上訴”（Appeal）的含義。\n\n2. 涉及向“首席行政长官会同行政會議”（Chief Executive in Council）的行為。\n\n3. 具體內容：\n* (a) 向“首席行政长官会同行政會議”進行的“上訴”（其他方式）。\n* (b) 向“首席行政长官会同行政會議”提出的“異議”（文字顯示為“其他”，未完整）。",
+    "question": "Administrative Appeals Rules对程序有什么要求？",
+    "key_points": [
+      "核心概念: 程序",
+      "证据句: appeal (上訴) means—",
+      "证据句: (a) an appeal to the Chief Executive in Council otherwise"
+    ],
+    "reference_answer": "根据提供的上下文无法确定",
     "evidence": [
-      "Administrative Appeals Rules",
-      "These rules may be cited as the Administrative Appeals Rules.",
-      "appeal (上訴) means—"
+      "appeal (上訴) means—",
+      "(a) an appeal to the Chief Executive in Council otherwise",
+      "(b) an objection to the Chief Executive in Council other"
     ],
     "context": "# Page 1\nAdministrative Appeals Rules\nT-2\nCap. 1A\nAdministrative Appeals Rules\n(Cap. 1 sub. leg. A)\nContents\nRule Page\n1. Citation 2\n2. Interpretation 2\n3. No appeal in certain cases 2\n4. Time for appealing 4\n5. Language of memorandum of appeal 4\n6. Notice of hearing 4\n7. Appearance of applicant 4\n8. Appearance of respondent 4\n9. Appointment of committee 6\n10. Function of committee 6\n11. Application of rules to petitions and written 8\nobjections\n12. Parties to be informed of decision 8\n13. Case stated 8\nLast updated date\n13.12.2018\n\n# Page 2\nAdministrative Appeals Rules\n2\nRule 1 Cap. 1A\nAdministrative Appeals Rules\n(Cap. 1, section 64)\n[14 November 1969]\n(Format changes—E.R. 5 of 2018)\n1. Citation\nThese rules may be cited as the Administrative Appeals Rules.\n2. Interpretation\nIn these rules, unless the context otherwise requires—\nappeal (上訴) means—\n(a) an appeal to the Chief Executive in Council otherwise\nthan by way of petition; and\n(b) an objection to the Chief Executive in Council other\nthan an objection in writing; (26 of 1998 s. 44)\napplicant (申請人) means the person who initiates an appeal;\ncommittee (委員會) means a committee of members of the\nExecutive Council appointed under paragraph (1) of rule 9;\nOrdinance (條例) means any Ordinance by which an appeal is\nprovided;\nrespondent (答辯人) means any public officer who, or the head\nof any Government department which, is concerned in an\nappeal.\n3. No appeal in certain cases\nNo appeal shall lie if proceedings in respect of the matte",
     "source_url": "https://www.elegislation.gov.hk/hk/cap1A!en.pdf",
-    "difficulty": "easy",
-    "notes": "自动生成的第五轮平衡版保底概览题"
+    "difficulty": "medium",
+    "notes": "自动生成的第五轮平衡版法例QA案例，anchor_type: procedure-sentence"
   },
   {
     "question_id": "cap1-e8e85bb8-003",
-    "task_type": "summary",
+    "task_type": "procedure",
     "programme_name": "Interpretation and General Clauses Ordinance",
     "expected_page_ids": [
       "pdf-7786a4dc21"
     ],
-    "expected_sections": [],
-    "question": "Interpretation and General Clauses Ordinance主要规范什么事项？",
+    "expected_sections": [
+      "委員會"
+    ],
+    "question": "Interpretation and General Clauses Ordinance对委員會有什么要求？",
     "key_points": [
-      "核心概念: Interpretation and General Clauses Ordinance",
-      "证据句: (a) in Hong Kong, means a declaration under the repealed",
-      "证据句: (b) in any other common law jurisdiction, means a"
+      "核心概念: 委員會",
+      "证据句: Administrative Appeals Board (行政上訴委員會) means the",
+      "证据句: (a) in Hong Kong, means a declaration under the repealed"
     ],
     "reference_answer": "根据提供的上下文无法确定",
     "evidence": [
+      "Administrative Appeals Board (行政上訴委員會) means the",
       "(a) in Hong Kong, means a declaration under the repealed",
-      "(b) in any other common law jurisdiction, means a",
-      "(d) in any other place, means a declaration made before a"
+      "(b) in any other common law jurisdiction, means a"
     ],
     "context": "# Page 1\nInterpretation and General Clauses Ordinance\nT-2\nCap. 1\nInterpretation and General Clauses Ordinance\n(Cap. 1)\nContents\nSection Page\nPart I\nShort Title and Application\n1. Short title 1-2\n2. Application 1-2\n2A. Laws previously in force 1-4\nPart II\nInterpretation of Words and Expressions\n3. Interpretation of words and expressions 2-2\n3AA. References to upholding Basic Law and 2-36\nbearing allegiance to HKSAR\n3A. References to former or retired judge 2-42\n4. (Repealed) 2-44\n5. Grammatical variations and cognate 2-44\nexpressions\n6. References to Government property 2-44\n7. Provisions for gender and number 2-44\n8. Service by post 2-46\n9. Chinese and English words and expressions 2-46\nLast updated date\n18.12.2025\n\n# Page 2\nInterpretation and General Clauses Ordinance\nT-4\nCap. 1\nSection Page\n10. (Repealed) 2-46\nPart IIA\nGeneral Provisions as to Laws in Both\nOfficial Languages\n10A. Application of Part IIA 2A-2\n10B. Construction of Ordinances in both official 2A-2\nlanguages\n10C. Expressions of common law 2A-2\n10D. Name of statutory body corporate 2A-4\n10E. Words etc. in the official languages may be 2A-4\ndeclared as equivalents\nPart III\nGeneral Provisions as to Ordinances\n11. Ordinance to be public Ordinance 3-2\n12. (Repealed) 3-2\n13. Citation of Ordinance 3-2\n14. (Repealed) 3-4\n15. Reference to Ordinance as amended 3-4\n16. Citation of part of Ordinance 3-4\n17. Construction of reference to Ordinance, 3-4\nsection, etc.\n18. Marginal notes and section headings 3-6\n19. General pri",
     "source_url": "https://www.elegislation.gov.hk/hk/cap1!en.pdf",
-    "difficulty": "easy",
-    "notes": "自动生成的第五轮平衡版保底概览题"
+    "difficulty": "medium",
+    "notes": "自动生成的第五轮平衡版法例QA案例，anchor_type: procedure-subject"
   },
   {
     "question_id": "cap1a-c3c34a45-004",
@@ -92,7 +96,7 @@
       "证据句: (a) 向行政長官會同行政會議提出的上訴，但以請願書 (a) an appeal to the Chief Executive in Council otherwise",
       "证据句: (a) 任何上訴，或任何一類上訴；"
     ],
-    "reference_answer": "- **向行政長官會同行政會議提出的上訴**。\n- **任何上訴，或任何一類上訴**（行政長官會同行政會議可酌情決定將任何上訴或任何一類上訴適用此規則）。\n- **任何以請願書形式提出的上訴，或任何一類該等上訴**。",
+    "reference_answer": "根据提供的证据，这些规则适用于以下情况：\n\n1.  **向行政长官会同行政会议提出的上訴**（Appeals to the Chief Executive in Council）。\n2.  **任何上訴或任何一類上訴**（Any appeal or any class of appeals）。\n3.  **以請願書形式提交的任何上訴**（Any appeal... submitted in the form of a memorial）。\n\n此外，文中还提到在“任何上訴”（In any appeal）的情况下，相关程序可能会适用。",
     "evidence": [
       "(a) 向行政長官會同行政會議提出的上訴，但以請願書 (a) an appeal to the Chief Executive in Council otherwise",
       "(a) 任何上訴，或任何一類上訴；",
@@ -102,5 +106,32 @@
     "source_url": "https://www.elegislation.gov.hk/hk/cap1A!en-zh-Hant-HK.pdf",
     "difficulty": "medium",
     "notes": "自动生成的第五轮平衡版法例QA案例，anchor_type: applicability-sentence"
+  },
+  {
+    "question_id": "cap1a-c8a7adc5-005",
+    "task_type": "procedure",
+    "programme_name": "《行政上訴規則》 Administrative Appeals Rules",
+    "expected_page_ids": [
+      "pdf-aaa7419f61"
+    ],
+    "expected_sections": [
+      "行政上訴"
+    ],
+    "question": "《行政上訴規則》 Administrative Appeals Rules对行政上訴有什么要求？",
+    "key_points": [
+      "核心概念: 行政上訴",
+      "证据句: 《行政上訴規則》",
+      "证据句: 《行政上訴規則》 Administrative Appeals Rules"
+    ],
+    "reference_answer": "根據您提供的資訊片段，雖然提到了「向行政長官會同行政會議提出的上訴，但以請願書」，這暗示了某種特定的提交形式，但由於提供的文獻內容極度不完整，無法確認這是否適用於所有行政上訴，或是僅限於特定情況。\n\n因此，基於目前提供的碎片化證據，無法確定提出行政上訴是否**必須**遵循特定要求（例如是否必須使用請願書）。\n\n**回答：根據現有證據，無法確定。**\n\n（注：您提供的文本片段包含大量看似是模型内部推理或日志的元数据，如 \"Fragment:\", \"This implies...\", \"Wait, one more check...\" 等。我仅针对您提供的核心文本片段做出了判断。）",
+    "evidence": [
+      "《行政上訴規則》",
+      "《行政上訴規則》 Administrative Appeals Rules",
+      "本規則可引稱為《行政上訴規則》。"
+    ],
+    "context": "# Page 1\nC-1\n《行政上訴規則》\n( 第 1 章，附屬法例 A)\nAdministrative Appeals Rules\n(Cap. 1 sub. leg. A)\n版本日期\nVersion date\n13.12.2018\n經核證文本\nVerified Copy\n《( 法例發布條例》(第614章)第5條)\n(Legislation Publication Ordinance (Cap. 614), section 5)\n如某內頁的頁底標明: A provision is presumed to be correctly stated as at the above\n․“經核證文本”；及 version date if it is on a page marked at the bottom with:\n․以下列表顯示的該頁的最後更新日期， ․ the words “Verified Copy”; and\n該頁所載條文即視作於上述“版本日期”的正確版本。 ․ the last updated date shown in this table for the page.\n此文本所載條文，如並非正在實施，會有附註作說明。 Any provision included in this copy that is not in force is marked\naccordingly.\n條文Provision 頁數Page number 最後更新日期Last updated date\n整條Whole 1—10 13.12.2018\n尚未實施的條文/修訂 —— Provisions / Amendments not yet in operation —\n尚未實施的條文及修訂的資料，可於「電子版香港法例」(http://www.elegislation.gov.hk) Please see Hong Kong e-Legislation (http://www.elegislation.gov.hk) for information of\n閱覽。 provisions and amendments not yet in operation.\n\n# Page 2\n《行政上訴規則》 Administrative Appeals Rules\nE-1 E-2\n第1A章 Cap. 1A\n制定史 Enactment History\n本為1969年第164號法律公告 —— 1971年編正版，1975年第92號， Originally L.N. 164 of 1969 — R. Ed. 1971, 92 of 1975, L.N. (C) 2 of\n1992年第(C)2號法律公告(中文真確本)，1994年第14號，1998年 1992(Chinese authentic version), 14 of 1994, 26 of 1998, 32 of 2000, E.R.\n第26號，2000年第32號，2018年第5號編輯修訂紀錄 5 of 2018\n最後更新日期 Last updated date\n13.12.2018 13.12.2018\n\n# Page 3\n《行政上訴規則》 Administrative Appeals Rules\nT-1 T-2\n第1A章 Cap. 1A\n《行政上訴規則》 Administrative Appeals Rules\n( 第 1 章，附屬法例 A) (Cap. 1 sub. leg. A)\n目錄 Contents\n條次 頁次 Rule ",
+    "source_url": "https://www.elegislation.gov.hk/hk/cap1A!en-zh-Hant-HK.pdf",
+    "difficulty": "medium",
+    "notes": "自动生成的第五轮平衡版法例QA案例，anchor_type: procedure-subject"
   }
 ]

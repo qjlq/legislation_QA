@@ -1,0 +1,34 @@
+{
+  "overall": {
+    "num_cases": 5,
+    "retrieval_hit_count": 5,
+    "retrieval_miss_count": 0,
+    "retrieval_hit_rate": 1.0,
+    "response_relevance_sum": 8.0,
+    "response_relevance_rate": 0.8,
+    "task_completion_sum": 2.3333333333333335,
+    "task_completion_rate": 0.4666666666666667
+  },
+  "by_task_type": {
+    "applicability": {
+      "num_cases": 2,
+      "retrieval_hit_count": 2,
+      "retrieval_miss_count": 0,
+      "retrieval_hit_rate": 1.0,
+      "response_relevance_sum": 2.0,
+      "response_relevance_rate": 0.5,
+      "task_completion_sum": 0.5,
+      "task_completion_rate": 0.25
+    },
+    "procedure": {
+      "num_cases": 3,
+      "retrieval_hit_count": 3,
+      "retrieval_miss_count": 0,
+      "retrieval_hit_rate": 1.0,
+      "response_relevance_sum": 6.0,
+      "response_relevance_rate": 1.0,
+      "task_completion_sum": 1.8333333333333333,
+      "task_completion_rate": 0.611111111111111
+    }
+  }
+}

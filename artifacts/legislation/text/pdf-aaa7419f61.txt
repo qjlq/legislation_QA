@@ -1,0 +1,206 @@
+# Page 1
+C-1
+《行政上訴規則》
+( 第 1 章，附屬法例 A)
+Administrative Appeals Rules
+(Cap. 1 sub. leg. A)
+版本日期
+Version date
+13.12.2018
+經核證文本
+Verified Copy
+《( 法例發布條例》(第614章)第5條)
+(Legislation Publication Ordinance (Cap. 614), section 5)
+如某內頁的頁底標明: A provision is presumed to be correctly stated as at the above
+․“經核證文本”；及 version date if it is on a page marked at the bottom with:
+․以下列表顯示的該頁的最後更新日期， ․ the words “Verified Copy”; and
+該頁所載條文即視作於上述“版本日期”的正確版本。 ․ the last updated date shown in this table for the page.
+此文本所載條文，如並非正在實施，會有附註作說明。 Any provision included in this copy that is not in force is marked
+accordingly.
+條文Provision 頁數Page number 最後更新日期Last updated date
+整條Whole 1—10 13.12.2018
+尚未實施的條文/修訂 —— Provisions / Amendments not yet in operation —
+尚未實施的條文及修訂的資料，可於「電子版香港法例」(http://www.elegislation.gov.hk) Please see Hong Kong e-Legislation (http://www.elegislation.gov.hk) for information of
+閱覽。 provisions and amendments not yet in operation.
+
+# Page 2
+《行政上訴規則》 Administrative Appeals Rules
+E-1 E-2
+第1A章 Cap. 1A
+制定史 Enactment History
+本為1969年第164號法律公告 —— 1971年編正版，1975年第92號， Originally L.N. 164 of 1969 — R. Ed. 1971, 92 of 1975, L.N. (C) 2 of
+1992年第(C)2號法律公告(中文真確本)，1994年第14號，1998年 1992(Chinese authentic version), 14 of 1994, 26 of 1998, 32 of 2000, E.R.
+第26號，2000年第32號，2018年第5號編輯修訂紀錄 5 of 2018
+最後更新日期 Last updated date
+13.12.2018 13.12.2018
+
+# Page 3
+《行政上訴規則》 Administrative Appeals Rules
+T-1 T-2
+第1A章 Cap. 1A
+《行政上訴規則》 Administrative Appeals Rules
+( 第 1 章，附屬法例 A) (Cap. 1 sub. leg. A)
+目錄 Contents
+條次 頁次 Rule Page
+1. 引稱 1 1. Citation 2
+2. 釋義 1 2. Interpretation 2
+3. 在某些情況下沒有上訴的權利 1 3. No appeal in certain cases 2
+4. 上訴時限 3 4. Time for appealing 4
+5. 上訴摘要所用語文 3 5. Language of memorandum of appeal 4
+6. 聆訊通知 3 6. Notice of hearing 4
+7. 申請人的出席 3 7. Appearance of applicant 4
+8. 答辯人的出席 3 8. Appearance of respondent 4
+9. 委員會的委任 5 9. Appointment of committee 6
+10. 委員會的職能 5 10. Function of committee 6
+11. 規則對請願及書面反對的適用情況 7 11. Application of rules to petitions and written 8
+objections
+12. 須獲通知決定的當事人 7 12. Parties to be informed of decision 8
+13. 案件呈述 7 13. Case stated 8
+最後更新日期 Last updated date
+13.12.2018 13.12.2018
+
+# Page 4
+《行政上訴規則》 Administrative Appeals Rules
+1 2
+第1A章 第1條 Rule 1 Cap. 1A
+《行政上訴規則》 Administrative Appeals Rules
+(第1章第64條) (Cap. 1, section 64)
+[1969年11月14日] [14 November 1969]
+(格式變更——2018年第5號編輯修訂紀錄) (Format changes—E.R. 5 of 2018)
+1. 引稱 1. Citation
+本規則可引稱為《行政上訴規則》。 These rules may be cited as the Administrative Appeals Rules.
+2. 釋義 2. Interpretation
+在本規則中，除文意另有所指外 —— In these rules, unless the context otherwise requires—
+上訴 (appeal)指 —— appeal (上訴) means—
+(a) 向行政長官會同行政會議提出的上訴，但以請願書 (a) an appeal to the Chief Executive in Council otherwise
+形式提出者除外；及 than by way of petition; and
+(b) 向行政長官會同行政會議提出的反對，但書面反對 (b) an objection to the Chief Executive in Council other
+除外； (1998年第26號第44條) than an objection in writing; (26 of 1998 s. 44)
+申請人 (applicant)指提出上訴的人； applicant (申請人) means the person who initiates an appeal;
+委員會 (committee)指根據第9條第(1)款委任的、由行政會議 committee (委員會) means a committee of members of the
+議員組成的委員會； (1998年第26號第44條) Executive Council appointed under paragraph (1) of rule 9;
+條例 (Ordinance)指訂定可提出上訴的條例； Ordinance (條例) means any Ordinance by which an appeal is
+答辯人 (respondent)指上訴所涉及的公職人員，或上訴所涉及 provided;
+的政府部門的首長。 respondent (答辯人) means any public officer who, or the head
+of any Government department which, is concerned in an
+appeal.
+3. 在某些情況下沒有上訴的權利 3. No appeal in certain cases
+如有關上訴的事項已在法院進行或提出訴訟，即沒有上訴的 No appeal shall lie if proceedings in respect of the matter of the
+最後更新日期 Last updated date
+13.12.2018 經核證文本 Verified Copy 13.12.2018
+
+# Page 5
+《行政上訴規則》 Administrative Appeals Rules
+3 4
+第1A章 第4條 Rule 4 Cap. 1A
+權利。 appeal have already been taken or initiated before a court.
+4. 上訴時限 4. Time for appealing
+申請人擬就某項決定提出上訴，須於該項決定的通知發給他 An applicant shall submit for the consideration of the Chief
+後30日內，向行政長官會同行政會議呈交一份摘要書，述明 Executive in Council a written memorandum, setting out the
+他所倚賴的上訴理由，供行政長官會同行政會議考慮。 grounds of appeal upon which he relies, within 30 days after the
+(1998年第26號第44條) notification to him of the decision against which he wishes to
+appeal.
+(26 of 1998 s. 44; E.R. 5 of 2018)
+5. 上訴摘要所用語文 5. Language of memorandum of appeal
+上訴摘要須以中文或英文書寫，並送交行政會議秘書，行政 A memorandum of appeal shall be written in the English or
+會議秘書須將該上訴摘要的副本一份轉交答辯人。 Chinese language and delivered to the Clerk to the Executive
+(1994年第14號第24條；1998年第26號第44條) Council who shall forward a copy thereof to the respondent.
+(14 of 1994 s. 24)
+6. 聆訊通知 6. Notice of hearing
+行政會議秘書須於上訴聆訊之前不少於7日向申請人發出聆 The Clerk to the Executive Council shall give the applicant not less
+訊通知，並須向申請人發給本規則文本一份。 than 7 days’ notice of the hearing of the appeal, and shall furnish
+(1994年第14號第24條；1998年第26號第44條) the applicant with a copy of these rules.
+(14 of 1994 s. 24; E.R. 5 of 2018)
+7. 申請人的出席 7. Appearance of applicant
+申請人可隨本身意願，出席上訴聆訊，並可親自陳述或由大 The applicant may, if he so desires, be present at the hearing of the
+律師、律師代表陳述： appeal and be heard either in person or by counsel or solicitor:
+但如他選擇由大律師或律師代表陳述，則他本人不得親自陳 Provided that if he elects to be heard by his counsel or solicitor he
+述，除非經行政長官會同行政會議特別許可，或經根據第9條 shall not himself also be heard save by special leave of the Chief
+委任以聆訊該上訴的委員會特別許可，方不在此限。 Executive in Council or of a committee appointed under rule 9 for
+(1998年第26號第44條) the purpose of hearing such appeal.
+(26 of 1998 s. 44)
+8. 答辯人的出席 8. Appearance of respondent
+最後更新日期 Last updated date
+13.12.2018 經核證文本 Verified Copy 13.12.2018
+
+# Page 6
+《行政上訴規則》 Administrative Appeals Rules
+5 6
+第1A章 第9條 Rule 9 Cap. 1A
+答辯人可隨本身意願，出席上訴聆訊，並可親自陳述或由大 The respondent may, if he so desires, be present at the hearing of
+律師、律師代表陳述： the appeal and be heard either in person or by counsel or solicitor:
+但如他選擇由大律師或律師代表陳述，則他本人不得親自陳 Provided that if he elects to be heard by his counsel or solicitor
+述，除非經行政長官會同行政會議特別許可，或經根據第9條 he shall not himself be heard except by special leave of the Chief
+委任以聆訊該上訴的委員會特別許可，方不在此限。 Executive in Council or of a committee appointed under rule 9 for
+(1998年第26號第44條) the purpose of hearing such appeal.
+(26 of 1998 s. 44)
+9. 委員會的委任 9. Appointment of committee
+(1) 行政長官會同行政會議可委任一個由不少於兩名行政會 (1) The Chief Executive in Council may appoint a committee of
+議議員組成的委員會，以聆訊 —— not less than two members of the Executive Council for the
+(a) 任何上訴，或任何一類上訴； purpose of hearing—
+(a) any appeal or class of appeals;
+(b) 任何以請願書形式提出的上訴，或任何一類該等上
+訴；或 (b) any appeal by way of petition or any class of such
+(c) 任何以書面向行政長官會同行政會議提出的反對， appeals; or
+或任何一類該等反對。 (c) any objection in writing to the Chief Executive in
+(2) 行政長官會同行政會議可酌情決定將任何上訴或任何一 Council or any class of such objections.
+類上訴，任何以請願書形式提出的上訴或任何一類該等 (2) The Chief Executive in Council may in his discretion refer
+上訴，或任何書面反對或任何一類該等反對交由委員會 any appeal or class of appeals, any appeal by way of petition
+聆訊。 or any class of such appeals, or any objection in writing
+(1998年第26號第44條) or any class of such objections to the committee for such
+purpose.
+(26 of 1998 s. 44)
+10. 委員會的職能 10. Function of committee
+(1) 委員會須聆訊任何根據第9條第(2)款交其處理的事項， (1) A committee shall hear any matter referred to it under
+並須向行政長官會同行政會議建議對該事項應作的決定： paragraph (2) of rule 9 and shall advise the Chief Executive
+但行政長官會同行政會議並非必須接納該委員會的建議。 in Council as to the decision that should be made thereon:
+(2) 委員會所有聆訊均須以非公開形式進行。 Provided that the Chief Executive in Council shall not be
+bound to accept the advice of such committee.
+(1998年第26號第44條)
+(2) Every hearing by a committee shall be in camera.
+最後更新日期 Last updated date
+13.12.2018 經核證文本 Verified Copy 13.12.2018
+
+# Page 7
+《行政上訴規則》 Administrative Appeals Rules
+7 8
+第1A章 第11條 Rule 11 Cap. 1A
+(26 of 1998 s. 44)
+11. 規則對請願及書面反對的適用情況 11. Application of rules to petitions and written objections
+第7及8條適用於交由委員會聆訊的、以請願書形式提出的上 Rules 7 and 8 shall apply to any appeal by way of petition, or
+訴或以書面提出的反對，猶如適用於上訴一樣。 objection in writing, which is referred to a committee, in same
+manner as to an appeal.
+12. 須獲通知決定的當事人 12. Parties to be informed of decision
+在上訴裁決之後14日內，行政會議秘書須將行政長官會同行 The applicant and the respondent shall be informed of the decision
+政會議所作決定通知申請人及答辯人，或依照行政長官會同 of the Chief Executive in Council by the Clerk to the Executive
+行政會議指定，在其他期限內或以其他方式作出通知。 Council in writing within 14 days after the determination of the
+(1994年第14號第24條；1998年第26號第44條) appeal or within such other time or in such other manner as the
+Chief Executive in Council may specify.
+(14 of 1994 s. 24; 26 of 1998 s. 44; E.R. 5 of 2018)
+13. 案件呈述 13. Case stated
+(1) 行政長官會同行政會議可就向其提出的上訴，酌情決定 (1) In any appeal the Chief Executive in Council may in his
+指示作案件呈述，以便對該上訴所涉及的法律問題，徵 discretion direct a case to be stated for the opinion of the
+取上訴法庭的意見。 Court of Appeal on any question of law involved in any
+(2) 該案件呈述所用詞語須經各有關當事人同意，如各當事 appeal submitted to him.
+人不能達成一致意見，則由上訴法庭決定。 (2) The terms of any such case shall be agreed upon by the
+(3) 上訴法庭須就該案件呈述所引起的法律問題進行聆訊及 parties concerned, or, in the event of their failure to agree,
+作出裁決，並須將該案交回行政長官會同行政會議，由 shall be settled by the Court of Appeal.
+行政長官會同行政會議藉命令使該項聆訊結果生效。上 (3) The Court of Appeal shall hear and determine the question
+訴法庭進行聆訊的訟費由上訴法庭酌情決定。 of law arising on any case stated as aforesaid, and shall remit
+the matter to the Chief Executive in Council who shall give
+effect by order to the finding of the court. The costs of such
+hearing before the Court of Appeal shall be in the discretion
+of the Court of Appeal.
+最後更新日期 Last updated date
+13.12.2018 經核證文本 Verified Copy 13.12.2018
+
+# Page 8
+《行政上訴規則》 Administrative Appeals Rules
+9 10
+第1A章 第13條 Rule 13 Cap. 1A
+(4) 在上訴法庭就案件呈述進行聆訊時，上訴任何一方當事 (4) Any party to the appeal shall be entitled to be heard by
+人均有由大律師代表陳述或親自陳述的權利。 counsel or in person on the hearing before the Court of
+(1975年第92號第59條；1998年第26號第44條；2000年第 Appeal of any case so stated.
+32號第48條) (92 of 1975 s. 59; 26 of 1998 s. 44)
+最後更新日期 Last updated date
+13.12.2018 經核證文本 Verified Copy 13.12.2018

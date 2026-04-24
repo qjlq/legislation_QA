@@ -1,7 +1,6 @@
 .DS_Store
 .venv/
 .worktrees/
-artifacts/
 .playwright-mcp/
 tests/
 AGENTS.md
