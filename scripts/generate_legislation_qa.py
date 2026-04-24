@@ -1,6 +1,4 @@
 #!/usr/bin/env python3
-"""从法例文档生成更真实且平衡的QA评估数据集（第五轮平衡版）"""
-
 import hashlib
 import json
 import random
@@ -12,7 +10,7 @@ from cityu_ai.config import build_legislation_settings
 
 
 RANDOM_SEED = 42
-
+# both rule setting base on the observation on raw pdf
 NOISE_PHRASES = {
     "page",
     "page 1",
@@ -1051,7 +1049,7 @@ def try_llama_generation(question: str, context: str, anchor: str = "", model: s
         evidence = retrieve_relevant_sentences(question, context, anchor=anchor, top_k=5)
         if not evidence:
             return None
-
+        # use chinese since the legislation file is chinese
         prompt = f"""你是一个法律问答助手。请严格依据以下证据回答问题，不要补充外部知识，不要编造。
 如果证据不足，请明确回答：根据提供的上下文无法确定。
 
@@ -1274,7 +1272,7 @@ def main():
             qa_index += 1
             generated_for_page += 1
 
-        # 每个文档尽量保底 1 题
+        # at least 1 question for 1 file
         if generated_for_page == 0:
             fallback_question = f"{page_title}主要规范什么事项？"
             evidence = retrieve_relevant_sentences(fallback_question, content, anchor=page_title, top_k=3)
