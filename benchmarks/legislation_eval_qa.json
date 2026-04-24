@@ -1,0 +1,292 @@
+{
+  "version": "legislation-1.0",
+  "description": "香港政府法例PDF QA评估数据集（自动增强版），包含50个法例问答对",
+  "cases": [
+    {
+      "question_id": "cap2n-02fe04-000",
+      "task_type": "definition",
+      "programme_name": "《水務署暫記帳》",
+      "expected_page_ids": [
+        "pdf-d1faff7f16"
+      ],
+      "expected_sections": [
+        "Page 1",
+        "水務署暫記帳"
+      ],
+      "question": "什么是Page 1？",
+      "key_points": [
+        "涉及章节: Page 1",
+        "核心概念: 什么是"
+      ],
+      "reference_answer": "根據上下文，Page 1 是《水務署暫記帳》文件的第一頁，內容包含立法局於 1996 年 10 月 30 日通過的決議，核准設立水務署暫記帳，並规定了该账户的用途、管理及支付原则。",
+      "notes": "自动生成的法例QA案例，原始难度: hard"
+    },
+    {
+      "question_id": "cap2n-cf8438-001",
+      "task_type": "applicability",
+      "programme_name": "《水務署暫記帳》",
+      "expected_page_ids": [
+        "pdf-d1faff7f16"
+      ],
+      "expected_sections": [
+        "Page 1",
+        "水務署暫記帳"
+      ],
+      "question": "Page 2的适用条件是什么？",
+      "key_points": [
+        "涉及章节: Page 1",
+        "核心概念: Page"
+      ],
+      "reference_answer": "Page 2 列載《水務署暫記帳》的兩項適用條件：\n\n1.  **支付總額限制**（第 (e) 段）：根據 (d) 段支付的總額，在財政司司長指明的任何期間內，不得超逾其所決定的限額。\n2.  **負債總額限制**（第 (f) 段）：在任何時候，該暫記帳的負債總額均不得超逾 $100,000,000 或財政司司長所決定的較低數額。",
+      "notes": "自动生成的法例QA案例，原始难度: easy"
+    },
+    {
+      "question_id": "cap2k-749317-002",
+      "task_type": "provisions",
+      "programme_name": "《機電工程署暫記帳》 Electrical and Mechanical Services Department Suspense Account",
+      "expected_page_ids": [
+        "pdf-651d2b5558"
+      ],
+      "expected_sections": [
+        "Page 1",
+        "機電工程署暫記帳"
+      ],
+      "question": "关于Page 1有哪些规定？",
+      "key_points": [
+        "涉及章节: Page 1",
+        "核心概念: 关于"
+      ],
+      "reference_answer": "基于提供的上下文，Page 1 主要记载了文件的元信息及状态，并未包含具体的操作规定。具体内容如下：\n\n1.  **文件名称**：《機電工程署暫記帳》（Cap. 2 附屬法例 K）。\n2.  **法律状态**：已取消 (Cancelled)。\n3.  **版本日期**：1997 年 12 月 31 日。\n4.  **制定史**：原为 1990 年第 383 号公告制定，后经过 1995 年第 (C)18 号公告修订，最终于 1997 年第 611 号公告中被废除。\n\n**结论**：该页面未展示实质性法规条款，且该法规目前已失效。",
+      "notes": "自动生成的法例QA案例，原始难度: medium"
+    },
+    {
+      "question_id": "cap2k-1122b7-003",
+      "task_type": "provisions",
+      "programme_name": "《機電工程署暫記帳》 Electrical and Mechanical Services Department Suspense Account",
+      "expected_page_ids": [
+        "pdf-651d2b5558"
+      ],
+      "expected_sections": [
+        "Page 1",
+        "機電工程署暫記帳"
+      ],
+      "question": "违反本法规定会有什么后果？",
+      "key_points": [
+        "涉及章节: Page 1",
+        "核心概念: 违反本法规定会有什么后果"
+      ],
+      "reference_answer": "基于提供的上下文，**无法回答**违反该法规定会有什么后果。\n\n原因如下：\n1. 该文本仅包含法例的元数据（名称、版本日期、制定史），未包含具体的法律条文。\n2. 该法例状态明确标注为**已取消**（Cancelled），且文中没有提及违规处罚的相关规定。",
+      "notes": "自动生成的法例QA案例，原始难度: hard"
+    },
+    {
+      "question_id": "cap1d-749317-004",
+      "task_type": "provisions",
+      "programme_name": "《入境事務處副處長(權力及職責)公告》 Deputy Director of Immigration (Powers and Duties) Notice",
+      "expected_page_ids": [
+        "pdf-d1d6040472"
+      ],
+      "expected_sections": [
+        "Page 1",
+        "入境事務處副處長 ( 權力及職責 ) 公告"
+      ],
+      "question": "关于Page 1有哪些规定？",
+      "key_points": [
+        "涉及章节: Page 1",
+        "相关条款: section 5",
+        "核心概念: 关于"
+      ],
+      "reference_answer": "Page 1 is the title page of the《入境事務處副處長 ( 權力及職責 ) 公告》 (Notice of the Deputy Director of Immigration (Powers and Duties)). It contains the following information regarding provisions:\n\n*   **Document Identity**: Cap. 1 sub. leg. D. Version Date: 13.12.2018.\n*   **Provisions Coverage**: A table entry indicates the \"整條 Whole\" provision covers Page 1 to 2, with a last updated date of 13.12.2018.\n*   **Note**: It states \"This copy has been verified by the Controller\" and mentions provisions regarding unimplemented provisions and amendments.\n\nIn summary, Page 1 lists the **Whole** provision (pages 1-2) and document metadata, but does not contain substantive legal provisions itself.",
+      "notes": "自动生成的法例QA案例，原始难度: medium"
+    },
+    {
+      "question_id": "cap2d-16ba2c-005",
+      "task_type": "general",
+      "programme_name": "《獎券基金》 Lotteries Fund",
+      "expected_page_ids": [
+        "pdf-0a5e06550c"
+      ],
+      "expected_sections": [
+        "Page 1",
+        "獎券基金"
+      ],
+      "question": "Page 1的例外情况有哪些？",
+      "key_points": [
+        "涉及章节: Page 1",
+        "相关条款: section 5",
+        "法律概念: 例外"
+      ],
+      "reference_answer": "根據提供的第 1 頁（立法資訊頁面）內容，**例外情況**主要指在列表中明確標記為「尚未實施」的條文或修訂。\n\n具體如下：\n\n1.  **尚未實施的條文/修訂**\n    *   **說明**：表格中第二行（Row 2）標明了「尚未實施的條文/修訂」（Not yet in operation）。\n    *   **細節**：這些條文或修訂並未實施，日期欄位顯示為「—」（即未列出實施日期）。\n    *   **依據**：頁面上方的註釋提到「任何未生效的條文或修訂均會相應地標註」（*Any provision or amendment which is not in force will be marked accordingly*）。\n\n此外，關於**文本效力**的假設條件也涉及例外情況：\n*   **未經核對的文本**：除非條文所在的頁面標明為「Verified Copy」（已核對本），否則不能推定該條文已正確表述。\n\n**總結：**\n在第 1 頁的上下文中，主要的例外是**「尚未實施的條文/修訂」**，它們被列為不生效的項目。",
+      "notes": "自动生成的法例QA案例，原始难度: hard"
+    },
+    {
+      "question_id": "cap2r-02fe04-006",
+      "task_type": "definition",
+      "programme_name": "《2002年收入(更改及減少費用)令》",
+      "expected_page_ids": [
+        "pdf-8c2278d03b"
+      ],
+      "expected_sections": [
+        "Page 1",
+        "2002 年收入 ( 更改及減少費用 ) 令"
+      ],
+      "question": "什么是Page 1？",
+      "key_points": [
+        "涉及章节: Page 1",
+        "核心概念: 什么是"
+      ],
+      "reference_answer": "Page 1 是《2002 年收入 ( 更改及減少費用 ) 令》的页面，主要包含该法令的第 2R 章第 1 条内容，涉及商业登记证及分行登记证收费的适用範圍（第 2 条）及省免规定（第 3 条）。",
+      "notes": "自动生成的法例QA案例，原始难度: medium"
+    },
+    {
+      "question_id": "cap2r-dbb467-007",
+      "task_type": "definition",
+      "programme_name": "《2002年收入(更改及減少費用)令》",
+      "expected_page_ids": [
+        "pdf-8c2278d03b"
+      ],
+      "expected_sections": [
+        "Page 1",
+        "2002 年收入 ( 更改及減少費用 ) 令"
+      ],
+      "question": "Page 2的定义是什么？",
+      "key_points": [
+        "涉及章节: Page 1",
+        "核心概念: Page"
+      ],
+      "reference_answer": "在提供的上下文中，並未對\"Page 2\"進行文字定義。該頁面对应《2002 年收入 ( 更改及減少費用 ) 令》第 4 條，內容涉及根據《水務設施規例》減少的淡水的供應收費（減少用水收費）。",
+      "notes": "自动生成的法例QA案例，原始难度: easy"
+    },
+    {
+      "question_id": "cap2f-a28964-008",
+      "task_type": "applicability",
+      "programme_name": "《機電工程署工場服務暫記帳》 Electrical and Mechanical Services Department Workshop Services Suspense Account",
+      "expected_page_ids": [
+        "pdf-fc3f744ccc"
+      ],
+      "expected_sections": [
+        "Page 1",
+        "機電工程署工場服務暫記帳"
+      ],
+      "question": "Page 1的适用条件是什么？",
+      "key_points": [
+        "涉及章节: Page 1",
+        "核心概念: Page"
+      ],
+      "reference_answer": "根據提供的上下文，Page 1 並未列明具體的適用條件。此外，該文件狀態已標明為「已取消」。",
+      "notes": "自动生成的法例QA案例，原始难度: hard"
+    },
+    {
+      "question_id": "cap2j-a28964-009",
+      "task_type": "applicability",
+      "programme_name": "Correctional Services Industries Suspense Account",
+      "expected_page_ids": [
+        "pdf-59da70fcdf"
+      ],
+      "expected_sections": [
+        "Page 1"
+      ],
+      "question": "Page 1的适用条件是什么？",
+      "key_points": [
+        "涉及章节: Page 1",
+        "相关条款: section 30",
+        "核心概念: Page"
+      ],
+      "reference_answer": "基于 Page 1 的内容，其适用条件主要包括：\n\n1.  **立法批准**：由立法会于 1986 年 1 月 29 日通过。\n2.  **生效日期**：自 1986 年 4 月 1 日起生效。\n3.  **账户用途**：用于矫正服务工业购买材料、持有材料及提供货物和服务。\n4.  **行政管理**：由财政司长管理（可授权其他公职人员）。\n5.  **支付限制**：任何指定时期内的总付款额不得超过财政司长确定的金额。\n\n*(注：债务限制条件见 Page 2 第 (6) 段)*",
+      "notes": "自动生成的法例QA案例，原始难度: easy"
+    },
+    {
+      "question_id": "cap2j-cf8438-010",
+      "task_type": "applicability",
+      "programme_name": "Correctional Services Industries Suspense Account",
+      "expected_page_ids": [
+        "pdf-59da70fcdf"
+      ],
+      "expected_sections": [
+        "Page 1"
+      ],
+      "question": "Page 2的适用条件是什么？",
+      "key_points": [
+        "涉及章节: Page 1",
+        "相关条款: section 30",
+        "核心概念: Page"
+      ],
+      "reference_answer": "根据相关法条规定: # Page 1 Correctional Services Industries Suspense Account 2 Cap. 2J Correctional Services Industries Suspense Account Resolution of the Legislative Council (Format changes—E.R. 1 of 2017) Resolution...",
+      "notes": "自动生成的法例QA案例，原始难度: hard"
+    },
+    {
+      "question_id": "cap4-16ba2c-011",
+      "task_type": "general",
+      "programme_name": "High Court Ordinance",
+      "expected_page_ids": [
+        "pdf-0eac6fb1f0"
+      ],
+      "expected_sections": [
+        "Page 1"
+      ],
+      "question": "Page 1的例外情况有哪些？",
+      "key_points": [
+        "涉及章节: Page 1",
+        "法律概念: 例外"
+      ],
+      "reference_answer": "基于您提供的文本内容（这似乎是一份法律文件的目录页），关于“第 I 部分”和“第 II 部分”以及页面上的信息，以下是我的分析：\n\n1.  **关于“例外”的情况**：\n    *   在您提供的文本中，确实提到了“第 I 部分”和“第 II 部分”。\n    *   第 I 部分（Part I）通常包含主要的法律条款或原则。\n    *   第 II 部分（Part II）被标记为“解释”（Interpretation）。在法律文书中，“解释”部分确实经常包含对术语的定义或例外的说明，以便澄清主要条款的含义。\n    *   然而，在您提供的文本中，**并未直接列出名为“例外”的具体条目**。虽然“解释”部分*可能*包含例外情况，但文本本身没有提供这些例外的具体内容。\n\n2.  **关于“第 I 部分”和“第 II 部分”**：\n    *   文本确认了这两个部分的存在。\n    *   这表明文件结构清晰，分为主要内容和解释性内容。\n\n3.  **结论**：\n    *   您提到的“Page 1 exceptions”（第 I 部分的例外）在提供的文本中**并未直接列出**。\n    *   要找到具体的例外情况，您可能需要参考第 II 部分（解释部分）的内容，或者查看完整的法律正文（这通常不在目录页中显示）。\n\n综上所述，虽然目录暗示了可能存在例外（通过“解释”部分），但提供的文本并没有明确列出“例外”的具体内容。",
+      "notes": "自动生成的法例QA案例，原始难度: hard"
+    },
+    {
+      "question_id": "cap4-88ab0b-012",
+      "task_type": "general",
+      "programme_name": "High Court Ordinance",
+      "expected_page_ids": [
+        "pdf-0eac6fb1f0"
+      ],
+      "expected_sections": [
+        "Page 1"
+      ],
+      "question": "Page 2的例外情况有哪些？",
+      "key_points": [
+        "涉及章节: Page 1",
+        "法律概念: 例外"
+      ],
+      "reference_answer": "根据相关法条规定: # Page 1 High Court Ordinance T-2 Cap. 4 High Court Ordinance (Cap. 4) Contents Section Page Part I Preliminary 1. Short title 1-2 2. Interpretation 1-2 Part II The High Court 3. High Court 2-2 4. Con...",
+      "notes": "自动生成的法例QA案例，原始难度: hard"
+    },
+    {
+      "question_id": "cap2o-749317-013",
+      "task_type": "provisions",
+      "programme_name": "《土地基金》 Land Fund",
+      "expected_page_ids": [
+        "pdf-6cefbccf38"
+      ],
+      "expected_sections": [
+        "Page 1",
+        "土地基金"
+      ],
+      "question": "关于Page 1有哪些规定？",
+      "key_points": [
+        "涉及章节: Page 1",
+        "相关条款: section 5",
+        "核心概念: 关于"
+      ],
+      "reference_answer": "Page 1 主要包含《土地基金》（Cap. 2 附屬法例 O）的相关元数据及法律效力声明，具体规定如下：\n\n1.  **文件身份与版本日期**：\n    *   文件为《土地基金》（Cap. 2 附屬法例 O）。\n    *   版本日期为 **24.5.2024**。\n\n2.  **法律有效性声明**（依据《法例發布條例》第 5 条）：\n    *   若页面标有“经核证文本”（Verified Copy）及最后更新日期（Last Updated Date），该条文即视为于上述日期版本正确的文本。\n\n3.  **条文状态与更新说明**：\n    *   未实施（Not in force）的条文会有附注说明。\n    *   整条条文（第 1 至 8 页）于 24.5.2024 更新。\n\n4.  **查阅指引**：\n    *   未实施条文及修订信息可在“电子版香港法例”中查阅。",
+      "notes": "自动生成的法例QA案例，原始难度: medium"
+    },
+    {
+      "question_id": "cap2m-749317-014",
+      "task_type": "provisions",
+      "programme_name": "《有關簽署公文及雜項服務的費用公告》",
+      "expected_page_ids": [
+        "pdf-c00e528a0f"
+      ],
+      "expected_sections": [
+        "Page 1",
+        "有關簽署公文及雜項服務的費用公告"
+      ],
+      "question": "关于Page 1有哪些规定？",
+      "key_points": [
+        "涉及章节: Page 1",
+        "核心概念: 关于"
+      ],
+      "reference_answer": "根據 Page 1 的上下文，主要規定如下：\n\n1.  **費用收取標準**：附表第 2 欄所列的簽署及雜項服務，須收取附表第 3 欄所列的費用。\n2.  **減免權力**：財政司司長可在任何個案或任何類別的個案中，減少、寬免或退還全部或部分根據本公告須繳付的費用。\n3.  **條文狀態**：第 1 項條文（制定語式條文）已失時效而略去。\n\n**公告資訊**：《有關簽署公文及雜項服務的費用公告》（第 2M 章第 1 條），最後更新日期為 15.2.2017。",
+      "notes": "自动生成的法例QA案例，原始难度: hard"
+    }
+  ]
+}

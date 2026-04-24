@@ -1,0 +1,506 @@
+开始爬取法例PDF（限制: 50个）
+Sitemap: ../sitemapindex.xml
+PDF存储: artifacts/legislation/raw
+文本存储: artifacts/legislation/text
+  Navigating to https://www.elegislation.gov.hk/hk/cap1081!en-zh-Hant-HK.assist.pdf (attempt 1/3)
+  Initial response: 200
+  Current URL: https://www.elegislation.gov.hk/checkconfig/checkClientConfig.jsp?applicationId=RA001
+  Waiting for download...
+  Download started: https://www.elegislation.gov.hk/hk/cap1081!en-zh-Hant-HK.assist.pdf
+  Waiting for download to complete: Cap 1081 PDF (02-11-2023) (English and Traditional Chinese).pdf
+  Download saved to: /tmp/playwright-artifacts-mUjqqr/935b7e7c-ab87-4b88-af8e-3b078f03b2d5
+  Read 1144164 bytes from download
+  ✓ PDF downloaded successfully: 1144164 bytes
+  ✓ Valid PDF signature
+  Navigating to https://www.elegislation.gov.hk/hk/cap1081!zh-Hant-HK.assist.pdf (attempt 1/3)
+  Initial response: 200
+  Current URL: https://www.elegislation.gov.hk/checkconfig/checkClientConfig.jsp?applicationId=RA001
+  Waiting for download...
+  Download started: https://www.elegislation.gov.hk/hk/cap1081!zh-Hant-HK.assist.pdf
+  Waiting for download to complete: Cap 1081 PDF (02-11-2023) (Traditional Chinese).pdf
+  Download saved to: /tmp/playwright-artifacts-mUjqqr/a4b7ec84-b60d-484e-95da-acf09cc138be
+  Read 986778 bytes from download
+  ✓ PDF downloaded successfully: 986778 bytes
+  ✓ Valid PDF signature
+  Navigating to https://www.elegislation.gov.hk/hk/cap1081!en.assist.pdf (attempt 1/3)
+  Initial response: 200
+  Current URL: https://www.elegislation.gov.hk/checkconfig/checkClientConfig.jsp?applicationId=RA001
+  Waiting for download...
+  Download started: https://www.elegislation.gov.hk/hk/cap1081!en.assist.pdf
+  Waiting for download to complete: Cap 1081 PDF (02-11-2023) (English).pdf
+  Download saved to: /tmp/playwright-artifacts-mUjqqr/5a721a09-5a50-4a1b-9083-22777b929dc0
+  Read 706508 bytes from download
+  ✓ PDF downloaded successfully: 706508 bytes
+  ✓ Valid PDF signature
+  Navigating to https://www.elegislation.gov.hk/hk/cap1!en-zh-Hant-HK.pdf (attempt 1/3)
+  Initial response: 200
+  Current URL: https://www.elegislation.gov.hk/checkconfig/checkClientConfig.jsp?applicationId=RA001
+  Waiting for download...
+  Download started: https://www.elegislation.gov.hk/hk/cap1!en-zh-Hant-HK.pdf
+  Waiting for download to complete: Cap 1 Consolidated version for the Whole Chapter (18-12-2025) (English and Traditional Chinese).pdf
+  Download saved to: /tmp/playwright-artifacts-mUjqqr/399a2a8d-d3fb-484a-b5b0-30776cde2be2
+  Read 7362671 bytes from download
+  ✓ PDF downloaded successfully: 7362671 bytes
+  ✓ Valid PDF signature
+  Navigating to https://www.elegislation.gov.hk/hk/cap1!en.pdf (attempt 1/3)
+  Initial response: 200
+  Current URL: https://www.elegislation.gov.hk/checkconfig/checkClientConfig.jsp?applicationId=RA001
+  Waiting for download...
+  Download started: https://www.elegislation.gov.hk/hk/cap1!en.pdf
+  Waiting for download to complete: Cap 1 Consolidated version for the Whole Chapter (18-12-2025) (English).pdf
+  Download saved to: /tmp/playwright-artifacts-mUjqqr/0035abec-dade-47b5-a5ac-21a9ddcc3dca
+  Read 2670291 bytes from download
+  ✓ PDF downloaded successfully: 2670291 bytes
+  ✓ Valid PDF signature
+  Navigating to https://www.elegislation.gov.hk/hk/cap1!zh-Hant-HK.pdf (attempt 1/3)
+  Initial response: 200
+  Current URL: https://www.elegislation.gov.hk/checkconfig/checkClientConfig.jsp?applicationId=RA001
+  Waiting for download...
+  Download started: https://www.elegislation.gov.hk/hk/cap1!zh-Hant-HK.pdf
+  Waiting for download to complete: Cap 1 Consolidated version for the Whole Chapter (18-12-2025) (Traditional Chinese).pdf
+  Download saved to: /tmp/playwright-artifacts-mUjqqr/c98d90d5-75a3-4aeb-a073-b8d5f08dc3b5
+  Read 5861513 bytes from download
+  ✓ PDF downloaded successfully: 5861513 bytes
+  ✓ Valid PDF signature
+  Navigating to https://www.elegislation.gov.hk/hk/cap1A!en-zh-Hant-HK.pdf (attempt 1/3)
+  Initial response: 200
+  Current URL: https://www.elegislation.gov.hk/checkconfig/checkClientConfig.jsp?applicationId=RA001
+  Waiting for download...
+  Download started: https://www.elegislation.gov.hk/hk/cap1A!en-zh-Hant-HK.pdf
+  Waiting for download to complete: Cap 1A Consolidated version for the Whole Chapter (13-12-2018) (English and Traditional Chinese).pdf
+  Download saved to: /tmp/playwright-artifacts-mUjqqr/e848cf3a-80ae-47ee-95c8-d80dc7e6c0db
+  Read 1464533 bytes from download
+  ✓ PDF downloaded successfully: 1464533 bytes
+  ✓ Valid PDF signature
+  Navigating to https://www.elegislation.gov.hk/hk/cap1A!en.pdf (attempt 1/3)
+  Initial response: 200
+  Current URL: https://www.elegislation.gov.hk/checkconfig/checkClientConfig.jsp?applicationId=RA001
+  Waiting for download...
+  Download started: https://www.elegislation.gov.hk/hk/cap1A!en.pdf
+  Waiting for download to complete: Cap 1A Consolidated version for the Whole Chapter (13-12-2018) (English).pdf
+  Download saved to: /tmp/playwright-artifacts-mUjqqr/0b8a239b-5d63-441f-ba69-5ce1fcca5e17
+  Read 1068140 bytes from download
+  ✓ PDF downloaded successfully: 1068140 bytes
+  ✓ Valid PDF signature
+  Navigating to https://www.elegislation.gov.hk/hk/cap1A!zh-Hant-HK.pdf (attempt 1/3)
+  Initial response: 200
+  Current URL: https://www.elegislation.gov.hk/checkconfig/checkClientConfig.jsp?applicationId=RA001
+  Waiting for download...
+  Download started: https://www.elegislation.gov.hk/hk/cap1A!zh-Hant-HK.pdf
+  Waiting for download to complete: Cap 1A Consolidated version for the Whole Chapter (13-12-2018) (Traditional Chinese).pdf
+  Download saved to: /tmp/playwright-artifacts-mUjqqr/460f08b8-9cdd-4cf8-97a3-7dab2eafbeb5
+  Read 1190322 bytes from download
+  ✓ PDF downloaded successfully: 1190322 bytes
+  ✓ Valid PDF signature
+  Navigating to https://www.elegislation.gov.hk/hk/cap1B!en-zh-Hant-HK.pdf (attempt 1/3)
+  Initial response: 200
+  Current URL: https://www.elegislation.gov.hk/checkconfig/checkClientConfig.jsp?applicationId=RA001
+  Waiting for download...
+  Download started: https://www.elegislation.gov.hk/hk/cap1B!en-zh-Hant-HK.pdf
+  Waiting for download to complete: Cap 1B Consolidated version for the Whole Chapter (20-04-2018) (English and Traditional Chinese).pdf
+  Download saved to: /tmp/playwright-artifacts-mUjqqr/44b9c5b7-61b1-45f5-a5f1-3abd33ddde1a
+  Read 571569 bytes from download
+  ✓ PDF downloaded successfully: 571569 bytes
+  ✓ Valid PDF signature
+  Navigating to https://www.elegislation.gov.hk/hk/cap1C!en-zh-Hant-HK.pdf (attempt 1/3)
+  Initial response: 200
+  Current URL: https://www.elegislation.gov.hk/checkconfig/checkClientConfig.jsp?applicationId=RA001
+  Waiting for download...
+  Download started: https://www.elegislation.gov.hk/hk/cap1C!en-zh-Hant-HK.pdf
+  Waiting for download to complete: Cap 1C Consolidated version for the Whole Chapter (19-09-2025) (English and Traditional Chinese).pdf
+  Download saved to: /tmp/playwright-artifacts-mUjqqr/ea401ade-d7e1-4c50-9c25-5f9f9e868d56
+  Read 2165568 bytes from download
+  ✓ PDF downloaded successfully: 2165568 bytes
+  ✓ Valid PDF signature
+  Navigating to https://www.elegislation.gov.hk/hk/cap1C!en.pdf (attempt 1/3)
+  Initial response: 200
+  Current URL: https://www.elegislation.gov.hk/checkconfig/checkClientConfig.jsp?applicationId=RA001
+  Waiting for download...
+  Download started: https://www.elegislation.gov.hk/hk/cap1C!en.pdf
+  Waiting for download to complete: Cap 1C Consolidated version for the Whole Chapter (19-09-2025) (English).pdf
+  Download saved to: /tmp/playwright-artifacts-mUjqqr/5001dc4b-fc68-4c18-8004-b926149dd1f1
+  Read 1316475 bytes from download
+  ✓ PDF downloaded successfully: 1316475 bytes
+  ✓ Valid PDF signature
+  Navigating to https://www.elegislation.gov.hk/hk/cap1C!zh-Hant-HK.pdf (attempt 1/3)
+  Initial response: 200
+  Current URL: https://www.elegislation.gov.hk/checkconfig/checkClientConfig.jsp?applicationId=RA001
+  Waiting for download...
+  Download started: https://www.elegislation.gov.hk/hk/cap1C!zh-Hant-HK.pdf
+  Waiting for download to complete: Cap 1C Consolidated version for the Whole Chapter (19-09-2025) (Traditional Chinese).pdf
+  Download saved to: /tmp/playwright-artifacts-mUjqqr/ff43739a-2d83-4f63-b10b-d142d4ae5b88
+  Read 1608369 bytes from download
+  ✓ PDF downloaded successfully: 1608369 bytes
+  ✓ Valid PDF signature
+  Navigating to https://www.elegislation.gov.hk/hk/cap1D!en-zh-Hant-HK.pdf (attempt 1/3)
+  Initial response: 200
+  Current URL: https://www.elegislation.gov.hk/checkconfig/checkClientConfig.jsp?applicationId=RA001
+  Waiting for download...
+  Download started: https://www.elegislation.gov.hk/hk/cap1D!en-zh-Hant-HK.pdf
+  Waiting for download to complete: Cap 1D Consolidated version for the Whole Chapter (13-12-2018) (English and Traditional Chinese).pdf
+  Download saved to: /tmp/playwright-artifacts-mUjqqr/a6dcd22f-63c8-4105-9f00-b0d3b60fcedf
+  Read 1202726 bytes from download
+  ✓ PDF downloaded successfully: 1202726 bytes
+  ✓ Valid PDF signature
+  Navigating to https://www.elegislation.gov.hk/hk/cap1D!en.pdf (attempt 1/3)
+  Initial response: 200
+  Current URL: https://www.elegislation.gov.hk/checkconfig/checkClientConfig.jsp?applicationId=RA001
+  Waiting for download...
+  Download started: https://www.elegislation.gov.hk/hk/cap1D!en.pdf
+  Waiting for download to complete: Cap 1D Consolidated version for the Whole Chapter (13-12-2018) (English).pdf
+  Download saved to: /tmp/playwright-artifacts-mUjqqr/19fcd7b9-cbbe-407c-b8bf-394807f3f46c
+  Read 928886 bytes from download
+  ✓ PDF downloaded successfully: 928886 bytes
+  ✓ Valid PDF signature
+  Navigating to https://www.elegislation.gov.hk/hk/cap1D!zh-Hant-HK.pdf (attempt 1/3)
+  Initial response: 200
+  Current URL: https://www.elegislation.gov.hk/checkconfig/checkClientConfig.jsp?applicationId=RA001
+  Waiting for download...
+  Download started: https://www.elegislation.gov.hk/hk/cap1D!zh-Hant-HK.pdf
+  Waiting for download to complete: Cap 1D Consolidated version for the Whole Chapter (13-12-2018) (Traditional Chinese).pdf
+  Download saved to: /tmp/playwright-artifacts-mUjqqr/fd3ddd25-b344-4f09-8906-7b3849e02bca
+  Read 973829 bytes from download
+  ✓ PDF downloaded successfully: 973829 bytes
+  ✓ Valid PDF signature
+  Navigating to https://www.elegislation.gov.hk/hk/cap2!en-zh-Hant-HK.pdf (attempt 1/3)
+  Initial response: 200
+  Current URL: https://www.elegislation.gov.hk/checkconfig/checkClientConfig.jsp?applicationId=RA001
+  Waiting for download...
+  Download started: https://www.elegislation.gov.hk/hk/cap2!en-zh-Hant-HK.pdf
+  Waiting for download to complete: Cap 2 Consolidated version for the Whole Chapter (24-08-2025) (English and Traditional Chinese).pdf
+  Download saved to: /tmp/playwright-artifacts-mUjqqr/adda9ddb-decb-47c5-b31e-0bbfb346104d
+  Read 2937948 bytes from download
+  ✓ PDF downloaded successfully: 2937948 bytes
+  ✓ Valid PDF signature
+  Navigating to https://www.elegislation.gov.hk/hk/cap2!en.pdf (attempt 1/3)
+  Initial response: 200
+  Current URL: https://www.elegislation.gov.hk/checkconfig/checkClientConfig.jsp?applicationId=RA001
+  Waiting for download...
+  Download started: https://www.elegislation.gov.hk/hk/cap2!en.pdf
+  Waiting for download to complete: Cap 2 Consolidated version for the Whole Chapter (24-08-2025) (English).pdf
+  Download saved to: /tmp/playwright-artifacts-mUjqqr/5589e193-b609-4585-93a5-80d8e230958f
+  Read 1501967 bytes from download
+  ✓ PDF downloaded successfully: 1501967 bytes
+  ✓ Valid PDF signature
+  Navigating to https://www.elegislation.gov.hk/hk/cap2!zh-Hant-HK.pdf (attempt 1/3)
+  Initial response: 200
+  Current URL: https://www.elegislation.gov.hk/checkconfig/checkClientConfig.jsp?applicationId=RA001
+  Waiting for download...
+  Download started: https://www.elegislation.gov.hk/hk/cap2!zh-Hant-HK.pdf
+  Waiting for download to complete: Cap 2 Consolidated version for the Whole Chapter (24-08-2025) (Traditional Chinese).pdf
+  Download saved to: /tmp/playwright-artifacts-mUjqqr/c095f886-336b-4e46-b363-86a3c3bc36f3
+  Read 2318257 bytes from download
+  ✓ PDF downloaded successfully: 2318257 bytes
+  ✓ Valid PDF signature
+  Navigating to https://www.elegislation.gov.hk/hk/cap2A!en-zh-Hant-HK.pdf (attempt 1/3)
+  Initial response: 200
+  Current URL: https://www.elegislation.gov.hk/checkconfig/checkClientConfig.jsp?applicationId=RA001
+  Waiting for download...
+  Download started: https://www.elegislation.gov.hk/hk/cap2A!en-zh-Hant-HK.pdf
+  Waiting for download to complete: Cap 2A Consolidated version for the Whole Chapter (15-02-2017) (English and Traditional Chinese).pdf
+  Download saved to: /tmp/playwright-artifacts-mUjqqr/edc78047-ec03-4b01-8718-fd596340800f
+  Read 1649793 bytes from download
+  ✓ PDF downloaded successfully: 1649793 bytes
+  ✓ Valid PDF signature
+  Navigating to https://www.elegislation.gov.hk/hk/cap2A!en.pdf (attempt 1/3)
+  Initial response: 200
+  Current URL: https://www.elegislation.gov.hk/checkconfig/checkClientConfig.jsp?applicationId=RA001
+  Waiting for download...
+  Download started: https://www.elegislation.gov.hk/hk/cap2A!en.pdf
+  Waiting for download to complete: Cap 2A Consolidated version for the Whole Chapter (15-02-2017) (English).pdf
+  Download saved to: /tmp/playwright-artifacts-mUjqqr/d4aa5a4f-855f-4709-9bd1-e21043ad2bbd
+  Read 1017438 bytes from download
+  ✓ PDF downloaded successfully: 1017438 bytes
+  ✓ Valid PDF signature
+  Navigating to https://www.elegislation.gov.hk/hk/cap2A!zh-Hant-HK.pdf (attempt 1/3)
+  Initial response: 200
+  Current URL: https://www.elegislation.gov.hk/checkconfig/checkClientConfig.jsp?applicationId=RA001
+  Waiting for download...
+  Download started: https://www.elegislation.gov.hk/hk/cap2A!zh-Hant-HK.pdf
+  Waiting for download to complete: Cap 2A Consolidated version for the Whole Chapter (15-02-2017) (Traditional Chinese).pdf
+  Download saved to: /tmp/playwright-artifacts-mUjqqr/45ee3e2a-f89d-47f4-a7fb-3cfe9b305048
+  Read 1090150 bytes from download
+  ✓ PDF downloaded successfully: 1090150 bytes
+  ✓ Valid PDF signature
+  Navigating to https://www.elegislation.gov.hk/hk/cap2B!en-zh-Hant-HK.pdf (attempt 1/3)
+  Initial response: 200
+  Current URL: https://www.elegislation.gov.hk/checkconfig/checkClientConfig.jsp?applicationId=RA001
+  Waiting for download...
+  Download started: https://www.elegislation.gov.hk/hk/cap2B!en-zh-Hant-HK.pdf
+  Waiting for download to complete: Cap 2B Consolidated version for the Whole Chapter (15-02-2017) (English and Traditional Chinese).pdf
+  Download saved to: /tmp/playwright-artifacts-mUjqqr/c39bca79-b731-43f9-bd1a-384b24b514db
+  Read 1941208 bytes from download
+  ✓ PDF downloaded successfully: 1941208 bytes
+  ✓ Valid PDF signature
+  Navigating to https://www.elegislation.gov.hk/hk/cap2B!en.pdf (attempt 1/3)
+  Initial response: 200
+  Current URL: https://www.elegislation.gov.hk/checkconfig/checkClientConfig.jsp?applicationId=RA001
+  Waiting for download...
+  Download started: https://www.elegislation.gov.hk/hk/cap2B!en.pdf
+  Waiting for download to complete: Cap 2B Consolidated version for the Whole Chapter (15-02-2017) (English).pdf
+  Download saved to: /tmp/playwright-artifacts-mUjqqr/73eb9e5c-fead-4072-b47a-6fb25afb7033
+  Read 1169274 bytes from download
+  ✓ PDF downloaded successfully: 1169274 bytes
+  ✓ Valid PDF signature
+  Navigating to https://www.elegislation.gov.hk/hk/cap2B!zh-Hant-HK.pdf (attempt 1/3)
+  Initial response: 200
+  Current URL: https://www.elegislation.gov.hk/checkconfig/checkClientConfig.jsp?applicationId=RA001
+  Waiting for download...
+  Download started: https://www.elegislation.gov.hk/hk/cap2B!zh-Hant-HK.pdf
+  Waiting for download to complete: Cap 2B Consolidated version for the Whole Chapter (15-02-2017) (Traditional Chinese).pdf
+  Download saved to: /tmp/playwright-artifacts-mUjqqr/2797fabb-a36e-4d1b-acac-035017856b35
+  Read 1293296 bytes from download
+  ✓ PDF downloaded successfully: 1293296 bytes
+  ✓ Valid PDF signature
+  Navigating to https://www.elegislation.gov.hk/hk/cap2C!en-zh-Hant-HK.pdf (attempt 1/3)
+  Initial response: 200
+  Current URL: https://www.elegislation.gov.hk/checkconfig/checkClientConfig.jsp?applicationId=RA001
+  Waiting for download...
+  Download started: https://www.elegislation.gov.hk/hk/cap2C!en-zh-Hant-HK.pdf
+  Waiting for download to complete: Cap 2C Consolidated version for the Whole Chapter (15-02-2017) (English and Traditional Chinese).pdf
+  Download saved to: /tmp/playwright-artifacts-mUjqqr/820ac017-def8-405a-9717-b5cc369c2ed8
+  Read 1828180 bytes from download
+  ✓ PDF downloaded successfully: 1828180 bytes
+  ✓ Valid PDF signature
+  Navigating to https://www.elegislation.gov.hk/hk/cap2C!en.pdf (attempt 1/3)
+  Initial response: 200
+  Current URL: https://www.elegislation.gov.hk/checkconfig/checkClientConfig.jsp?applicationId=RA001
+  Waiting for download...
+  Download started: https://www.elegislation.gov.hk/hk/cap2C!en.pdf
+  Waiting for download to complete: Cap 2C Consolidated version for the Whole Chapter (15-02-2017) (English).pdf
+  Download saved to: /tmp/playwright-artifacts-mUjqqr/d0968b51-9720-4042-b03c-4621898dccfd
+  Read 1134993 bytes from download
+  ✓ PDF downloaded successfully: 1134993 bytes
+  ✓ Valid PDF signature
+  Navigating to https://www.elegislation.gov.hk/hk/cap2C!zh-Hant-HK.pdf (attempt 1/3)
+  Initial response: 200
+  Current URL: https://www.elegislation.gov.hk/checkconfig/checkClientConfig.jsp?applicationId=RA001
+  Waiting for download...
+  Download started: https://www.elegislation.gov.hk/hk/cap2C!zh-Hant-HK.pdf
+  Waiting for download to complete: Cap 2C Consolidated version for the Whole Chapter (15-02-2017) (Traditional Chinese).pdf
+  Download saved to: /tmp/playwright-artifacts-mUjqqr/ea72950c-b8eb-499b-bca7-200e3d60ff75
+  Read 1223711 bytes from download
+  ✓ PDF downloaded successfully: 1223711 bytes
+  ✓ Valid PDF signature
+  Navigating to https://www.elegislation.gov.hk/hk/cap2D!en-zh-Hant-HK.pdf (attempt 1/3)
+  Initial response: 200
+  Current URL: https://www.elegislation.gov.hk/checkconfig/checkClientConfig.jsp?applicationId=RA001
+  Waiting for download...
+  Download started: https://www.elegislation.gov.hk/hk/cap2D!en-zh-Hant-HK.pdf
+  Waiting for download to complete: Cap 2D Consolidated version for the Whole Chapter (15-02-2017) (English and Traditional Chinese).pdf
+  Download saved to: /tmp/playwright-artifacts-mUjqqr/0230f6bc-3a9b-4a0b-a416-88983dd90797
+  Read 1218898 bytes from download
+  ✓ PDF downloaded successfully: 1218898 bytes
+  ✓ Valid PDF signature
+  Navigating to https://www.elegislation.gov.hk/hk/cap2D!en.pdf (attempt 1/3)
+  Initial response: 200
+  Current URL: https://www.elegislation.gov.hk/checkconfig/checkClientConfig.jsp?applicationId=RA001
+  Waiting for download...
+  Download started: https://www.elegislation.gov.hk/hk/cap2D!en.pdf
+  Waiting for download to complete: Cap 2D Consolidated version for the Whole Chapter (15-02-2017) (English).pdf
+  Download saved to: /tmp/playwright-artifacts-mUjqqr/812a25f9-a8d2-4ecc-8e7c-7c4d090a059d
+  Read 939359 bytes from download
+  ✓ PDF downloaded successfully: 939359 bytes
+  ✓ Valid PDF signature
+  Navigating to https://www.elegislation.gov.hk/hk/cap2D!zh-Hant-HK.pdf (attempt 1/3)
+  Initial response: 200
+  Current URL: https://www.elegislation.gov.hk/checkconfig/checkClientConfig.jsp?applicationId=RA001
+  Waiting for download...
+  Download started: https://www.elegislation.gov.hk/hk/cap2D!zh-Hant-HK.pdf
+  Waiting for download to complete: Cap 2D Consolidated version for the Whole Chapter (15-02-2017) (Traditional Chinese).pdf
+  Download saved to: /tmp/playwright-artifacts-mUjqqr/33dc691e-f7ad-412d-9dcf-c726035eaccc
+  Read 966362 bytes from download
+  ✓ PDF downloaded successfully: 966362 bytes
+  ✓ Valid PDF signature
+  Navigating to https://www.elegislation.gov.hk/hk/cap2E!en-zh-Hant-HK.pdf (attempt 1/3)
+  Initial response: 200
+  Current URL: https://www.elegislation.gov.hk/checkconfig/checkClientConfig.jsp?applicationId=RA001
+  Waiting for download...
+  Download started: https://www.elegislation.gov.hk/hk/cap2E!en-zh-Hant-HK.pdf
+  Waiting for download to complete: Cap 2E Consolidated version for the Whole Chapter (15-02-2017) (English and Traditional Chinese).pdf
+  Download saved to: /tmp/playwright-artifacts-mUjqqr/c1409033-c69b-4514-a8b4-9729c646a8dc
+  Read 1486786 bytes from download
+  ✓ PDF downloaded successfully: 1486786 bytes
+  ✓ Valid PDF signature
+  Navigating to https://www.elegislation.gov.hk/hk/cap2E!en.pdf (attempt 1/3)
+  Initial response: 200
+  Current URL: https://www.elegislation.gov.hk/checkconfig/checkClientConfig.jsp?applicationId=RA001
+  Waiting for download...
+  Download started: https://www.elegislation.gov.hk/hk/cap2E!en.pdf
+  Waiting for download to complete: Cap 2E Consolidated version for the Whole Chapter (15-02-2017) (English).pdf
+  Download saved to: /tmp/playwright-artifacts-mUjqqr/c270834c-dd66-4595-9603-3b8e7290b891
+  Read 963045 bytes from download
+  ✓ PDF downloaded successfully: 963045 bytes
+  ✓ Valid PDF signature
+  Navigating to https://www.elegislation.gov.hk/hk/cap2E!zh-Hant-HK.pdf (attempt 1/3)
+  Initial response: 200
+  Current URL: https://www.elegislation.gov.hk/checkconfig/checkClientConfig.jsp?applicationId=RA001
+  Waiting for download...
+  Download started: https://www.elegislation.gov.hk/hk/cap2E!zh-Hant-HK.pdf
+  Waiting for download to complete: Cap 2E Consolidated version for the Whole Chapter (15-02-2017) (Traditional Chinese).pdf
+  Download saved to: /tmp/playwright-artifacts-mUjqqr/84e380a2-0271-479e-9244-8ecd7e7ff416
+  Read 964877 bytes from download
+  ✓ PDF downloaded successfully: 964877 bytes
+  ✓ Valid PDF signature
+  Navigating to https://www.elegislation.gov.hk/hk/cap2F!en-zh-Hant-HK.pdf (attempt 1/3)
+  Initial response: 200
+  Current URL: https://www.elegislation.gov.hk/checkconfig/checkClientConfig.jsp?applicationId=RA001
+  Waiting for download...
+  Download started: https://www.elegislation.gov.hk/hk/cap2F!en-zh-Hant-HK.pdf
+  Waiting for download to complete: Cap 2F Consolidated version for the Whole Chapter (31-12-1997) (English and Traditional Chinese).pdf
+  Download saved to: /tmp/playwright-artifacts-mUjqqr/cb56ee3b-2b91-4f61-ba7a-39764dd99e32
+  Read 959524 bytes from download
+  ✓ PDF downloaded successfully: 959524 bytes
+  ✓ Valid PDF signature
+  Navigating to https://www.elegislation.gov.hk/hk/cap2G!en-zh-Hant-HK.pdf (attempt 1/3)
+  Initial response: 200
+  Current URL: https://www.elegislation.gov.hk/checkconfig/checkClientConfig.jsp?applicationId=RA001
+  Waiting for download...
+  Download started: https://www.elegislation.gov.hk/hk/cap2G!en-zh-Hant-HK.pdf
+  Waiting for download to complete: Cap 2G Consolidated version for the Whole Chapter (15-02-2017) (English and Traditional Chinese).pdf
+  Download saved to: /tmp/playwright-artifacts-mUjqqr/1355112e-8d80-496f-80f6-e3b3dd95ff7b
+  Read 1460438 bytes from download
+  ✓ PDF downloaded successfully: 1460438 bytes
+  ✓ Valid PDF signature
+  Navigating to https://www.elegislation.gov.hk/hk/cap2G!en.pdf (attempt 1/3)
+  Initial response: 200
+  Current URL: https://www.elegislation.gov.hk/checkconfig/checkClientConfig.jsp?applicationId=RA001
+  Waiting for download...
+  Download started: https://www.elegislation.gov.hk/hk/cap2G!en.pdf
+  Waiting for download to complete: Cap 2G Consolidated version for the Whole Chapter (15-02-2017) (English).pdf
+  Download saved to: /tmp/playwright-artifacts-mUjqqr/9c5dfbc9-0081-4449-8904-0b085992103c
+  Read 933883 bytes from download
+  ✓ PDF downloaded successfully: 933883 bytes
+  ✓ Valid PDF signature
+  Navigating to https://www.elegislation.gov.hk/hk/cap2G!zh-Hant-HK.pdf (attempt 1/3)
+  Initial response: 200
+  Current URL: https://www.elegislation.gov.hk/checkconfig/checkClientConfig.jsp?applicationId=RA001
+  Waiting for download...
+  Download started: https://www.elegislation.gov.hk/hk/cap2G!zh-Hant-HK.pdf
+  Waiting for download to complete: Cap 2G Consolidated version for the Whole Chapter (15-02-2017) (Traditional Chinese).pdf
+  Download saved to: /tmp/playwright-artifacts-mUjqqr/7b17b712-b6cb-4f09-9f64-93430dad2ef3
+  Read 979148 bytes from download
+  ✓ PDF downloaded successfully: 979148 bytes
+  ✓ Valid PDF signature
+  Navigating to https://www.elegislation.gov.hk/hk/cap2H!en-zh-Hant-HK.pdf (attempt 1/3)
+  Initial response: 200
+  Current URL: https://www.elegislation.gov.hk/checkconfig/checkClientConfig.jsp?applicationId=RA001
+  Waiting for download...
+  Download started: https://www.elegislation.gov.hk/hk/cap2H!en-zh-Hant-HK.pdf
+  Waiting for download to complete: Cap 2H Consolidated version for the Whole Chapter (15-02-2017) (English and Traditional Chinese).pdf
+  Download saved to: /tmp/playwright-artifacts-mUjqqr/9a977e4c-7f3f-4a4e-88d9-d45c7917d1b2
+  Read 1450610 bytes from download
+  ✓ PDF downloaded successfully: 1450610 bytes
+  ✓ Valid PDF signature
+  Navigating to https://www.elegislation.gov.hk/hk/cap2H!en.pdf (attempt 1/3)
+  Initial response: 200
+  Current URL: https://www.elegislation.gov.hk/checkconfig/checkClientConfig.jsp?applicationId=RA001
+  Waiting for download...
+  Download started: https://www.elegislation.gov.hk/hk/cap2H!en.pdf
+  Waiting for download to complete: Cap 2H Consolidated version for the Whole Chapter (15-02-2017) (English).pdf
+  Download saved to: /tmp/playwright-artifacts-mUjqqr/36311172-620e-4122-a9ce-743443aebaae
+  Read 929643 bytes from download
+  ✓ PDF downloaded successfully: 929643 bytes
+  ✓ Valid PDF signature
+  Navigating to https://www.elegislation.gov.hk/hk/cap2H!zh-Hant-HK.pdf (attempt 1/3)
+  Initial response: 200
+  Current URL: https://www.elegislation.gov.hk/checkconfig/checkClientConfig.jsp?applicationId=RA001
+  Waiting for download...
+  Download started: https://www.elegislation.gov.hk/hk/cap2H!zh-Hant-HK.pdf
+  Waiting for download to complete: Cap 2H Consolidated version for the Whole Chapter (15-02-2017) (Traditional Chinese).pdf
+  Download saved to: /tmp/playwright-artifacts-mUjqqr/7b60faa3-c3d3-40b6-a54f-bc2e1006e775
+  Read 968968 bytes from download
+  ✓ PDF downloaded successfully: 968968 bytes
+  ✓ Valid PDF signature
+  Navigating to https://www.elegislation.gov.hk/hk/cap2I!en-zh-Hant-HK.pdf (attempt 1/3)
+  Initial response: 200
+  Current URL: https://www.elegislation.gov.hk/checkconfig/checkClientConfig.jsp?applicationId=RA001
+  Waiting for download...
+  Download started: https://www.elegislation.gov.hk/hk/cap2I!en-zh-Hant-HK.pdf
+  Waiting for download to complete: Cap 2I Consolidated version for the Whole Chapter (15-02-2017) (English and Traditional Chinese).pdf
+  Download saved to: /tmp/playwright-artifacts-mUjqqr/d99a604d-2af6-4743-86be-075109e473be
+  Read 1512041 bytes from download
+  ✓ PDF downloaded successfully: 1512041 bytes
+  ✓ Valid PDF signature
+  Navigating to https://www.elegislation.gov.hk/hk/cap2I!en.pdf (attempt 1/3)
+  Initial response: 200
+  Current URL: https://www.elegislation.gov.hk/checkconfig/checkClientConfig.jsp?applicationId=RA001
+  Waiting for download...
+  Download started: https://www.elegislation.gov.hk/hk/cap2I!en.pdf
+  Waiting for download to complete: Cap 2I Consolidated version for the Whole Chapter (15-02-2017) (English).pdf
+  Download saved to: /tmp/playwright-artifacts-mUjqqr/c460ffd5-1154-468b-a8f6-dccf24f7787a
+  Read 982902 bytes from download
+  ✓ PDF downloaded successfully: 982902 bytes
+  ✓ Valid PDF signature
+  Navigating to https://www.elegislation.gov.hk/hk/cap2I!zh-Hant-HK.pdf (attempt 1/3)
+  Initial response: 200
+  Current URL: https://www.elegislation.gov.hk/checkconfig/checkClientConfig.jsp?applicationId=RA001
+  Waiting for download...
+  Download started: https://www.elegislation.gov.hk/hk/cap2I!zh-Hant-HK.pdf
+  Waiting for download to complete: Cap 2I Consolidated version for the Whole Chapter (15-02-2017) (Traditional Chinese).pdf
+  Download saved to: /tmp/playwright-artifacts-mUjqqr/5507b4a8-47e7-4e1e-b9e5-bf3d61e09bf2
+  Read 970720 bytes from download
+  ✓ PDF downloaded successfully: 970720 bytes
+  ✓ Valid PDF signature
+  Navigating to https://www.elegislation.gov.hk/hk/cap2J!en-zh-Hant-HK.pdf (attempt 1/3)
+  Initial response: 200
+  Current URL: https://www.elegislation.gov.hk/checkconfig/checkClientConfig.jsp?applicationId=RA001
+  Waiting for download...
+  Download started: https://www.elegislation.gov.hk/hk/cap2J!en-zh-Hant-HK.pdf
+  Waiting for download to complete: Cap 2J Consolidated version for the Whole Chapter (15-02-2017) (English and Traditional Chinese).pdf
+  Download saved to: /tmp/playwright-artifacts-mUjqqr/449ffed6-1999-4e6b-9d26-11a41c202110
+  Read 1501834 bytes from download
+  ✓ PDF downloaded successfully: 1501834 bytes
+  ✓ Valid PDF signature
+  Navigating to https://www.elegislation.gov.hk/hk/cap2J!en.pdf (attempt 1/3)
+  Initial response: 200
+  Current URL: https://www.elegislation.gov.hk/checkconfig/checkClientConfig.jsp?applicationId=RA001
+  Waiting for download...
+  Download started: https://www.elegislation.gov.hk/hk/cap2J!en.pdf
+  Waiting for download to complete: Cap 2J Consolidated version for the Whole Chapter (15-02-2017) (English).pdf
+  Download saved to: /tmp/playwright-artifacts-mUjqqr/f64b6515-6464-4296-8f0a-56c40784ade5
+  Read 981688 bytes from download
+  ✓ PDF downloaded successfully: 981688 bytes
+  ✓ Valid PDF signature
+  Navigating to https://www.elegislation.gov.hk/hk/cap2J!zh-Hant-HK.pdf (attempt 1/3)
+  Initial response: 200
+  Current URL: https://www.elegislation.gov.hk/checkconfig/checkClientConfig.jsp?applicationId=RA001
+  Waiting for download...
+  Download started: https://www.elegislation.gov.hk/hk/cap2J!zh-Hant-HK.pdf
+  Waiting for download to complete: Cap 2J Consolidated version for the Whole Chapter (15-02-2017) (Traditional Chinese).pdf
+  Download saved to: /tmp/playwright-artifacts-mUjqqr/9a95e6a8-25a5-4ffc-ae85-150b316931a3
+  Read 961020 bytes from download
+  ✓ PDF downloaded successfully: 961020 bytes
+  ✓ Valid PDF signature
+  Navigating to https://www.elegislation.gov.hk/hk/cap2K!en-zh-Hant-HK.pdf (attempt 1/3)
+  Initial response: 200
+  Current URL: https://www.elegislation.gov.hk/checkconfig/checkClientConfig.jsp?applicationId=RA001
+  Waiting for download...
+  Download started: https://www.elegislation.gov.hk/hk/cap2K!en-zh-Hant-HK.pdf
+  Waiting for download to complete: Cap 2K Consolidated version for the Whole Chapter (31-12-1997) (English and Traditional Chinese).pdf
+  Download saved to: /tmp/playwright-artifacts-mUjqqr/997958f2-d3bb-4bdc-9d17-8de37ab30352
+  Read 949804 bytes from download
+  ✓ PDF downloaded successfully: 949804 bytes
+  ✓ Valid PDF signature
+  Navigating to https://www.elegislation.gov.hk/hk/cap2L!en-zh-Hant-HK.pdf (attempt 1/3)
+  Initial response: 200
+  Current URL: https://www.elegislation.gov.hk/checkconfig/checkClientConfig.jsp?applicationId=RA001
+  Waiting for download...
+  Download started: https://www.elegislation.gov.hk/hk/cap2L!en-zh-Hant-HK.pdf
+  Waiting for download to complete: Cap 2L Consolidated version for the Whole Chapter (15-02-2017) (English and Traditional Chinese).pdf
+  Download saved to: /tmp/playwright-artifacts-mUjqqr/c4179b43-55ff-4540-8892-01308e8159e5
+  Read 1480508 bytes from download
+  ✓ PDF downloaded successfully: 1480508 bytes
+  ✓ Valid PDF signature
+  Navigating to https://www.elegislation.gov.hk/hk/cap2L!en.pdf (attempt 1/3)
+  Initial response: 200
+  Current URL: https://www.elegislation.gov.hk/checkconfig/checkClientConfig.jsp?applicationId=RA001
+  Waiting for download...
+  Download started: https://www.elegislation.gov.hk/hk/cap2L!en.pdf
+  Waiting for download to complete: Cap 2L Consolidated version for the Whole Chapter (15-02-2017) (English).pdf
+  Download saved to: /tmp/playwright-artifacts-mUjqqr/a782e5a2-e503-48c6-a4a1-bcf020234dc1
+  Read 967495 bytes from download
+  ✓ PDF downloaded successfully: 967495 bytes
+  ✓ Valid PDF signature
+完成爬取 50 个PDF文档
+结果保存到: artifacts/legislation/pages.json

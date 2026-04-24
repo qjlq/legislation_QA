@@ -1,0 +1,602 @@
+{
+  "version": "2026-04-12-chunking-subset-30",
+  "description": "Fixed 30-case stratified subset for chunking strategy comparison with six programmes and five task types each.",
+  "source_benchmark": "benchmarks/cityu_programme_qa.json",
+  "selection": {
+    "page_ids": [
+      "p12",
+      "p40",
+      "p41",
+      "p60",
+      "p75",
+      "p95"
+    ],
+    "task_type_balance": "6 cases per task type"
+  },
+  "cases": [
+    {
+      "question_id": "p95-fit-01",
+      "task_type": "programme-fit",
+      "programme_name": "MSc Health Sciences and Biomedicine",
+      "expected_page_ids": [
+        "p95"
+      ],
+      "expected_sections": [
+        "Programme Aims and Objectives"
+      ],
+      "question": "What is MSc Health Sciences and Biomedicine about, and what kind of knowledge or career preparation does it provide?",
+      "key_points": [
+        "professional education in health sciences and biomedicine",
+        "upgrade biomedical studies graduates with knowledge in health sciences and biomedicine",
+        "prepare managers, engineers, scientists or technicians in health-related organisations"
+      ],
+      "reference_answer": "The answer should summarise the official programme aims, focus, and intended preparation described for MSc Health Sciences and Biomedicine without adding unsupported claims.",
+      "notes": "Applicant-oriented programme fit question"
+    },
+    {
+      "question_id": "p95-admission-01",
+      "task_type": "admission-requirements",
+      "programme_name": "MSc Health Sciences and Biomedicine",
+      "expected_page_ids": [
+        "p95"
+      ],
+      "expected_sections": [
+        "Entrance Requirements"
+      ],
+      "question": "What are the admission requirements for MSc Health Sciences and Biomedicine, including academic background, work experience, and English requirements if stated?",
+      "key_points": [
+        "Possess a recognized undergraduate degree in Biology/Bioengineering/Biomedical engineering/Medicine/Pharmacology/Medical Science/Health Science/Veterinary Medicine or a related discipline;",
+        "IELTS 6.0 or TOEFL 79 if prior study was not in English"
+      ],
+      "reference_answer": "The answer should summarise the programme-specific admission requirements for MSc Health Sciences and Biomedicine, including academic background, any experience or interview requirement, and the stated English requirement when applicable.",
+      "notes": "Applicant-oriented admission requirement question"
+    },
+    {
+      "question_id": "p95-application-01",
+      "task_type": "application-information",
+      "programme_name": "MSc Health Sciences and Biomedicine",
+      "expected_page_ids": [
+        "p95"
+      ],
+      "expected_sections": [
+        "Application Deadline",
+        "Mode of Processing"
+      ],
+      "question": "What is the application deadline for MSc Health Sciences and Biomedicine, and how are applications processed?",
+      "key_points": [
+        "final deadline in April 30, 2026",
+        "applications are processed on a rolling basis",
+        "early applications are strongly encouraged"
+      ],
+      "reference_answer": "The answer should report the application deadline information and application processing arrangement stated on the official MSc Health Sciences and Biomedicine page.",
+      "notes": "Applicant-oriented deadline and processing question"
+    },
+    {
+      "question_id": "p95-study-01",
+      "task_type": "study-arrangement",
+      "programme_name": "MSc Health Sciences and Biomedicine",
+      "expected_page_ids": [
+        "p95"
+      ],
+      "expected_sections": [
+        "Mode of Study",
+        "Class Schedule",
+        "Normal Study Period"
+      ],
+      "question": "What study modes are available for MSc Health Sciences and Biomedicine, and what are the normal study period and class schedule?",
+      "key_points": [
+        "Combined",
+        "1 year (full-time) 2 years (part-time / combined mode)",
+        "Evening class on Weekdays (usually from 6:30pm - 9:30pm or 7:00 pm - 10:00 pm) Daytime class on Saturday"
+      ],
+      "reference_answer": "The answer should summarise the study mode, normal study period, and class schedule stated for MSc Health Sciences and Biomedicine on the official page.",
+      "notes": "Applicant-oriented study arrangement question"
+    },
+    {
+      "question_id": "p95-curriculum-01",
+      "task_type": "curriculum-structure",
+      "programme_name": "MSc Health Sciences and Biomedicine",
+      "expected_page_ids": [
+        "p95"
+      ],
+      "expected_sections": [
+        "Programme Content"
+      ],
+      "question": "How is the curriculum of MSc Health Sciences and Biomedicine structured, including credits, core or elective components, streams, or project requirements if stated?",
+      "key_points": [
+        "30 credit units",
+        "18 credit units of core courses",
+        "two streams: biomedicine research training stream and health sciences training stream"
+      ],
+      "reference_answer": "The answer should summarise the official curriculum structure of MSc Health Sciences and Biomedicine, including credits and any streams, core or elective structure, or project requirements stated on the programme page.",
+      "notes": "Applicant-oriented curriculum structure question"
+    },
+    {
+      "question_id": "p12-fit-01",
+      "task_type": "programme-fit",
+      "programme_name": "Executive Master of Business Administration (EMBA)",
+      "expected_page_ids": [
+        "p12"
+      ],
+      "expected_sections": [
+        "Programme Aims and Objectives"
+      ],
+      "question": "What is Executive Master of Business Administration (EMBA) about, and what kind of knowledge or career preparation does it provide?",
+      "key_points": [
+        "equip corporate leaders with visions, insights, confidence and skills for business innovation and transformation",
+        "lead business innovation and transformation",
+        "connect business to different global-asian environments"
+      ],
+      "reference_answer": "The answer should summarise the official programme aims, focus, and intended preparation described for Executive Master of Business Administration (EMBA) without adding unsupported claims.",
+      "notes": "Applicant-oriented programme fit question"
+    },
+    {
+      "question_id": "p12-admission-01",
+      "task_type": "admission-requirements",
+      "programme_name": "Executive Master of Business Administration (EMBA)",
+      "expected_page_ids": [
+        "p12"
+      ],
+      "expected_sections": [
+        "Entrance Requirements"
+      ],
+      "question": "What are the admission requirements for Executive Master of Business Administration (EMBA), including academic background, work experience, and English requirements if stated?",
+      "key_points": [
+        "hold a Bachelor\u2019s degree with at least Second Class Honours or equivalent from a recognized university;",
+        "possess at least 10 years of professional and/or managerial experience; and",
+        "IELTS 6.0 or TOEFL 79 if prior study was not in English"
+      ],
+      "reference_answer": "The answer should summarise the programme-specific admission requirements for Executive Master of Business Administration (EMBA), including academic background, any experience or interview requirement, and the stated English requirement when applicable.",
+      "notes": "Applicant-oriented admission requirement question"
+    },
+    {
+      "question_id": "p12-application-01",
+      "task_type": "application-information",
+      "programme_name": "Executive Master of Business Administration (EMBA)",
+      "expected_page_ids": [
+        "p12"
+      ],
+      "expected_sections": [
+        "Application Deadline",
+        "Mode of Processing"
+      ],
+      "question": "What is the application deadline for Executive Master of Business Administration (EMBA), and how are applications processed?",
+      "key_points": [
+        "final deadline in April 30, 2026",
+        "applications are processed on a rolling basis",
+        "early applications are strongly encouraged"
+      ],
+      "reference_answer": "The answer should report the application deadline information and application processing arrangement stated on the official Executive Master of Business Administration (EMBA) page.",
+      "notes": "Applicant-oriented deadline and processing question"
+    },
+    {
+      "question_id": "p12-study-01",
+      "task_type": "study-arrangement",
+      "programme_name": "Executive Master of Business Administration (EMBA)",
+      "expected_page_ids": [
+        "p12"
+      ],
+      "expected_sections": [
+        "Mode of Study",
+        "Class Schedule",
+        "Normal Study Period"
+      ],
+      "question": "What study modes are available for Executive Master of Business Administration (EMBA), and what are the normal study period and class schedule?",
+      "key_points": [
+        "Combined",
+        "Full-time mode: 1 Year Part-time/ Combined mode: 2 Years",
+        "Intensive teaching mode for each course, Weekdays and/or Weekends: Day-time plus Evening"
+      ],
+      "reference_answer": "The answer should summarise the study mode, normal study period, and class schedule stated for Executive Master of Business Administration (EMBA) on the official page.",
+      "notes": "Applicant-oriented study arrangement question"
+    },
+    {
+      "question_id": "p12-curriculum-01",
+      "task_type": "curriculum-structure",
+      "programme_name": "Executive Master of Business Administration (EMBA)",
+      "expected_page_ids": [
+        "p12"
+      ],
+      "expected_sections": [
+        "Programme Content"
+      ],
+      "question": "How is the curriculum of Executive Master of Business Administration (EMBA) structured, including credits, core or elective components, streams, or project requirements if stated?",
+      "key_points": [
+        "40 credit units minimum",
+        "three pillars: residential courses, online courses, and global learning tours",
+        "elective courses are also available"
+      ],
+      "reference_answer": "The answer should summarise the official curriculum structure of Executive Master of Business Administration (EMBA), including credits and any streams, core or elective structure, or project requirements stated on the programme page.",
+      "notes": "Applicant-oriented curriculum structure question"
+    },
+    {
+      "question_id": "p75-fit-01",
+      "task_type": "programme-fit",
+      "programme_name": "MSc Artificial Intelligence",
+      "expected_page_ids": [
+        "p75"
+      ],
+      "expected_sections": [
+        "Programme Aims and Objectives"
+      ],
+      "question": "What is MSc Artificial Intelligence about, and what kind of knowledge or career preparation does it provide?",
+      "key_points": [
+        "strengthen technical capabilities in artificial intelligence",
+        "deepen understanding of specific AI areas from technical and practical perspectives",
+        "prepare for research, innovative development work, or higher research studies in AI"
+      ],
+      "reference_answer": "The answer should summarise the official programme aims, focus, and intended preparation described for MSc Artificial Intelligence without adding unsupported claims.",
+      "notes": "Applicant-oriented programme fit question"
+    },
+    {
+      "question_id": "p75-admission-01",
+      "task_type": "admission-requirements",
+      "programme_name": "MSc Artificial Intelligence",
+      "expected_page_ids": [
+        "p75"
+      ],
+      "expected_sections": [
+        "Entrance Requirements"
+      ],
+      "question": "What are the admission requirements for MSc Artificial Intelligence, including academic background, work experience, and English requirements if stated?",
+      "key_points": [
+        "a recognised bachelor's degree in a computing discipline such as Computer Science, Information Technology, Computer Engineering, Information Systems, or equivalent; or",
+        "a recognised bachelor's degree in a related discipline such as Electronic Engineering, Applied Mathematics, Manufacturing Engineering, Quantitative Analysis, or equivalent, together with applicable working experience in information technology; or",
+        "IELTS 6.5 if prior study was not in English"
+      ],
+      "reference_answer": "The answer should summarise the programme-specific admission requirements for MSc Artificial Intelligence, including academic background, any experience or interview requirement, and the stated English requirement when applicable.",
+      "notes": "Applicant-oriented admission requirement question"
+    },
+    {
+      "question_id": "p75-application-01",
+      "task_type": "application-information",
+      "programme_name": "MSc Artificial Intelligence",
+      "expected_page_ids": [
+        "p75"
+      ],
+      "expected_sections": [
+        "Application Deadline",
+        "Mode of Processing"
+      ],
+      "question": "What is the application deadline for MSc Artificial Intelligence, and how are applications processed?",
+      "key_points": [
+        "final deadline in April 30, 2026",
+        "applications are processed on a rolling basis",
+        "early applications are strongly encouraged"
+      ],
+      "reference_answer": "The answer should report the application deadline information and application processing arrangement stated on the official MSc Artificial Intelligence page.",
+      "notes": "Applicant-oriented deadline and processing question"
+    },
+    {
+      "question_id": "p75-study-01",
+      "task_type": "study-arrangement",
+      "programme_name": "MSc Artificial Intelligence",
+      "expected_page_ids": [
+        "p75"
+      ],
+      "expected_sections": [
+        "Mode of Study",
+        "Class Schedule",
+        "Normal Study Period"
+      ],
+      "question": "What study modes are available for MSc Artificial Intelligence, and what are the normal study period and class schedule?",
+      "key_points": [
+        "Combined",
+        "Full-time: 1 year; Full-time with year-long internship/project: 2 years; Part-time/Combined mode: 2 years",
+        "Mostly on weekday evenings"
+      ],
+      "reference_answer": "The answer should summarise the study mode, normal study period, and class schedule stated for MSc Artificial Intelligence on the official page.",
+      "notes": "Applicant-oriented study arrangement question"
+    },
+    {
+      "question_id": "p75-curriculum-01",
+      "task_type": "curriculum-structure",
+      "programme_name": "MSc Artificial Intelligence",
+      "expected_page_ids": [
+        "p75"
+      ],
+      "expected_sections": [
+        "Course Description"
+      ],
+      "question": "How is the curriculum of MSc Artificial Intelligence structured, including credits, core or elective components, streams, or project requirements if stated?",
+      "key_points": [
+        "31 credit units",
+        "10 credits of core courses and at least 21 credits of elective courses",
+        "optional concentration in autonomous driving, generative ai, or trustworthy ai streams"
+      ],
+      "reference_answer": "The answer should summarise the official curriculum structure of MSc Artificial Intelligence, including credits and any streams, core or elective structure, or project requirements stated on the programme page.",
+      "notes": "Applicant-oriented curriculum structure question"
+    },
+    {
+      "question_id": "p60-fit-01",
+      "task_type": "programme-fit",
+      "programme_name": "MSc Civil and Architectural Engineering",
+      "expected_page_ids": [
+        "p60"
+      ],
+      "expected_sections": [
+        "Programme Aims and Objectives"
+      ],
+      "question": "What is MSc Civil and Architectural Engineering about, and what kind of knowledge or career preparation does it provide?",
+      "key_points": [
+        "advanced civil engineering as well as building environment and sustainability knowledge",
+        "nurture experts across civil engineering, building services engineering, and environmental engineering",
+        "develop multidisciplinary problem-solving skills for construction professionals"
+      ],
+      "reference_answer": "The answer should summarise the official programme aims, focus, and intended preparation described for MSc Civil and Architectural Engineering without adding unsupported claims.",
+      "notes": "Applicant-oriented programme fit question"
+    },
+    {
+      "question_id": "p60-admission-01",
+      "task_type": "admission-requirements",
+      "programme_name": "MSc Civil and Architectural Engineering",
+      "expected_page_ids": [
+        "p60"
+      ],
+      "expected_sections": [
+        "Entrance Requirements"
+      ],
+      "question": "What are the admission requirements for MSc Civil and Architectural Engineering, including academic background, work experience, and English requirements if stated?",
+      "key_points": [
+        "Hold a degree in civil engineering with a focus on structural engineering, transportation engineering, geotechnical engineering, environmental engineering, or water resources engineering; or",
+        "IELTS 6.0 or TOEFL 79 if prior study was not in English"
+      ],
+      "reference_answer": "The answer should summarise the programme-specific admission requirements for MSc Civil and Architectural Engineering, including academic background, any experience or interview requirement, and the stated English requirement when applicable.",
+      "notes": "Applicant-oriented admission requirement question"
+    },
+    {
+      "question_id": "p60-application-01",
+      "task_type": "application-information",
+      "programme_name": "MSc Civil and Architectural Engineering",
+      "expected_page_ids": [
+        "p60"
+      ],
+      "expected_sections": [
+        "Application Deadline",
+        "Mode of Processing"
+      ],
+      "question": "What is the application deadline for MSc Civil and Architectural Engineering, and how are applications processed?",
+      "key_points": [
+        "final deadline in May 31, 2026",
+        "applications are processed on a rolling basis",
+        "early applications are strongly encouraged"
+      ],
+      "reference_answer": "The answer should report the application deadline information and application processing arrangement stated on the official MSc Civil and Architectural Engineering page.",
+      "notes": "Applicant-oriented deadline and processing question"
+    },
+    {
+      "question_id": "p60-study-01",
+      "task_type": "study-arrangement",
+      "programme_name": "MSc Civil and Architectural Engineering",
+      "expected_page_ids": [
+        "p60"
+      ],
+      "expected_sections": [
+        "Mode of Study",
+        "Class Schedule",
+        "Normal Study Period"
+      ],
+      "question": "What study modes are available for MSc Civil and Architectural Engineering, and what are the normal study period and class schedule?",
+      "key_points": [
+        "Combined",
+        "Full-time: 1 year (2 semesters and 1 summer term); Part-time: 2 years (4 semesters and 2 summer terms)",
+        "Students are expected to attend classes in the weekday daytimes (occasionally, at evenings, on Saturdays or Sundays). The courses (including the core courses) of the programme may be scheduled in weekday daytime session for the academic year 2026/2027."
+      ],
+      "reference_answer": "The answer should summarise the study mode, normal study period, and class schedule stated for MSc Civil and Architectural Engineering on the official page.",
+      "notes": "Applicant-oriented study arrangement question"
+    },
+    {
+      "question_id": "p60-curriculum-01",
+      "task_type": "curriculum-structure",
+      "programme_name": "MSc Civil and Architectural Engineering",
+      "expected_page_ids": [
+        "p60"
+      ],
+      "expected_sections": [
+        "Course Description"
+      ],
+      "question": "How is the curriculum of MSc Civil and Architectural Engineering structured, including credits, core or elective components, streams, or project requirements if stated?",
+      "key_points": [
+        "30 credit units",
+        "two streams: building environment and sustainability and civil engineering",
+        "students may switch streams but cannot take two or more streams simultaneously"
+      ],
+      "reference_answer": "The answer should summarise the official curriculum structure of MSc Civil and Architectural Engineering, including credits and any streams, core or elective structure, or project requirements stated on the programme page.",
+      "notes": "Applicant-oriented curriculum structure question"
+    },
+    {
+      "question_id": "p40-fit-01",
+      "task_type": "programme-fit",
+      "programme_name": "MA English Studies",
+      "expected_page_ids": [
+        "p40"
+      ],
+      "expected_sections": [
+        "Programme Aims and Objectives"
+      ],
+      "question": "What is MA English Studies about, and what kind of knowledge or career preparation does it provide?",
+      "key_points": [
+        "knowledge of English language together with theory and research in linguistics, literature, and culture",
+        "analyse language in sociocultural contexts and multilingual societies",
+        "prepare for English language teaching or further academic study"
+      ],
+      "reference_answer": "The answer should summarise the official programme aims, focus, and intended preparation described for MA English Studies without adding unsupported claims.",
+      "notes": "Applicant-oriented programme fit question"
+    },
+    {
+      "question_id": "p40-admission-01",
+      "task_type": "admission-requirements",
+      "programme_name": "MA English Studies",
+      "expected_page_ids": [
+        "p40"
+      ],
+      "expected_sections": [
+        "Entrance Requirements"
+      ],
+      "question": "What are the admission requirements for MA English Studies, including academic background, work experience, and English requirements if stated?",
+      "key_points": [
+        "Students will often hold a bachelor's degree or an equivalent qualification in English, TESL, Professional Communication, Education, or a related field. Students from disciplines related to Professional Communication, for example Business Communication, and also other disciplines, may additionally be considered from time to time.",
+        "IELTS 7 or TOEFL 102 if prior study was not in English"
+      ],
+      "reference_answer": "The answer should summarise the programme-specific admission requirements for MA English Studies, including academic background, any experience or interview requirement, and the stated English requirement when applicable.",
+      "notes": "Applicant-oriented admission requirement question"
+    },
+    {
+      "question_id": "p40-application-01",
+      "task_type": "application-information",
+      "programme_name": "MA English Studies",
+      "expected_page_ids": [
+        "p40"
+      ],
+      "expected_sections": [
+        "Application Deadline",
+        "Mode of Processing"
+      ],
+      "question": "What is the application deadline for MA English Studies, and how are applications processed?",
+      "key_points": [
+        "final deadline in March 31, 2026",
+        "applications are processed on a rolling basis",
+        "early applications are strongly encouraged"
+      ],
+      "reference_answer": "The answer should report the application deadline information and application processing arrangement stated on the official MA English Studies page.",
+      "notes": "Applicant-oriented deadline and processing question"
+    },
+    {
+      "question_id": "p40-study-01",
+      "task_type": "study-arrangement",
+      "programme_name": "MA English Studies",
+      "expected_page_ids": [
+        "p40"
+      ],
+      "expected_sections": [
+        "Mode of Study",
+        "Class Schedule",
+        "Normal Study Period"
+      ],
+      "question": "What study modes are available for MA English Studies, and what are the normal study period and class schedule?",
+      "key_points": [
+        "Combined",
+        "Full-time: 1 Year; Part-time: 2 Years",
+        "Weekday evenings"
+      ],
+      "reference_answer": "The answer should summarise the study mode, normal study period, and class schedule stated for MA English Studies on the official page.",
+      "notes": "Applicant-oriented study arrangement question"
+    },
+    {
+      "question_id": "p40-curriculum-01",
+      "task_type": "curriculum-structure",
+      "programme_name": "MA English Studies",
+      "expected_page_ids": [
+        "p40"
+      ],
+      "expected_sections": [
+        "Course Description"
+      ],
+      "question": "How is the curriculum of MA English Studies structured, including credits, core or elective components, streams, or project requirements if stated?",
+      "key_points": [
+        "30 credit units",
+        "general track, TESL stream, or literature language and culture stream",
+        "core courses plus electives with either a dissertation or capstone project"
+      ],
+      "reference_answer": "The answer should summarise the official curriculum structure of MA English Studies, including credits and any streams, core or elective structure, or project requirements stated on the programme page.",
+      "notes": "Applicant-oriented curriculum structure question"
+    },
+    {
+      "question_id": "p41-fit-01",
+      "task_type": "programme-fit",
+      "programme_name": "Master of Laws in Arbitration and Dispute Resolution",
+      "expected_page_ids": [
+        "p41"
+      ],
+      "expected_sections": [
+        "Programme Aims and Objectives"
+      ],
+      "question": "What is Master of Laws in Arbitration and Dispute Resolution about, and what kind of knowledge or career preparation does it provide?",
+      "key_points": [
+        "expertise in domestic and international arbitration and alternative dispute resolution",
+        "practical skills for professionals, executives, and dispute-resolution participants",
+        "support original research and relevant professional qualifications"
+      ],
+      "reference_answer": "The answer should summarise the official programme aims, focus, and intended preparation described for Master of Laws in Arbitration and Dispute Resolution without adding unsupported claims.",
+      "notes": "Applicant-oriented programme fit question"
+    },
+    {
+      "question_id": "p41-admission-01",
+      "task_type": "admission-requirements",
+      "programme_name": "Master of Laws in Arbitration and Dispute Resolution",
+      "expected_page_ids": [
+        "p41"
+      ],
+      "expected_sections": [
+        "Entrance Requirements"
+      ],
+      "question": "What are the admission requirements for Master of Laws in Arbitration and Dispute Resolution, including academic background, work experience, and English requirements if stated?",
+      "key_points": [
+        "a university degree from a recognized university or equivalent qualifications (e.g. AHKIArb).",
+        "IELTS 6.5 or TOEFL 88 if prior study was not in English"
+      ],
+      "reference_answer": "The answer should summarise the programme-specific admission requirements for Master of Laws in Arbitration and Dispute Resolution, including academic background, any experience or interview requirement, and the stated English requirement when applicable.",
+      "notes": "Applicant-oriented admission requirement question"
+    },
+    {
+      "question_id": "p41-application-01",
+      "task_type": "application-information",
+      "programme_name": "Master of Laws in Arbitration and Dispute Resolution",
+      "expected_page_ids": [
+        "p41"
+      ],
+      "expected_sections": [
+        "Application Deadline",
+        "Mode of Processing"
+      ],
+      "question": "What is the application deadline for Master of Laws in Arbitration and Dispute Resolution, and how are applications processed?",
+      "key_points": [
+        "final deadline in April 30, 2026",
+        "applications are processed on a rolling basis",
+        "early applications are strongly encouraged"
+      ],
+      "reference_answer": "The answer should report the application deadline information and application processing arrangement stated on the official Master of Laws in Arbitration and Dispute Resolution page.",
+      "notes": "Applicant-oriented deadline and processing question"
+    },
+    {
+      "question_id": "p41-study-01",
+      "task_type": "study-arrangement",
+      "programme_name": "Master of Laws in Arbitration and Dispute Resolution",
+      "expected_page_ids": [
+        "p41"
+      ],
+      "expected_sections": [
+        "Mode of Study",
+        "Class Schedule",
+        "Normal Study Period"
+      ],
+      "question": "What study modes are available for Master of Laws in Arbitration and Dispute Resolution, and what are the normal study period and class schedule?",
+      "key_points": [
+        "Combined",
+        "Full-time: 1 year; Part-time: 2.5 years",
+        "Normally weekday evenings and occasional weekends (block-mode teaching for LW6406 & LW6409B)"
+      ],
+      "reference_answer": "The answer should summarise the study mode, normal study period, and class schedule stated for Master of Laws in Arbitration and Dispute Resolution on the official page.",
+      "notes": "Applicant-oriented study arrangement question"
+    },
+    {
+      "question_id": "p41-curriculum-01",
+      "task_type": "curriculum-structure",
+      "programme_name": "Master of Laws in Arbitration and Dispute Resolution",
+      "expected_page_ids": [
+        "p41"
+      ],
+      "expected_sections": [
+        "Course Description"
+      ],
+      "question": "How is the curriculum of Master of Laws in Arbitration and Dispute Resolution structured, including credits, core or elective components, streams, or project requirements if stated?",
+      "key_points": [
+        "30 credit units for exempt students or 33 credit units for non-exempt students",
+        "taught courses plus electives",
+        "a dissertation or equivalent is required for the master's degree"
+      ],
+      "reference_answer": "The answer should summarise the official curriculum structure of Master of Laws in Arbitration and Dispute Resolution, including credits and any streams, core or elective structure, or project requirements stated on the programme page.",
+      "notes": "Applicant-oriented curriculum structure question"
+    }
+  ]
+}

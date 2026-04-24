@@ -1,0 +1,10 @@
+.DS_Store
+.venv/
+.worktrees/
+artifacts/
+.playwright-mcp/
+tests/
+AGENTS.md
+__pycache__/
+*.egg-info/
+docs/superpowers/
